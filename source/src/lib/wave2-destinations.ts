@@ -226,7 +226,7 @@ export const wave2Pages: Page[] = [
         title: 'Monsoon note',
         paragraphs: [
           'Andaman winter sea. November to April is why you came. July here is not a Lower Gulf workaround; it is a long van to a pier that may not sail.',
-          'Operators include Satun Pakbara Speed Boat Club, Bundhaya, Ploysiam, Tigerline, and others. Times cluster around late morning. Rough-day postponements are common. Keep a spare night in Hat Yai or Trang if you have a flight.',
+          'Operators include Satun Pakbara Speed Boat Club, Bundhaya, Ploysiam, Tigerline, and others. Times cluster around late morning. Rough-day postponements are common. Keep a spare night in Hat Yai or Trang if you have a flight. The town side of that night is [Hat Yai and Songkhla](/plan/hat-yai-and-songkhla).',
         ],
       },
     ],

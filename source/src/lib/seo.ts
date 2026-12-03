@@ -147,6 +147,7 @@ const TITLE_CORE: Record<string, string> = {
   '/plan/when-to-go': 'When to Visit Thailand: Andaman vs Gulf Season',
   '/plan/krabi-and-koh-phi-phi-weather': 'Krabi and Phi Phi Weather by Month',
   '/plan/thailand-vs-vietnam': 'Thailand vs Vietnam: which country for a first trip',
+  '/plan/hat-yai-and-songkhla': 'Hat Yai and Songkhla: Markets, Beach, and Trains',
   '/privacy': 'Privacy Policy, Analytics, and Affiliate Notes',
   '/resort-living/137-pillars-house': '137 Pillars House Chiang Mai: Wat Gate Teak',
   '/resort-living/amanpuri': 'Amanpuri Phuket: Private Cove Pavilion Resort',

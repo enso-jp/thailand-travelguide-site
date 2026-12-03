@@ -277,6 +277,7 @@ function planHubCards(): Portrait[] {
     card('Scooters and road rules', '/plan/scooters-and-road-rules', '/photos/koh-samui.jpg'),
     card('Songkran and holidays', '/plan/songkran-and-public-holidays', '/photos/chiang-mai.jpg'),
     card('Thailand vs Vietnam', '/plan/thailand-vs-vietnam', '/photos/tvv-ha-long.jpg'),
+    card('Hat Yai and Songkhla', '/plan/hat-yai-and-songkhla', '/photos/hy-mermaid.jpg'),
   ];
 }
 

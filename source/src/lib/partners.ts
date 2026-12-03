@@ -44,6 +44,7 @@ export const tripCities = {
   kanchanaburi: { id: 36027, name: 'Kanchanaburi', slug: 'kanchanaburi', sub3: 'D20710097' },
   pai: { id: 35981, name: 'Pai', slug: 'pai', sub3: 'D20710356' },
   'surat-thani': { id: 1479, name: 'Surat Thani', slug: 'surat-thani', sub3: 'D20710097' },
+  'hat-yai': { id: 1480, name: 'Hat Yai', slug: 'hat-yai', sub3: 'D20729235' },
 } as const satisfies Record<string, TripCityEntry>;
 
 export type StayCity = keyof typeof tripCities;
@@ -134,6 +135,7 @@ const TRIP_GENERATED_CITY_HOTELS: Partial<Record<string, string>> = {
   "sukhothai": "https://www.trip.com/hotels/list?city=6045&cityName=Sukhothai&Allianceid=11105102&SID=334804079&trip_sub1=th_sukhothai_hotels&trip_sub3=D20729235",
   "surat-thani": "https://www.trip.com/hotels/list?city=1479&cityName=Surat%20Thani&Allianceid=11105102&SID=334804079&trip_sub1=th_surat_thani_hotels&trip_sub3=D20729235",
   "koh-tao": "https://www.trip.com/hotels/list?city=19957&cityName=Koh%20Tao&Allianceid=11105102&SID=334804079&trip_sub1=th_koh_tao_hotels&trip_sub3=D20729235",
+  "hat-yai": "https://www.trip.com/hotels/list?city=1480&cityName=Hat%20Yai&Allianceid=11105102&SID=334804079&trip_sub1=th_hat_yai_hotels&trip_sub3=D20729235",
 };
 
 const TRIP_GENERATED_FLIGHTS: Partial<Record<string, string>> = {
@@ -244,6 +246,7 @@ const TRIP_GENERATED_TRAINS: Record<string, string> = {
   "Bangkok|Chumphon": "https://www.trip.com/trains/list?dname=Bangkok&aname=Chumphon&Allianceid=11105102&SID=334804079&trip_sub1=th_train_bkk_chumphon&trip_sub3=D20753259",
   "Bangkok|Hua Hin": "https://www.trip.com/trains/list?dname=Bangkok&aname=Hua%20Hin&Allianceid=11105102&SID=334804079&trip_sub1=th_train_bkk_hua_hin&trip_sub3=D20753259",
   "Bangkok|Surat Thani": "https://www.trip.com/trains/list?dname=Bangkok&aname=Surat%20Thani&Allianceid=11105102&SID=334804079&trip_sub1=th_train_bkk_surat_thani&trip_sub3=D20753280",
+  "Bangkok|Hat Yai": "https://www.trip.com/trains/list?dname=Bangkok&aname=Hat%20Yai&Allianceid=11105102&SID=334804079&trip_sub1=th_train_bkk_hat_yai&trip_sub3=D20753280",
 };
 
 const TRIP_GENERATED_TRANSFERS: Record<string, string> = {
@@ -307,6 +310,7 @@ export function stayCityFromPath(path: string, strict = false): StayCity | undef
   if (has('ayutthaya')) return 'ayutthaya';
   if (has('kanchanaburi') || has('erawan')) return 'kanchanaburi';
   if (has('sukhothai')) return 'sukhothai';
+  if (has('hat-yai')) return 'hat-yai';
   if (has('phuket') || has('patong') || has('kata') || has('karon') || has('kamala') || has('koh-yao') || has('yao-noi') || has('yao-yai') || has('yao')) {
     return 'phuket';
   }
@@ -339,6 +343,7 @@ export const cityAirports: Record<StayCity, AirportCode> = {
   kanchanaburi: 'BKK',
   pai: 'CNX',
   'surat-thani': 'URT',
+  'hat-yai': 'HDY',
 };
 
 export function stayLink(city: StayCity, extra: Record<string, string> = {}): string {

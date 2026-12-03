@@ -1889,4 +1889,198 @@ export const wave3Pages: Page[] = [
       },
     ],
   },
+  {
+    path: '/plan/hat-yai-and-songkhla',
+    title: 'Hat Yai and Songkhla',
+    description:
+      'Use Hat Yai for markets and fried chicken, then add Songkhla old town and Samila Beach as a calm half-day or one night on the coast.',
+    lede: 'Hat Yai is known for food, markets, and Malaysian and Singaporean weekenders. Songkhla old town and Samila Beach fit a calm half-day or one night.',
+    schema: 'Article',
+    crumbs: [
+      { name: 'Plan', href: '/plan' },
+      { name: 'Hat Yai and Songkhla', href: '/plan/hat-yai-and-songkhla' },
+    ],
+    facts: [
+      { label: 'Airport', value: 'HDY, about 12 km and 20 minutes to town' },
+      { label: 'Train', value: 'Overnight, about 14 to 16 hours' },
+      { label: 'Songkhla', value: 'About 30 km on Highway 407, 30 to 40 minutes' },
+      { label: 'Wet months', value: 'November 324 mm at Hat Yai Airport' },
+    ],
+    chips: ['HDY', 'Overnight train', 'Samila'],
+    photo: '/photos/hy-city.jpg',
+    paragraphs: [
+      'Sleep in Hat Yai if the point is food and a late market. Add Songkhla when you want a beach morning and an old town. Two or three nights is the right size. [Koh Lipe](/koh-lipe) is a different trip: HDY, then a van to Pak Bara.',
+      'Plates and hours for the fried chicken and the morning dim sum are on [Hat Yai food](/thai-food/hat-yai). A piece of fried chicken is 20 to 70 THB.',
+    ],
+    sections: [
+      {
+        id: 'why',
+        title: 'Why go',
+        bullets: [
+          '**Hat Yai:** the deep south hub. Kim Yong Market, the Asean night market, and a weekend crowd from Malaysia and Singapore.',
+          '**Songkhla:** the calm half. Old-town shophouses, Samila Beach, and the mermaid statue. One night is enough if Hat Yai is the base.',
+          '**Not a beach week:** the sand is a morning, not the reason you booked seven nights.',
+        ],
+      },
+      {
+        id: 'arrive',
+        title: 'Getting there',
+        paragraphs: [
+          'Don Mueang to Hat Yai (HDY) is often about 1 hour 30 minutes nonstop. Suvarnabhumi has flights too. Price the live ticket. Airline notes put the airport about 12 km and around 20 minutes from Hat Yai town.',
+        ],
+        table: {
+          headers: ['Way in', 'Time', 'What to know'],
+          rows: [
+            [
+              'Flight to HDY',
+              'About 1 hour 30 minutes from Don Mueang',
+              'The airport note lists a city van at 100 THB toward Lee Gardens and Kim Yong, and a minibus at 60 THB on a daytime run.',
+            ],
+            [
+              'Overnight train',
+              'About 14 to 16 hours',
+              '2026 timetable samples list about five overnight trains from Krung Thep Aphiwat to Hat Yai Junction, including Special Express 31, 37, and 45. Confirm the set and the fare on SRT. The ride is [trains and ferries](/plan/trains-and-ferries).',
+            ],
+            [
+              'From Malaysia by road',
+              'Sadao or Padang Besar',
+              'Sadao is the Bukit Kayu Hitam road border. Thai Immigration lists it daily 05:00 to 23:00, and Padang Besar road daily 05:00 to 21:00. Malaysia is one hour ahead. Confirm both sides: the Sadao gate changed in 2026.',
+            ],
+            [
+              'From Malaysia by train',
+              'Padang Besar rail',
+              'The international train uses Padang Besar. UK advice, current on 2 December 2026, says avoid the Hat Yai to Padang Besar line unless the trip is essential. The Bangkok overnight ends at Hat Yai Junction. It is a different ride.',
+            ],
+          ],
+        },
+      },
+      {
+        id: 'between',
+        title: 'Hat Yai to Songkhla',
+        bullets: [
+          '**Distance:** about 30 km on Highway 407, about 30 to 40 minutes to Songkhla town. Van, bus, or Grab. Pay the Grab quote in the app. City taps are on [Grab and BTS](/plan/grab-and-bts).',
+          '**Ko Yo:** a side trip off Highway 407 over the Tinsulanonda bridge. Add about an hour.',
+          '**Base:** Hat Yai if you fly or take the train the next day. Songkhla if the beach morning is the point of night two.',
+        ],
+      },
+      {
+        id: 'stay',
+        title: 'Where to stay',
+        paragraphs: [
+          'Search areas, then the live rate. These are neighbourhoods, not hotel names.',
+        ],
+        bullets: [
+          '**Niphat Uthit:** Kim Yong and the night food. Walkable, and loud until late.',
+          '**Lee Gardens and Central Festival:** malls and the Asean night market. Still central, quieter than the market grid.',
+          '**Hat Yai Junction:** use it when the train is the arrival or the way out.',
+          '**Songkhla old town or Samila:** one night for the beach. Do not make it the airport night unless the flight is late morning.',
+        ],
+      },
+      {
+        id: 'eat',
+        title: 'What to eat',
+        paragraphs: [
+          'Start with the city map on [Hat Yai food](/thai-food/hat-yai). Two named plates cover a first day.',
+        ],
+        bullets: [
+          '**Fried chicken:** turmeric garlic bird in front of Kim Yong, 20 to 70 THB a piece. The stall page is [Hat Yai fried chicken](/thai-food/hat-yai--gai-tod-hat-yai).',
+          '**Dim sum:** morning only, closed by early afternoon. The room is [Gookchai dim sum](/thai-food/hat-yai--dim-sum-gookchai).',
+          '**Night:** the Asean night market, near Lee Gardens, is the walk after dinner. Kim Yong is the daytime market.',
+        ],
+      },
+      {
+        id: 'sights',
+        title: 'What to see',
+        bullets: [
+          '**Kim Yong and the Asean night market:** dry goods by day, the night market after dark. Eat, then walk.',
+          '**Khlong Hae floating market:** west of town, a weekend outing. Do not plan it for a Monday.',
+          '**Songkhla old town:** shophouses and street murals around Nang Ngam Road. A morning, not a full day.',
+          '**Samila Beach:** the mermaid statue is the photo on the sand. Pair it with the old town.',
+          '**Ko Yo and the Tinsulanonda bridge:** a side trip off Highway 407, not the road between the towns.',
+          '**Khao Tang Kuan:** the chedi hill above Songkhla, with the lake on one side and the gulf on the other.',
+        ],
+      },
+      {
+        id: 'days',
+        title: 'Two to three days',
+        bullets: [
+          '**Day 1, Hat Yai:** land, or step off the train. Fried chicken at Kim Yong. Asean night market after dark.',
+          '**Day 2, Songkhla:** old town and Samila. Ko Yo is a detour, not on the way. Sleep in Songkhla or ride back.',
+          '**Day 3:** Khlong Hae if it is a weekend, or Khao Tang Kuan if it is not. Then HDY, or the night train north. Leave a gap before a long-haul out of Bangkok.',
+        ],
+      },
+      {
+        id: 'practical',
+        title: 'Weather, safety, money, SIM',
+        paragraphs: [
+          'Rain figures are WMO 1991 to 2020 normals for Hat Yai Airport, station 48569. A rain day here is at least 1 mm. Songkhla town, station 48568, is wetter in the same months: November averages 587.9 mm. The coast gauge is not the airport gauge.',
+        ],
+        table: {
+          headers: ['Month', 'Hat Yai Airport rain', 'Days with 1 mm or more', 'Planner note'],
+          rows: [
+            ['November', '324.3 mm', '18.3', 'Wettest month on this gauge. Flood risk in town.'],
+            ['December', '275.0 mm', '15.2', 'Still the heavy stretch. Do not book a tight same-day exit.'],
+            ['January', '88.1 mm', '6.2', 'Lighter. Not a promise of dry streets.'],
+            ['February', '29.9 mm', '2.8', 'Driest month on this gauge.'],
+          ],
+        },
+        bullets: [
+          '**Floods:** November and December are when Hat Yai streets flood. A red-alert week is a reason to move the flight, not to wade to the station.',
+          '**Coast choice:** this is not the Andaman calendar. Month notes for the wider trip are on [monsoon and burn season](/plan/monsoon-and-burn-season).',
+          '**Safety:** the UK FCDO page, still current on 2 December 2026, advises against all but essential travel to Pattani, Yala, Narathiwat, and the Songkhla districts of Chana, Thepha, Na Thawi, and Saba Yoi. It also advises against the Hat Yai to Padang Besar train. Hat Yai city and Songkhla town are not those four districts. Read your own government\'s current advice before you go.',
+          '**Border rules:** a land crossing is still an entry. Read [visas and TDAC](/plan/visas-and-tdac) before you use Sadao as a border run.',
+          '**Money:** the airport city van is 100 THB. Cards work in malls. Keep cash for stalls. ATM fees are on [money, ATMs, and PromptPay](/plan/money-atms-and-promptpay).',
+          '**SIM:** buy at the airport or a mall counter before you need a map. Packs are on [eSIM and SIM cards](/plan/esim-and-sim-cards).',
+          '**Bags on the hop:** cabin limits are on [domestic flights](/plan/domestic-flights-and-baggage).',
+        ],
+      },
+    ],
+    portraits: [
+      { title: 'Hat Yai food', href: '/thai-food/hat-yai', photo: '/photos/hy-khlong-hae.jpg' },
+      { title: 'Trains and ferries', href: '/plan/trains-and-ferries', photo: '/photos/hy-bridge.jpg' },
+      { title: 'Koh Lipe', href: '/koh-lipe', photo: '/photos/hy-airport.jpg' },
+      { title: 'Money and ATMs', href: '/plan/money-atms-and-promptpay', photo: '/photos/hy-old-town.jpg' },
+    ],
+    affiliates: [
+      transfer(
+        'HDY airport car',
+        'Trip.com',
+        'Use this when the city van and a suitcase will not share a seat.',
+        transferLink('HDY'),
+        '/photos/hy-airport-gate.jpg',
+      ),
+      trains(
+        'Bangkok to Hat Yai',
+        'Trip.com',
+        'Overnight from Krung Thep Aphiwat. Confirm the train number on SRT.',
+        trainLink('Bangkok', 'Hat Yai'),
+        '/photos/hy-station.jpg',
+      ),
+      klook(
+        'Hat Yai food',
+        'Klook',
+        'A food walk if you will not split the group. The markets are still a walk.',
+        klookTours('Hat Yai food'),
+        '/photos/hy-tang-kuan.jpg',
+      ),
+    ],
+    faqs: [
+      {
+        q: 'How long is Hat Yai to Songkhla?',
+        a: 'About 30 km on Highway 407, about 30 to 40 minutes by van, bus, or Grab.',
+      },
+      {
+        q: 'Is November a good month in Hat Yai?',
+        a: 'November is the wettest month at Hat Yai Airport in the 1991 to 2020 record: 324.3 mm and 18.3 days with at least 1 mm. December is the next heavy month. February is the driest. Floods are a real risk in November and December.',
+      },
+      {
+        q: 'Is Hat Yai inside the deep-south travel advice?',
+        a: 'The UK FCDO page, still current on 2 December 2026, names Pattani, Yala, Narathiwat, and four Songkhla districts: Chana, Thepha, Na Thawi, and Saba Yoi. It also names the Hat Yai to Padang Besar train. Hat Yai city and Songkhla town are not those four districts. Check your own government\'s current advice.',
+      },
+      {
+        q: 'Do you need cash in Hat Yai?',
+        a: 'Yes for stalls. The airport city van is listed at 100 THB, and fried chicken is 20 to 70 THB a piece. Cards are for malls and many hotels. One ATM stop beats a string of small ones.',
+      },
+    ],
+  },
 ];

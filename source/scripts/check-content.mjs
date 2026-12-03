@@ -139,6 +139,7 @@ const REQUIRED_ROUTES = [
   '/plan/monsoon-and-burn-season',
   '/plan/krabi-and-koh-phi-phi-weather',
   '/plan/thailand-vs-vietnam',
+  '/plan/hat-yai-and-songkhla',
   '/plan/domestic-flights-and-baggage',
   '/plan/scooters-and-road-rules',
   '/plan/songkran-and-public-holidays',

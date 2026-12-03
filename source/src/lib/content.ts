@@ -653,6 +653,11 @@ const rawPages: Page[] = [
         "title": "Thailand vs Vietnam",
         "href": "/plan/thailand-vs-vietnam",
         "photo": "/photos/tvv-ha-long.jpg"
+      },
+      {
+        "title": "Hat Yai and Songkhla",
+        "href": "/plan/hat-yai-and-songkhla",
+        "photo": "/photos/hy-mermaid.jpg"
       }
     ],
     faqs: [
@@ -2635,6 +2640,11 @@ const rawPages: Page[] = [
               "Bangkok to Hua Hin",
               "Southbound train from Krung Thep Aphiwat",
               "Special Express 43 is the useful morning set."
+            ],
+            [
+              "Bangkok to Hat Yai",
+              "Overnight southbound train",
+              "About 14 to 16 hours to Hat Yai Junction. The city plan is [Hat Yai and Songkhla](/plan/hat-yai-and-songkhla)."
             ]
           ]
         }

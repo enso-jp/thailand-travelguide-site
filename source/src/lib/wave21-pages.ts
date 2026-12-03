@@ -931,6 +931,7 @@ export const wave21Pages: Page[] = [
       'This is not Phuket Town and not a beach. For Baba plates use [Phuket food](/thai-food/phuket). For the wider south use [South and Baba-Nyonya](/thai-food/southern-and-baba-nyonya).',
     ],
     portraits: [
+      { title: 'Hat Yai and Songkhla', href: '/plan/hat-yai-and-songkhla', photo: '/photos/hy-mermaid.jpg' },
       { title: 'South and Baba-Nyonya', href: '/thai-food/southern-and-baba-nyonya', photo: '/photos/thai-food-southern.jpg' },
       { title: 'Phuket food', href: '/thai-food/phuket', photo: '/photos/phuket.jpg' },
       { title: 'Koh Lipe', href: '/koh-lipe', photo: '/photos/ferry-gulf.jpg' },
