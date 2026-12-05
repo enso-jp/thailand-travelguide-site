@@ -2083,4 +2083,343 @@ export const wave3Pages: Page[] = [
       },
     ],
   },
+  {
+    path: '/plan/packing-for-the-heat',
+    title: "What to pack for Thailand's heat",
+    description:
+      "Pack light for Thailand's heat: breathable clothes, a temple outfit, rain gear, DEET or picaridin, plus 220 V plugs and 100 ml liquids.",
+    lede: "Thailand's heat is known for a hot season from about mid-February to mid-May, when Bangkok's April mean maximum is 35.7 C. It fits a first trip if you pack loose clothes, a temple outfit, and a small rain layer.",
+    schema: 'Article',
+    crumbs: [
+      { name: 'Plan', href: '/plan' },
+      { name: 'Packing for the heat', href: '/plan/packing-for-the-heat' },
+    ],
+    facts: [
+      { label: 'Hot season', value: 'Mid-Feb to mid-May. Bangkok April mean max 35.7 C' },
+      { label: 'Rain', value: 'Mid-May to mid-Oct. East coast south stays wet into December' },
+      { label: 'Cool north', value: 'Chiang Mai January mean min 15.7 C' },
+      { label: 'Power', value: '220 V, 50 Hz. Plug types A, B, C, and O' },
+    ],
+    chips: ['Light clothes', 'Temple dress', '100 ml liquids'],
+    photo: '/photos/zz-pk-market.jpg',
+    paragraphs: [
+      'The season dates are the Thai Meteorological Department split: hot from about mid-February to mid-May, rainy from about mid-May to mid-October, cool from about mid-October to mid-February. In 2026 the rainy season began on 15 May. Temperatures below are 1991 to 2020 normals for Bangkok Metropolis (station 48455) and Chiang Mai (station 48327).',
+      'Pack for one fork. A first week is Bangkok plus [Chiang Mai](/chiang-mai) or one coast, not both seas. The coast choice is on [when to go](/plan/when-to-go). The route is the [first week](/itineraries/first-week-7-days).',
+    ],
+    sections: [
+      {
+        id: 'seasons',
+        title: 'What changes by season',
+        table: {
+          headers: ['Season', 'When', 'What to add'],
+          rows: [
+            [
+              'Hot',
+              'About mid-February to mid-May',
+              'The lightest clothes and a hat. Bangkok April mean max 35.7 C, mean min 27.2 C. Chiang Mai April mean max 36.7 C.',
+            ],
+            [
+              'Rainy',
+              'About mid-May to mid-October',
+              'A compact umbrella. Dengue risk is highest now. The south, especially the east coast, stays wet into December.',
+            ],
+            [
+              'Cool, mainly the north',
+              'About mid-October to mid-February',
+              'A light layer for Chiang Mai evenings. January mean min 15.7 C. Bangkok December mean min is 23.2 C, so the coat stays home.',
+            ],
+          ],
+        },
+      },
+      {
+        id: 'clothes',
+        title: 'Clothes that breathe',
+        bullets: [
+          '**Fabric:** loose cotton or linen, in a light colour. The Department of Disease Control recommends loose, light clothing against mosquitoes.',
+          '**Two outfits:** shorts or a swim kit for the beach, and one long outfit for temples. Four or five changes are enough if you will wash.',
+          '**Sun:** a hat you will actually wear after 10:00. Leave the heavy denim at home. It does not dry overnight.',
+          '**North:** a light fleece or a long-sleeve layer for Chiang Mai, Pai, or Chiang Rai from about mid-October to mid-February. The lowest Chiang Mai reading in the 1991 to 2020 book is 3.8 C. That is a record, not a typical night.',
+        ],
+      },
+      {
+        id: 'temples',
+        title: 'Temple dress',
+        paragraphs: [
+          'Cover shoulders and knees at a wat, and take your shoes off before you step into the hall. The [temple guide](/interests/temples-and-history) is the general rule. The Grand Palace is the strict gate.',
+        ],
+        bullets: [
+          '**Grand Palace list:** no sleeveless shirts, vests, short tops, see-through tops, shorts, torn pants, tight pants, bike pants, mini skirts, pants-skirts, or sleepwear. That list is on the palace site.',
+          '**Shoes:** slip-ons. They come off at the chapel door. Sandals are not on the banned list.',
+          '**Ticket:** 500 THB for foreign adults, including Wat Phra Kaew and the textile museum. Open 08:30 to 15:30. The gate notes are on the [Grand Palace page](/attractions/grand-palace-and-wat-phra-kaew).',
+        ],
+      },
+      {
+        id: 'bugs',
+        title: 'Sun and mosquitoes',
+        paragraphs: [
+          'CDC says dengue is present across Thailand all year, with the peak in the rainy season. There is no medicine that prevents it. The useful pack is repellent, long sleeves at the hours mosquitoes bite, and a room that is screened or air-conditioned.',
+        ],
+        bullets: [
+          '**Repellent:** DEET or picaridin, on the label. The Department of Disease Control says a product with 20% DEET lasts several hours, and that children under 4 should use a product under 10% DEET.',
+          '**When:** the mosquitoes that spread dengue bite most in the early morning and late afternoon. Cover arms and legs then.',
+          '**Sunscreen:** buy it after you land, or pack a bottle of 100 ml or less for the cabin. Reapply after you swim.',
+          '**Net:** useful if the room is open to the night. A city hotel with air-con is the other fix.',
+        ],
+      },
+      {
+        id: 'rain',
+        title: 'Rain, shoes, and laundry',
+        bullets: [
+          '**Rain:** a compact umbrella or a thin jacket. Bangkok rain is warm. A plastic cape is easy to buy if a storm catches you. Coast months are on [monsoon and burn season](/plan/monsoon-and-burn-season) and [Krabi and Phi Phi weather](/plan/krabi-and-koh-phi-phi-weather).',
+          '**Shoes:** one pair of sandals that can get wet. Add closed shoes only for a trail, such as [Doi Inthanon](/chiang-mai/doi-inthanon) or [Khao Sok](/khao-sok).',
+          '**Laundry:** hotels post a per-piece list. Ask before you hand a shirt over. Cities and beach towns also have wash shops and coin machines. In the hot season a rinsed shirt can dry overnight.',
+        ],
+      },
+      {
+        id: 'shops',
+        title: 'Medicines and what to buy there',
+        paragraphs: [
+          'Bring the prescription you cannot skip. The Thai FDA allows medicines for personal use for up to 30 days. The London Thai Embassy says ordinary prescription drugs should travel in the original labelled container with a doctor\'s letter or prescription.',
+        ],
+        bullets: [
+          '**Controlled drugs:** narcotic and psychotropic medicines need a Thai FDA permit before you fly. The embassy says to apply at least two weeks ahead at permitfortraveler.fda.moph.go.th. Read that page before you pack strong painkillers.',
+          '**Boots and Watsons:** the UK FCDO names these, with GNC, as major retailers, and says smaller pharmacies vary. Buy sunscreen and insect repellent here.',
+          '**7-Eleven:** the late shop for water and basic toiletries. It is not a substitute for your prescription.',
+          '**Street stalls:** the FCDO says medicine sold on the street may not be genuine. Skip it.',
+          '**Money:** shop stops sit inside the city daily bands on [budget and long stay](/plan/budget-and-long-stay).',
+        ],
+      },
+      {
+        id: 'power',
+        title: 'Plugs, voltage, and cabin liquids',
+        bullets: [
+          '**Voltage:** 220 V at 50 Hz. MEA describes ordinary single-phase supply as 220 to 230 V. A charger labelled 100 to 240 V needs a plug adapter, not a voltage converter.',
+          '**Plugs:** the Thai standard is type O, three round pins, in TIS 166-2549. Hotel sockets are usually hybrid and also take type A (two flat pins), type B (two flat pins plus an earth), and type C (two round pins). A UK three-pin plug does not fit.',
+          '**Leave the dryer:** a 110 V-only hair dryer is the wrong tool. Do not pack it.',
+          '**Cabin liquids:** leaving a Thai airport, each liquid, gel, or aerosol container in the cabin must be 100 ml or smaller. The container size counts, even if it is not full. One clear resealable bag, about 20 by 20 cm, total not over 1 litre, one bag per person. Medicines and baby milk can be extra in a reasonable amount if you show them. Bag weights are on [domestic flights](/plan/domestic-flights-and-baggage).',
+        ],
+      },
+      {
+        id: 'skip',
+        title: 'What not to pack',
+        bullets: [
+          '**Vapes:** do not pack an e-cigarette, a vape, or refill liquid. Import has been prohibited since the Ministry of Commerce notification of 2014. The government still tells tourists not to bring them, and Customs still treats them as prohibited goods.',
+          '**A winter coat:** useful only as a light layer in the north. Bangkok does not need it.',
+          '**A suitcase of jeans:** they stay wet, and a wash shop is easier than the extra kilos.',
+          '**Full-size bottles:** sunscreen, shampoo, and repellent over 100 ml belong in the checked bag, or on a Boots shelf after you land.',
+        ],
+      },
+    ],
+    portraits: [
+      { title: 'When to go', href: '/plan/when-to-go', photo: '/photos/zz-pk-mist.jpg' },
+      { title: 'Monsoon and burn season', href: '/plan/monsoon-and-burn-season', photo: '/photos/zz-pk-storm.jpg' },
+      { title: 'Budget and long stay', href: '/plan/budget-and-long-stay', photo: '/photos/zz-pk-seven.jpg' },
+      { title: 'Grand Palace', href: '/attractions/grand-palace-and-wat-phra-kaew', photo: '/photos/zz-pk-palace.jpg' },
+    ],
+    affiliates: [
+      stay(
+        'A layer for the north',
+        'Trip.com',
+        'Chiang Mai evenings in January are the cool part of this list. A screened or air-con room still matters for mosquitoes.',
+        stayLink('chiang-mai'),
+        '/photos/zz-pk-net.jpg',
+      ),
+      flights(
+        'Bangkok to Chiang Mai',
+        'Trip.com',
+        'Four changes and a light layer fit a cabin bag if you will wash. This hop is the cool-night leg.',
+        flightLink('BKK', 'CNX'),
+        '/photos/zz-pk-laundry.jpg',
+      ),
+    ],
+    faqs: [
+      {
+        q: "What should I pack for Thailand's heat?",
+        a: 'Loose light clothes, a hat, sandals you can slip off, one outfit that covers shoulders and knees, and a compact umbrella. From about mid-October to mid-February in the north, add a light layer. Chiang Mai\'s January mean minimum is 15.7 C.',
+      },
+      {
+        q: 'What is the dress code at Thai temples and the Grand Palace?',
+        a: 'Cover shoulders and knees, and remove shoes at the hall. The Grand Palace also refuses sleeveless tops, shorts, torn or tight pants, bike pants, mini skirts, pants-skirts, and sleepwear. The foreign ticket is 500 THB, and the gate is open 08:30 to 15:30.',
+      },
+      {
+        q: 'Do I need mosquito repellent for dengue?',
+        a: 'Yes. CDC says dengue is present across Thailand all year, with the peak in the rainy season. Use a repellent with DEET or picaridin. The Department of Disease Control says 20% DEET lasts several hours, and that children under 4 should use a product under 10% DEET.',
+      },
+      {
+        q: 'Are e-cigarettes and vapes allowed in Thailand?',
+        a: 'Do not pack one. Import of e-cigarettes and refill liquid has been prohibited since the 2014 Ministry of Commerce notification. Customs still treats them as prohibited goods.',
+      },
+      {
+        q: 'What plug and voltage does Thailand use?',
+        a: '220 V and 50 Hz. The standard plug is type O. Hotel sockets usually also take types A, B, and C. A charger labelled 100 to 240 V needs only a plug adapter. Cabin liquids must be in containers of 100 ml or less.',
+      },
+    ],
+  },
+  {
+    path: '/plan/bangkok-shopping',
+    title: 'Where to shop in Bangkok',
+    description:
+      'Plan Bangkok shopping by shopper type: Siam malls, Pratunam and Platinum, ICONSIAM, EmQuartier, Chatuchak weekends, and the VAT refund.',
+    lede: 'Bangkok shopping is known for BTS malls, a wholesale clothing grid at Pratunam, and Chatuchak on Saturday and Sunday. It fits a first trip if you pick one mall day and one market.',
+    schema: 'Article',
+    crumbs: [
+      { name: 'Plan', href: '/plan' },
+      { name: 'Bangkok shopping', href: '/plan/bangkok-shopping' },
+    ],
+    facts: [
+      { label: 'Siam malls', value: 'Daily 10:00 to 22:00. BTS Siam' },
+      { label: 'Platinum', value: 'Daily 09:00 to 20:00. BTS Chit Lom Exit 6' },
+      { label: 'Chatuchak', value: 'Sat and Sun 09:00 to 18:00. MRT Kamphaeng Phet' },
+      { label: 'VAT refund', value: '2,000 THB per shop per day. Ask for P.P.10' },
+    ],
+    chips: ['Siam', 'Pratunam', 'Chatuchak'],
+    photo: '/photos/bs-paragon.jpg',
+    paragraphs: [
+      'Pick the shop for the thing you want, then the station. A first Bangkok stay does not need every mall. The wider map, including Chiang Mai and Phuket markets, is [markets and shopping](/interests/markets-and-shopping). Rail fares sit on [Grab and BTS](/plan/grab-and-bts).',
+      'Sleep on [Siam and Silom](/bangkok/siam-silom) if the malls and Pratunam are the days. Sleep on [Phrom Phong](/bangkok/phrom-phong-and-thong-lo) if Emporium is the point. Neighbourhood picks are on [where to stay](/bangkok/where-to-stay).',
+    ],
+    sections: [
+      {
+        id: 'which',
+        title: 'Which place for which shopper',
+        table: {
+          headers: ['You want', 'Go', 'Clock', 'Station'],
+          rows: [
+            ['Brand labels', 'Siam Paragon', 'Daily 10:00 to 22:00', 'BTS Siam Exit 3'],
+            ['Younger fashion', 'Siam Center, then Siam Square', 'Mall daily 10:00 to 22:00', 'BTS Siam Exit 2'],
+            ['Phones and small shops', 'MBK Center', 'Daily 10:00 to 22:00', 'BTS National Stadium'],
+            ['Wholesale clothes', 'Platinum and Pratunam', 'Platinum 09:00 to 20:00', 'BTS Chit Lom Exit 6'],
+            ['Sukhumvit labels', 'Emporium and EmQuartier', 'Daily 10:00 to 22:00', 'BTS Phrom Phong'],
+            ['One river afternoon', 'ICONSIAM', 'Daily 10:00 to 22:00', 'Gold Line Charoen Nakhon'],
+            ['Weekend stalls', 'Chatuchak', 'Sat and Sun 09:00 to 18:00', 'MRT Kamphaeng Phet'],
+            ['A night market', 'Jodd Fairs Ratchada', 'Daily 17:00 to 01:00', 'MRT Thailand Cultural Centre Exit 4'],
+          ],
+        },
+      },
+      {
+        id: 'siam',
+        title: 'Siam, Siam Square, and MBK',
+        paragraphs: [
+          'Siam Paragon, Siam Center, and Siam Square share BTS Siam, the interchange of the Sukhumvit and Silom lines. Paragon posts daily 10:00 to 22:00 and says Exit 3 connects into the mall. Siam Center posts the same hours and says Exit 2 connects into that building. Siam Square is the open shop grid on the Exit 2 side. Those shops set their own closing time. Do not treat the mall clock as theirs.',
+          'MBK Center, 444 Phayathai Road, also posts daily 10:00 to 22:00. Its own directions say BTS National Stadium (W1) has a walkway into the building. Use it for phones, souvenirs, and small shops. Use Paragon and Siam Center for tagged brand floors. The district page is [Siam and Silom](/bangkok/siam-silom).',
+        ],
+      },
+      {
+        id: 'pratunam',
+        title: 'Pratunam and Platinum',
+        paragraphs: [
+          'Platinum Fashion Mall calls itself the wholesale fashion hub of Pratunam and posts daily 09:00 to 20:00. The address is 222/1398 Phetchaburi Road, Ratchathewi. Its tourist page says BTS Chit Lom Exit 6, then the R-Walk, and Airport Rail Link Ratchaprarop from the airport. It also lists Pratunam Pier. The street grid around the mall is the same wholesale district. Stall hours are not the mall clock.',
+          'Go on a weekday morning if you want stock and a quieter floor. This is a shopping add-on, not a hotel base. The area page is [Victory Monument and Pratunam](/bangkok/victory-monument-and-pratunam).',
+        ],
+      },
+      {
+        id: 'iconsiam',
+        title: 'ICONSIAM',
+        paragraphs: [
+          'ICONSIAM posts daily 10:00 to 22:00 at 299 Charoen Nakhon Road, Khlong San, on the west bank. ICONSIAM Hall says the Gold Line station Charoen Nakhon connects into the complex: BTS to Krung Thon Buri, then the Gold Line. That Gold Line ticket is separate from the green lines. A Krungthep Thanakom announcement, reported on 15 December 2025, set a flat fare of 17 THB from 1 January 2026. An older government guide still prints 16 THB. Read the gate.',
+          'The Sathorn Pier shuttle is not a free mall boat. ICONSIAM Hall says a fare applies and lists the boat daily from 09:00 to 23:00, from Sathorn (BTS Saphan Taksin Exit 2) and from Si Phraya. Hotel boats are a different service. One late afternoon is enough. The district note is [ICONSIAM and Charoen Nakhon](/bangkok/iconsiam-and-charoen-nakhon).',
+        ],
+      },
+      {
+        id: 'em',
+        title: 'Emporium and EmQuartier',
+        paragraphs: [
+          'Emporium (622 Sukhumvit Road) and EmQuartier (693 and 695 Sukhumvit Road) both post daily 10:00 to 22:00. Emporium publishes a transit map that pins the mall on BTS Phrom Phong. EmQuartier is the neighbouring building on that same station. Use this pair for Sukhumvit labels without crossing back to Siam. The stay note is [Phrom Phong and Thong Lo](/bangkok/phrom-phong-and-thong-lo).',
+        ],
+      },
+      {
+        id: 'markets',
+        title: 'Chatuchak, Jodd Fairs, Talat Noi, Yaowarat',
+        paragraphs: [
+          'Chatuchak Weekend Market is the full stall grid on Saturday and Sunday, 09:00 to 18:00, on the market site. Weekday hours cover only parts of the grid, so do not plan a Monday loop. BEM lists MRT Kamphaeng Phet Exit 1 and Exit 2 for the weekend market, and Exit 3 for Or Tor Kor. The stall map is [Chatuchak Weekend Market](/attractions/chatuchak-weekend-market). The access page is [Chatuchak](/bangkok/chatuchak).',
+          'Jodd Fairs Ratchada is the night market still open: daily 17:00 to 01:00 at 129 Ratchadaphisek Road, about 2 minutes on foot from MRT Thailand Cultural Centre. The market names Exit 4. TAT Japan says the Rama 9 branch closed at the end of June 2025. Do not ride to the old site. Hours and the other night rows are on [night markets](/thai-food/night-markets).',
+          'Talat Noi is daytime shophouse lanes, not a night market. The walk is [Wang Lang and Talat Noi](/thai-food/wang-lang-and-talat-noi). Yaowarat is the night street for gold shops and food, not a gated market. The district page is [Chinatown](/bangkok/chinatown-yaowarat).',
+        ],
+      },
+      {
+        id: 'haggle',
+        title: 'Where you bargain',
+        bullets: [
+          '**Fixed:** Siam Paragon, Siam Center, Emporium, and EmQuartier. TAT overseas offices say department stores and shops with a printed price do not bargain.',
+          '**Ask:** Chatuchak, street stalls, and many small counters at MBK and Pratunam. The same TAT notes say a polite offer is normal outside those fixed shops, often about 10 to 40 percent under the first price. Smile. Do not argue.',
+          '**Wholesale:** Platinum is built for quantity. A lower unit price is a volume deal, not a tourist haggle on one piece.',
+          '**Do not follow a stranger** to a better shop. The shop pays the driver, and that cost is in your price.',
+        ],
+      },
+      {
+        id: 'vat',
+        title: 'VAT refund for tourists',
+        paragraphs: [
+          'The live Revenue Department conditions page says buy from a shop with the "VAT Refund for Tourists" sign, at least 2,000 THB including VAT in that shop on that day. Show your passport and get the P.P.10, or the e-P.P.10, plus the original tax invoice, on the purchase date. Check the passport number before you leave the counter. Take the goods out of Thailand within 60 days. The purchase date counts as day one. Hotels, meals, and other services are not goods, so they do not qualify.',
+          'There is no second, higher total on that conditions page. The old 5,000 THB line was the customs inspection trigger. From 1 December 2023, the Government PRD notice says customs inspection starts at 20,000 THB. Suvarnabhumi and the conditions page agree: under 20,000 THB per person you do not need a customs stamp. At 20,000 THB or more, show the goods, the P.P.10, and the original tax invoices at the customs VAT desk before you check the bag. One older disapproval page on rd.go.th still prints 5,000 THB. Use the conditions page. If you are near either number, show the goods.',
+          'Luxury goods on the conditions list, at 40,000 THB or more per item, must be hand-carried and shown again at the VAT refund office after immigration. So must any other item at 100,000 THB or more. The list is jewelry, gold, watches, glasses, pens, phones, laptops, tablets, handbags, wallets, purses, and belts. Suitcases are excluded. Claim on the departure day, at an international airport, after immigration. Cash at the airport is for a refund of 30,000 THB or less. Above that, the airport page says a card. A downtown cash refund, up to 12,000 THB, still needs the airport step within 14 days or the amount can be charged back. You do not get the full VAT back. The desk takes a fee. Read the current fee on the Revenue Department site before you count the money.',
+          'The refund is for a flight out of Thailand, not a land border, and not a domestic hop. The FAQ names Suvarnabhumi, Don Mueang, Chiang Mai, Phuket, Hat Yai, U-Tapao, Krabi, Samui, Surat Thani, and Mae Fah Luang Chiang Rai. A stay over 180 days, a diplomatic passport, and airline crew on duty are refused.',
+        ],
+      },
+      {
+        id: 'scams',
+        title: 'Scams and fake goods',
+        bullets: [
+          '**Closed temple:** the Tourist Police have warned that a tuk-tuk may say the Grand Palace is closed and then drive you to a tailor or a jewelry shop. Walk to the gate. Hours are posted there.',
+          '**Gems:** the U.S. Embassy says neither the Thai government nor the royal family runs a jewelry sale for tourists. A "one-day government sale" and a promise you can resell the stones at home are the scam. Pay by card only at a shop you chose yourself.',
+          '**Fakes:** skip counterfeit bags, watches, and shoes at MBK and the markets. They are not a VAT refund purchase, and a stall receipt does not make them legal to import at home.',
+          '**Help:** Tourist Police are on 1155. The U.S. Embassy and the UK FCDO both publish that number.',
+        ],
+      },
+      {
+        id: 'home',
+        title: 'Carrying purchases home',
+        bullets: [
+          '**Forms:** keep every P.P.10 and tax invoice in the cabin bag. You cannot fetch them from a checked suitcase at the customs desk.',
+          '**Liquids:** leaving a Thai airport, each liquid, gel, or aerosol in the cabin must be in a container of 100 ml or less, in one clear bag. A full bottle of shampoo belongs in the checked bag, or not in the bag at all. The rule is on [packing for the heat](/plan/packing-for-the-heat).',
+          '**Weight:** a second bag of clothes can bust a domestic cabin limit on the way to the beach. Those limits are on [domestic flights](/plan/domestic-flights-and-baggage).',
+          '**Pay:** cards work in the malls. Stalls still want cash. ATM notes are on [money and PromptPay](/plan/money-atms-and-promptpay).',
+        ],
+      },
+    ],
+    portraits: [
+      { title: 'Chatuchak', href: '/attractions/chatuchak-weekend-market', photo: '/photos/bs-jj.jpg' },
+      { title: 'ICONSIAM', href: '/bangkok/iconsiam-and-charoen-nakhon', photo: '/photos/bs-icon.jpg' },
+      { title: 'Pratunam', href: '/bangkok/victory-monument-and-pratunam', photo: '/photos/bs-platinum.jpg' },
+      { title: 'Chinatown', href: '/bangkok/chinatown-yaowarat', photo: '/photos/bs-yaowarat.jpg' },
+    ],
+    affiliates: [
+      stay(
+        'Siam stays',
+        'Trip.com',
+        'Sleep on the BTS if Paragon, Siam Center, MBK, and Pratunam are the shopping days.',
+        stayAreaLink('siam'),
+        '/photos/bs-mbk.jpg',
+      ),
+      stay(
+        'Phrom Phong stays',
+        'Trip.com',
+        'Sleep here if Emporium and EmQuartier are the reason for the Bangkok nights.',
+        stayAreaLink('phrom-phong'),
+        '/photos/bs-emq.jpg',
+      ),
+    ],
+    faqs: [
+      {
+        q: 'Where should I shop in Bangkok?',
+        a: 'Siam Paragon and Siam Center for brand floors, daily 10:00 to 22:00 at BTS Siam. MBK for small shops, via the National Stadium walkway. Platinum for wholesale clothes, daily 09:00 to 20:00. Chatuchak for stalls, Saturday and Sunday 09:00 to 18:00. Jodd Fairs Ratchada if the plan is a night market.',
+      },
+      {
+        q: 'Can you bargain in Bangkok malls?',
+        a: 'Not on a printed price at Paragon, Siam Center, Emporium, or EmQuartier. At Chatuchak, street stalls, and many small MBK and Pratunam counters, a polite lower offer is normal. TAT overseas offices put that gap at about 10 to 40 percent under the first price.',
+      },
+      {
+        q: 'How does the Thailand VAT refund work?',
+        a: 'Spend at least 2,000 THB including VAT in one participating shop on one day, and get a P.P.10 that day. Take the goods out within 60 days. At 20,000 THB or more, show them to customs before check-in. Claim at the airport VAT desk after immigration, on an international flight. The desk deducts a fee.',
+      },
+      {
+        q: 'Is the ICONSIAM boat free?',
+        a: 'No. ICONSIAM Hall says the Sathorn and Si Phraya shuttles charge a fare and lists them daily from 09:00 to 23:00. The Gold Line to Charoen Nakhon is the rail way in, on a separate ticket.',
+      },
+      {
+        q: 'Is Chatuchak open on weekdays?',
+        a: 'The full market is Saturday and Sunday, 09:00 to 18:00. Weekdays open only parts of the grid. Use MRT Kamphaeng Phet Exit 1 or Exit 2. Exit 3 is Or Tor Kor.',
+      },
+    ],
+  },
 ];

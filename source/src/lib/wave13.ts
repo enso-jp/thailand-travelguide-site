@@ -278,6 +278,8 @@ function planHubCards(): Portrait[] {
     card('Songkran and holidays', '/plan/songkran-and-public-holidays', '/photos/chiang-mai.jpg'),
     card('Thailand vs Vietnam', '/plan/thailand-vs-vietnam', '/photos/tvv-ha-long.jpg'),
     card('Hat Yai and Songkhla', '/plan/hat-yai-and-songkhla', '/photos/hy-mermaid.jpg'),
+    card('Packing for the heat', '/plan/packing-for-the-heat', '/photos/zz-pk-market.jpg'),
+    card('Bangkok shopping', '/plan/bangkok-shopping', '/photos/bs-paragon.jpg'),
   ];
 }
 

@@ -199,6 +199,8 @@ export const NAV_SLOTS: NavSlot[] = [
           { href: '/plan/monsoon-and-burn-season', name: 'Monsoon and haze' },
           { href: '/plan/thailand-vs-vietnam', name: 'Thailand vs Vietnam' },
           { href: '/plan/hat-yai-and-songkhla', name: 'Hat Yai and Songkhla' },
+          { href: '/plan/packing-for-the-heat', name: 'Packing for the heat' },
+          { href: '/plan/bangkok-shopping', name: 'Bangkok shopping' },
         ],
       },
       {

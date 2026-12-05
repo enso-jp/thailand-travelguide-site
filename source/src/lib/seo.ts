@@ -148,6 +148,8 @@ const TITLE_CORE: Record<string, string> = {
   '/plan/krabi-and-koh-phi-phi-weather': 'Krabi and Phi Phi Weather by Month',
   '/plan/thailand-vs-vietnam': 'Thailand vs Vietnam: which country for a first trip',
   '/plan/hat-yai-and-songkhla': 'Hat Yai and Songkhla: Markets, Beach, and Trains',
+  '/plan/packing-for-the-heat': 'Packing for Thailand Heat: Clothes, Rain, Temples',
+  '/plan/bangkok-shopping': 'Bangkok Shopping: Malls, Markets, and VAT Refund',
   '/privacy': 'Privacy Policy, Analytics, and Affiliate Notes',
   '/resort-living/137-pillars-house': '137 Pillars House Chiang Mai: Wat Gate Teak',
   '/resort-living/amanpuri': 'Amanpuri Phuket: Private Cove Pavilion Resort',
