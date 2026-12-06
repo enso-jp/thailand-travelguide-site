@@ -30,7 +30,7 @@ export const WAVE23_B: Page[] = [
     chips: ['One sea only', 'Three bases', 'North then beach'],
     photo: '/photos/wat-pho.jpg',
     paragraphs: [
-      'Bangkok, Chiang Mai, and one monsoon coast make the three-base first trip. Sleep three nights in [Bangkok](/bangkok/where-to-stay) on a BTS line (tap 17 to 62 THB), then fly [Bangkok to Chiang Mai](/get-there/bangkok-to-chiang-mai) in about 70 to 75 minutes. Sleep four nights in the [Old City](/chiang-mai/old-city) or [Mae Rim](/chiang-mai/mae-rim).',
+      'Bangkok, Chiang Mai, and one monsoon coast make the three-base first trip. Sleep three nights in [Bangkok](/bangkok/where-to-stay) on a BTS line (tap 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals), then fly [Bangkok to Chiang Mai](/get-there/bangkok-to-chiang-mai) in about 70 to 75 minutes. Sleep four nights in the [Old City](/chiang-mai/old-city) or [Mae Rim](/chiang-mai/mae-rim).',
       'Pick Phuket from November to April (about 80 minutes from Bangkok; Chiang Mai to Phuket is a separate hop) or Samui from January to September. Keep both seas off the same first fortnight. Walk the [old-city river temples](/bangkok/old-city-rattanakosin) before you fly north. Season notes sit on [when to go](/plan/when-to-go). The Thailand Digital Arrival Card (TDAC) form sits on [visas and TDAC](/plan/visas-and-tdac). For a kids version see [2 weeks with kids](/itineraries/2-weeks-thailand-with-kids).',
     ],
     days: [
@@ -84,19 +84,19 @@ export const WAVE23_B: Page[] = [
     facts: [
       ['Split', '3 nights Bangkok; 3 nights Hua Hin; 1 exit'],
       ['Train', 'Southern Line about 4 hours; pre-book seats'],
-      ['Bangkok tickets', 'Skip the full palace loop if naps win; BTS 17 to 62 THB'],
+      ['Bangkok tickets', 'Palace optional; BTS 17 to 62 THB; Thai cap 17 to 45 from 1 Jan 2027'],
       ['Car seats', 'List seats on the van voucher before you pay'],
     ],
     chips: ['No island hop', 'Train beach', 'Pool first'],
     photo: '/photos/hua-hin.jpg',
     paragraphs: [
-      'Parents who want a hospital town and a short hop should use a Bangkok pool hotel, then the Southern Line (about 4 hours) to Hua Hin sand. Sleep three nights using [where to stay](/bangkok/where-to-stay); a Chao Phraya tourist boat beats a full palace queue if naps are short. SEA LIFE Ocean World at Siam Paragon is the indoor hour (adult tickets often 900 to 1,200 THB). A 2026 BTS tap is 17 to 62 THB. Wider notes sit on [family travel](/interests/family-travel-with-kids).',
+      'Parents who want a hospital town and a short hop should use a Bangkok pool hotel, then the Southern Line (about 4 hours) to Hua Hin sand. Sleep three nights using [where to stay](/bangkok/where-to-stay); a Chao Phraya tourist boat beats a full palace queue if naps are short. SEA LIFE Ocean World at Siam Paragon is the indoor hour (adult tickets often 900 to 1,200 THB). A 2026 BTS tap is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. Wider notes sit on [family travel](/interests/family-travel-with-kids).',
       'Take the Southern Line about 4 hours (often 200 to 500 THB), or a child-seat van, to [Hua Hin](/hua-hin). Sleep three nights using [Hua Hin where to stay](/hua-hin/where-to-stay). Night-market plates run 50 to 120 THB. A 2026 Grab to Khao Takiab is often 80 to 180 THB. [Sam Roi Yot](/hua-hin/day-trips) is an optional older-kid morning. Do not add Phuket to this route. File the Thailand Digital Arrival Card (TDAC) via [visas and TDAC](/plan/visas-and-tdac).',
     ],
     days: [
       ['Bangkok pool arrival', 'Private van with a listed child seat. Riverside or Siam pool hotel. No palace on landing day.', '/photos/riverside.jpg'],
       ['River boat, short wat', 'Tourist boat. One temple if energy holds. Early dinner.', '/photos/wat-arun-night.jpg'],
-      ['SEA LIFE at Siam', 'Indoor hour at Siam Paragon. BTS 17 to 62 THB if the kids can stand a short tap.', '/photos/siam.jpg'],
+      ['SEA LIFE at Siam', 'Indoor hour at Siam Paragon. A BTS single journey is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals.', '/photos/siam.jpg'],
       ['Train or van to Hua Hin', 'Southern Line about 4 hours, or a booked van with seats. Sleep town beach or Khao Takiab.', '/photos/sam-roi-yot.jpg'],
       ['Hua Hin sand day', 'Shallow hotel beach. No scooter. Resort shuttle or a short Grab.', '/photos/resort.jpg'],
       ['Hill temple or rest', 'Khao Takiab walk if legs allow. Ice cream and an early night.', '/photos/lumphini.jpg'],
@@ -317,13 +317,13 @@ export const WAVE23_B: Page[] = [
     facts: [
       ['Sleep', 'Riverside or a Thong Lo hotel with a roof'],
       ['Tickets', 'Palace 500 THB, Wat Pho 300 THB, Wat Arun 200 THB'],
-      ['BTS', '17 to 62 THB; Thong Lo Exit 3 for Octave'],
+      ['BTS', '17 to 62 THB; Thai cap 17 to 45 from 1 Jan 2027'],
       ['Night', 'Two roofs max; not a crawl list'],
     ],
     chips: ['River stay', 'Two roofs', 'No crawl list'],
     photo: '/photos/resort-the-siam.jpg',
     paragraphs: [
-      'Couples who want river light and two dress-code roofs should sleep on [riverside Charoenkrung](/bangkok/riverside-charoenkrung) or near BTS Thong Lo, not on a bar-street list. Ticket the [Grand Palace](/attractions/grand-palace-and-wat-phra-kaew) at 08:30 (500 THB), walk [Wat Pho](/attractions/wat-pho), and take the 5 THB ferry to [Wat Arun](/attractions/wat-arun). Eat at a river table after. A 2026 BTS tap is 17 to 62 THB.',
+      'Couples who want river light and two dress-code roofs should sleep on [riverside Charoenkrung](/bangkok/riverside-charoenkrung) or near BTS Thong Lo, not on a bar-street list. Ticket the [Grand Palace](/attractions/grand-palace-and-wat-phra-kaew) at 08:30 (500 THB), walk [Wat Pho](/attractions/wat-pho), and take the 5 THB ferry to [Wat Arun](/attractions/wat-arun). Eat at a river table after. A 2026 BTS tap is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals.',
       'Day 2 is Talat Noi and a spa hour. Day 3 is [Yaowarat](/thai-food/yaowarat-chinatown-food-walk) or [Banthat Thong](/thai-food/banthat-thong-road-food-strip). Days 4 and 5 close with one roof each: Octave at Soi 57 or a river rooftop. Dress notes sit on [rooftop bars](/thai-food/bangkok-rooftop-bars-and-river-dining). Stay picks live on [where to stay](/bangkok/where-to-stay). Honeymoon context sits on [couples](/interests/honeymoon-and-couples).',
     ],
     days: [

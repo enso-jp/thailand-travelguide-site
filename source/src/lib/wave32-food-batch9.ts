@@ -26,7 +26,7 @@ export const wave32FoodBatch9: Page[] = [
       { label: "Hours", value: "15:30 to 19:00 daily" },
       { label: "Address", value: "323 Tha Din Daeng Rd, Khlong San" },
       { label: "Seafood room", value: "Ann, Wed to Sun 11:00 to 20:00" },
-      { label: "Ride", value: "BTS or MRT 17 to 62 THB" },
+      { label: "Ride", value: "17 to 62 THB; Thai cap 17 to 45 from 1 Jan 2027" },
     ],
     chips: ["Bokkia", "Khlong San", "Thonburi"],
     photo: "/photos/food-b9-tha-din-daeng.jpg",
@@ -112,7 +112,7 @@ export const wave32FoodBatch9: Page[] = [
     photo: "/photos/food-b9-chan-road.jpg",
     geo: { lat: 13.71, lon: 100.535, containedIn: "Bangkok" },
     paragraphs: [
-      "The order is khao tom pla at 2 Chan Road. A standard fish bowl is 90 to 160 THB, and pomfret runs up to 500 THB. A BTS or MRT ride elsewhere in the city is 17 to 62 THB, then a short taxi to Chan Road.",
+      "The order is khao tom pla at 2 Chan Road. A standard fish bowl is 90 to 160 THB, and pomfret runs up to 500 THB. A BTS or MRT ride elsewhere in the city is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals, then a short taxi to Chan Road.",
       "**Skip this, go here:** Wednesday and Thursday are shut at Hia Wan, so those nights need another bowl. [Brass-pot jok](/thai-food/bangkok--brass-pot-jok) in Bang Sue is thicker porridge, 30 to 100 THB, daily until 21:00.",
     ],
     portraits: [
@@ -153,7 +153,7 @@ export const wave32FoodBatch9: Page[] = [
     geo: { lat: 13.789, lon: 100.547, containedIn: "Bangkok" },
     paragraphs: [
       "The stew is at 108 Pradiphat Road, Phaya Thai, a short walk from BTS Saphan Khwai and a longer one from BTS Ari. A typical plate is 150 to 350 THB. Bring cash.",
-      "**Skip this, go here:** An Ari cafe lunch misses the soy pot, and this room is closed Monday. A BTS ride is 17 to 62 THB. The dish page is [pork belly and egg stew](/thai-food/bangkok--pradiphat-pork-belly).",
+      "**Skip this, go here:** An Ari cafe lunch misses the soy pot, and this room is closed Monday. A BTS ride is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. The dish page is [pork belly and egg stew](/thai-food/bangkok--pradiphat-pork-belly).",
     ],
     portraits: [
       { title: "Pork belly stew", href: "/thai-food/bangkok--pradiphat-pork-belly", photo: "/photos/ari.jpg" },
@@ -186,7 +186,7 @@ export const wave32FoodBatch9: Page[] = [
       { label: "Noodles", value: "Tue to Sun 08:00 to 15:00" },
       { label: "Mango", value: "K. Panich, closed Sunday" },
       { label: "Pad thai", value: "Dinso Road, 10:00 to 00:00" },
-      { label: "Ride", value: "BTS 17 to 62 THB" },
+      { label: "Ride", value: "17 to 62 THB; Thai cap 17 to 45 from 1 Jan 2027" },
     ],
     chips: ["Kolun.h", "K. Panich", "Dinso"],
     photo: "/photos/food-b9-phra-nakhon.jpg",

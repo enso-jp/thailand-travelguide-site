@@ -43,7 +43,7 @@ export const WAVE12_ITINERARY_PAGES: Page[] = [
     photo: '/photos/old-city.jpg',
     paragraphs: [
       'A Bangkok stopover is known for one royal river morning, one market day, and one skyline night. Sleep Sukhumvit for the BTS or riverside for boats. Day 1 stays in [Rattanakosin](/bangkok/old-city-rattanakosin): Grand Palace and Wat Phra Kaew 500 THB via Mani Noppharat Gate at 08:30, [Wat Pho](/attractions/wat-pho) 300 THB, then the Tha Tien crossing to [Wat Arun](/attractions/wat-arun) at 200 THB plus the 5 THB ferry. Dinner is Wang Lang or [Yaowarat](/thai-food/yaowarat-chinatown-food-walk) via MRT Wat Mangkon Exit 1.',
-      'Day 2 is [Chatuchak](/attractions/chatuchak-weekend-market) on Saturday or Sunday, or [Or Tor Kor](/thai-food/or-tor-kor-and-bangkok-fresh-markets) any day, both at MRT Kamphaeng Phet Exits 2 and 3. Add Jim Thompson House on Soi Kasemsan 2 (BTS National Stadium) in the afternoon. Night food is the [Banthat Thong](/thai-food/banthat-thong-road-food-strip) strip. Day 3 is Khlong Lat Mayom on a weekend morning, or a [Talat Noi](/thai-food/wang-lang-and-talat-noi) walk, then Mahanakhon SkyWalk or Octave at Bangkok Marriott Hotel Sukhumvit, Sukhumvit Soi 57, BTS Thong Lo Exit 3. A 2026 BTS tap is 17 to 62 THB.',
+      'Day 2 is [Chatuchak](/attractions/chatuchak-weekend-market) on Saturday or Sunday, or [Or Tor Kor](/thai-food/or-tor-kor-and-bangkok-fresh-markets) any day, both at MRT Kamphaeng Phet Exits 2 and 3. Add Jim Thompson House on Soi Kasemsan 2 (BTS National Stadium) in the afternoon. Night food is the [Banthat Thong](/thai-food/banthat-thong-road-food-strip) strip. Day 3 is Khlong Lat Mayom on a weekend morning, or a [Talat Noi](/thai-food/wang-lang-and-talat-noi) walk, then Mahanakhon SkyWalk or Octave at Bangkok Marriott Hotel Sukhumvit, Sukhumvit Soi 57, BTS Thong Lo Exit 3. A 2026 BTS tap is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals.',
     ],
     days: [
       {
@@ -563,7 +563,7 @@ export const WAVE12_ITINERARY_PAGES: Page[] = [
         table: {
           headers: ['Block', 'Sleep', 'Transport'],
           rows: [
-            ['Bangkok, 3 nights', 'Sukhumvit or riverside', 'BTS 17 to 62 THB; river boat'],
+            ['Bangkok, 3 nights', 'Sukhumvit or riverside', 'BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals; river boat'],
             ['Khao Sok, 2 nights', '1 valley + 1 Cheow Lan raft house', 'URT flight; 90-minute van; 300 THB park'],
             ['Krabi, 4 nights', 'Railay and Ao Nang, or Lanta', '2.5-hour van; out KBV'],
           ],
@@ -646,7 +646,7 @@ export const WAVE12_ITINERARY_PAGES: Page[] = [
       {
         n: 3,
         title: 'SEA LIFE at Siam',
-        body: 'SEA LIFE Ocean World at Siam Paragon. BTS if the kids can stand a short tap ride (17 to 62 THB).',
+        body: 'SEA LIFE Ocean World at Siam Paragon. BTS if the kids can stand a short tap ride (17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals).',
         photo: '/photos/siam.jpg',
       },
       {
@@ -1097,7 +1097,7 @@ export const WAVE12_ITINERARY_PAGES: Page[] = [
         table: {
           headers: ['Days', 'Block', 'Move'],
           rows: [
-            ['1 to 4', 'Bangkok temples, Chinatown, markets', 'BTS 17 to 62 THB; river boat'],
+            ['1 to 4', 'Bangkok temples, Chinatown, markets', 'BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals; river boat'],
             ['5', 'Ayutthaya day or SRT 9 north', 'Train 60 to 90 minutes, or about 12 hours sleeper'],
             ['6 to 10', 'Chiang Mai and Chiang Rai, or Pai', 'GreenBus 3 to 3.5 hours; Pai van 3 to 4.5 hours'],
             ['11 to 14', 'Khao Sok and Krabi', 'Fly HKT, KBV, or URT; lake park 300 THB'],

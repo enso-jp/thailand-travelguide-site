@@ -142,6 +142,7 @@ const REQUIRED_ROUTES = [
   '/plan/hat-yai-and-songkhla',
   '/plan/packing-for-the-heat',
   '/plan/bangkok-shopping',
+  '/plan/land-borders',
   '/plan/domestic-flights-and-baggage',
   '/plan/scooters-and-road-rules',
   '/plan/songkran-and-public-holidays',

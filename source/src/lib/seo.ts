@@ -150,6 +150,7 @@ const TITLE_CORE: Record<string, string> = {
   '/plan/hat-yai-and-songkhla': 'Hat Yai and Songkhla: Markets, Beach, and Trains',
   '/plan/packing-for-the-heat': 'Packing for Thailand Heat: Clothes, Rain, Temples',
   '/plan/bangkok-shopping': 'Bangkok Shopping: Malls, Markets, and VAT Refund',
+  '/plan/land-borders': 'Thailand Land Borders: Hours, Visas, Closures',
   '/privacy': 'Privacy Policy, Analytics, and Affiliate Notes',
   '/resort-living/137-pillars-house': '137 Pillars House Chiang Mai: Wat Gate Teak',
   '/resort-living/amanpuri': 'Amanpuri Phuket: Private Cove Pavilion Resort',

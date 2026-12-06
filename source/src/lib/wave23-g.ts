@@ -20,7 +20,7 @@ export const WAVE23_G: Page[] = [
     chips: ['Two capitals', '90-min hop', 'No beach'],
     photo: '/photos/bangkok.jpg',
     paragraphs: [
-      'Five Bangkok nights and a hop to Ho Chi Minh City make a two-capital trip with no beach. Sleep five nights using [where to stay](/bangkok/where-to-stay) near a BTS exit so the [old-city river temples](/bangkok/old-city-rattanakosin) sit on a full morning (BTS 17 to 62 THB) and the 90-minute hop is not the same dawn. File the [Thailand Digital Arrival Card (TDAC)](/plan/visas-and-tdac) before you fly.',
+      'Five Bangkok nights and a hop to Ho Chi Minh City make a two-capital trip with no beach. Sleep five nights using [where to stay](/bangkok/where-to-stay) near a BTS exit so the [old-city river temples](/bangkok/old-city-rattanakosin) sit on a full morning (BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals) and the 90-minute hop is not the same dawn. File the [Thailand Digital Arrival Card (TDAC)](/plan/visas-and-tdac) before you fly.',
       'The hop to Ho Chi Minh is about 90 minutes from BKK to SGN. Book the BKK to SGN hop on Trip.com or with your airline. City notes sit on [Ho Chi Minh City on Vietnam TravelGuide](https://vietnam-travelguide.com/ho-chi-minh-city/). Keep Phuket and Samui off this pair.',
     ],
     days: [
@@ -40,7 +40,7 @@ export const WAVE23_G: Page[] = [
     sp: 'Read [visas and TDAC](/plan/visas-and-tdac) and the official Vietnam e-visa or exemption pages. For more Vietnam days see [Ho Chi Minh City on Vietnam TravelGuide](https://vietnam-travelguide.com/ho-chi-minh-city/).',
     headers: ['Block', 'Sleep', 'Move'],
     rows: [
-      ['Nights 1 to 5', 'Bangkok', 'BTS 17 to 62 THB; palace morning'],
+      ['Nights 1 to 5', 'Bangkok', 'BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals; palace morning'],
       ['Hop', 'BKK to SGN', 'About 90 minutes; Trip.com or your airline'],
       ['Nights 6 to 9', 'Ho Chi Minh', 'District 1 walk; [Ho Chi Minh City](https://vietnam-travelguide.com/ho-chi-minh-city/)'],
     ],
@@ -132,7 +132,7 @@ export const WAVE23_G: Page[] = [
     facts: [
       ['Split', '4 Bangkok, 4 Chiang Mai, 5 one Vietnam city'],
       ['North hop', 'BKK-CNX about 70 to 75 minutes'],
-      ['Tickets', 'Palace 500 THB; BTS 17 to 62 THB'],
+      ['Tickets', 'Palace 500 THB; BTS 17 to 62 THB; Thai cap 17 to 45 from 1 Jan 2027'],
       ['Entry', 'TDAC plus official Vietnam pages'],
     ],
     chips: ['Two countries', 'No Thai beach', 'One VN city'],
@@ -162,7 +162,7 @@ export const WAVE23_G: Page[] = [
     sp: 'Pick Hanoi or Ho Chi Minh, not both, on a first 14. For coasts see the 16-day page. Official entry steps beat any blog summary.',
     headers: ['Block', 'Sleep', 'Move'],
     rows: [
-      ['Nights 1 to 4', 'Bangkok', 'BTS 17 to 62 THB'],
+      ['Nights 1 to 4', 'Bangkok', 'BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals'],
       ['Nights 5 to 8', 'Chiang Mai', '70 to 75 minutes'],
       ['Nights 9 to 13', 'Hanoi or HCMC', 'Ticket search; [Hanoi on Vietnam TravelGuide](https://vietnam-travelguide.com/hanoi/)'],
     ],
@@ -200,7 +200,7 @@ export const WAVE23_G: Page[] = [
     chips: ['Short hop', 'Hoi An nights', 'No Thai island'],
     photo: '/photos/siam.jpg',
     paragraphs: [
-      'Three Bangkok nights and Hoi An lantern streets make a short week that skips Thai islands. Sleep three nights using [Bangkok where to stay](/bangkok/where-to-stay) near a BTS exit, walk the [old-city river temples](/bangkok/old-city-rattanakosin) on the first full morning (BTS 17 to 62 THB), then fly from Suvarnabhumi to Da Nang. File the [Thailand Digital Arrival Card (TDAC)](/plan/visas-and-tdac).',
+      'Three Bangkok nights and Hoi An lantern streets make a short week that skips Thai islands. Sleep three nights using [Bangkok where to stay](/bangkok/where-to-stay) near a BTS exit, walk the [old-city river temples](/bangkok/old-city-rattanakosin) on the first full morning (BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals), then fly from Suvarnabhumi to Da Nang. File the [Thailand Digital Arrival Card (TDAC)](/plan/visas-and-tdac).',
       'Fly to Da Nang on an international ticket. Sleep Hoi An old town or a Da Nang beach. Notes sit on [Da Nang on Vietnam TravelGuide](https://vietnam-travelguide.com/da-nang/). Do not add Samui or Phuket to this route.',
     ],
     days: [
@@ -217,7 +217,7 @@ export const WAVE23_G: Page[] = [
     sp: 'This is not a Thai-island week. For a longer dual-country coast see [16 days Thailand Vietnam coasts](/itineraries/16-days-thailand-vietnam-coasts).',
     headers: ['Block', 'Sleep', 'Move'],
     rows: [
-      ['Nights 1 to 3', 'Bangkok', 'BTS 17 to 62 THB'],
+      ['Nights 1 to 3', 'Bangkok', 'BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals'],
       ['Nights 4 to 6', 'Hoi An or Da Nang', 'International ticket; [Hoi An on Vietnam TravelGuide](https://vietnam-travelguide.com/hoi-an/)'],
     ],
     portraits: [
@@ -254,7 +254,7 @@ export const WAVE23_G: Page[] = [
     chips: ['One Thai sea', 'One VN coast', 'TDAC first'],
     photo: '/photos/longtail-andaman.jpg',
     paragraphs: [
-      'One Thai monsoon coast and one Vietnam coast share these 16 days. Sleep three nights in [Bangkok](/bangkok/where-to-stay) so the [old-city river temples](/bangkok/old-city-rattanakosin) happen before you fly to Phuket or Samui (BTS 17 to 62 THB). File the [Thailand Digital Arrival Card (TDAC)](/plan/visas-and-tdac).',
+      'One Thai monsoon coast and one Vietnam coast share these 16 days. Sleep three nights in [Bangkok](/bangkok/where-to-stay) so the [old-city river temples](/bangkok/old-city-rattanakosin) happen before you fly to Phuket or Samui (BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals). File the [Thailand Digital Arrival Card (TDAC)](/plan/visas-and-tdac).',
       'Pick [Phuket](/phuket/where-to-stay) (HKT about 80 minutes, Andaman November to April) or [Samui](/koh-samui/where-to-stay) (USM premium, Gulf January to September). Six Thai beach nights. Then hop to Da Nang or another Vietnam coast on an international ticket. Notes sit on [Da Nang on Vietnam TravelGuide](https://vietnam-travelguide.com/da-nang/). Keep Andaman and Gulf off the same Thailand half.',
     ],
     days: [

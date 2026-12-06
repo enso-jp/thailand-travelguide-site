@@ -42,7 +42,7 @@ export const wave7Pages: Page[] = [
     photo: '/photos/bangkok.jpg',
     paragraphs: [
       'The classic first trip is Bangkok, Chiang Mai, and one south coast. Ten nights is enough for that. It is not enough for two seas. Sleep three nights in Bangkok, three in Chiang Mai, then four on the coast the monsoon allows. Book hotel bases, not a new room every night.',
-      'Fly the long legs. Bangkok to Chiang Mai is about 70 minutes. The useful night train is SRT 9 northbound (Krung Thep Aphiwat to Chiang Mai, about 18:40 to 07:15) and SRT 10 southbound (Chiang Mai to Krung Thep Aphiwat, about 18:20 to 06:30), about 12 hours, if you want to save a day-room. The south hop is a second flight: CNX or BKK to HKT or KBV in winter, USM in the Gulf summer. A 2026 BTS tap is 17 to 62 THB. Grand Palace is 500 THB. Wat Pho is 300 THB.',
+      'Fly the long legs. Bangkok to Chiang Mai is about 70 minutes. The useful night train is SRT 9 northbound (Krung Thep Aphiwat to Chiang Mai, about 18:40 to 07:15) and SRT 10 southbound (Chiang Mai to Krung Thep Aphiwat, about 18:20 to 06:30), about 12 hours, if you want to save a day-room. The south hop is a second flight: CNX or BKK to HKT or KBV in winter, USM in the Gulf summer. A 2026 BTS tap is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. Grand Palace is 500 THB. Wat Pho is 300 THB.',
     ],
     days: [
       {
@@ -116,7 +116,7 @@ export const wave7Pages: Page[] = [
         table: {
           headers: ['Block', 'Sleep', 'Transport'],
           rows: [
-            ['Bangkok, 3 nights', 'Sukhumvit or riverside', 'ARL, BTS 17 to 62 THB, river boat'],
+            ['Bangkok, 3 nights', 'Sukhumvit or riverside', 'ARL, BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals, river boat'],
             ['Chiang Mai, 3 nights', 'Old City or Nimman', 'BKK-CNX flight or SRT 9/10'],
             ['Andaman, 4 nights', 'Phuket west coast or Ao Nang / Railay', 'HKT or KBV, then car or longtail'],
             ['Gulf, 4 nights', 'Samui plus an optional Tao night', 'USM, then Lomprayah'],

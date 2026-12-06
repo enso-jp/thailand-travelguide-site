@@ -49,7 +49,7 @@ export const wave22Pages: Page[] = [
     facts: [
       { label: "Default", value: "Sukhumvit Nana to Phrom Phong" },
       { label: "River", value: "Charoenkrung and the hotel piers" },
-      { label: "Rail tap", value: "2026 BTS 17 to 62 THB" },
+      { label: "Rail tap", value: "17 to 62 THB; Thai cap 17 to 45 from 1 Jan 2027" },
       { label: "Airport car", value: "BKK hotel van often 1,200 to 2,000 THB" },
     ],
     chips: [
@@ -61,7 +61,7 @@ export const wave22Pages: Page[] = [
     geo: { lat: 13.756, lon: 100.502, containedIn: "Bangkok" },
     paragraphs: [
       "Pick the BTS exit before the brand. [Sukhumvit](/bangkok/sukhumvit) is the first-timer default: Nana for short stays, Asok for the MRT interchange, Phrom Phong for a calmer walk, Thong Lo for dinner. [Riverside and Charoenkrung](/bangkok/riverside-charoenkrung) wins if you want a hotel pier, and [Siam and Silom](/bangkok/siam-silom) sits on the mall interchange. [Old City stays](/bangkok/old-city-rattanakosin) only if the palace morning is the whole trip.",
-      "A 2026 BTS tap is 17 to 62 THB. After midnight the train stops; Grab from Soi 11 to Thonglor is often 80 to 160 THB. Do not rent a scooter on Sukhumvit Road. Book the first two nights on Trip.com near a named BTS exit, then move if the river or Chiang Mai is next.",
+      "A 2026 BTS tap is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. After midnight the train stops; Grab from Soi 11 to Thonglor is often 80 to 160 THB. Do not rent a scooter on Sukhumvit Road. Book the first two nights on Trip.com near a named BTS exit, then move if the river or Chiang Mai is next.",
     ],
     sections: [
       {
@@ -116,7 +116,7 @@ export const wave22Pages: Page[] = [
   {
     path: "/bangkok/getting-around",
     title: "Getting around Bangkok",
-    description: "Bangkok transit in 2026: BTS taps 17 to 62 THB, MRT one-stop hops, Airport Rail Link to Phaya Thai, and Chao Phraya boats from Saphan Taksin.",
+    description: "Bangkok transit: a BTS single journey is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. ARL to Phaya Thai, boats from Saphan Taksin.",
     lede: "**From Don Mueang, take the Red Line, not a taxi.** It runs from the terminal skywalk to Krung Thep Aphiwat in about 17 minutes for 33 THB, with no traffic. In town, use the BTS and MRT by day and Grab after midnight.",
     schema: 'TouristDestination',
     crumbs: [
@@ -127,7 +127,7 @@ export const wave22Pages: Page[] = [
     facts: [
       { label: "DMK Red Line", value: "33 THB, about 17 min to Krung Thep Aphiwat, 05:00 to midnight" },
       { label: "DMK taxi", value: "Meter plus 50 THB airport fee plus tolls; rush hour can pass an hour" },
-      { label: "BTS tap", value: "17 to 62 THB in 2026" },
+      { label: "BTS tap", value: "17 to 62 THB; Thai cap 17 to 45 from 1 Jan 2027" },
       { label: "ARL", value: "About 30 minutes BKK to Phaya Thai" },
       { label: "River", value: "Orange-flag boat from Saphan Taksin" },
       { label: "After 00:00", value: "Grab; the Skytrain has stopped" },
@@ -140,7 +140,7 @@ export const wave22Pages: Page[] = [
     photo: "/photos/bts.jpg",
     geo: { lat: 13.756, lon: 100.502, containedIn: "Bangkok" },
     paragraphs: [
-      "Tap in on the BTS for Sukhumvit, Siam, and Silom; use the MRT for Chatuchak (Kamphaeng Phet), Hua Lamphong, and the Asok interchange. A 2026 adult tap is 17 to 62 THB; the Airport Rail Link from Suvarnabhumi to Phaya Thai is about 30 minutes. From Phaya Thai, one BTS hop reaches Siam.",
+      "Tap in on the BTS for Sukhumvit, Siam, and Silom; use the MRT for Chatuchak (Kamphaeng Phet), Hua Lamphong, and the Asok interchange. A BTS single journey is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. The Airport Rail Link from Suvarnabhumi to Phaya Thai is about 30 minutes. From Phaya Thai, one BTS hop reaches Siam.",
       "Chao Phraya orange-flag boats start at Saphan Taksin (BTS), and the Tha Tien crossing to Wat Arun is 5 THB. Grab replaces the train after midnight; Soi 11 to Thonglor is often 80 to 160 THB. Skip rented scooters on the frontage roads, and pair this page with [Grab and BTS](/plan/grab-and-bts) for app notes.",
     ],
     sections: [
@@ -206,7 +206,7 @@ export const wave22Pages: Page[] = [
       { label: "Cool dry", value: "November to February" },
       { label: "Hot", value: "March to May; Songkran mid-April" },
       { label: "Rain", value: "May to October, short storms" },
-      { label: "BTS", value: "Still 17 to 62 THB in any month" },
+      { label: "BTS", value: "17 to 62 THB; Thai cap 17 to 45 from 1 Jan 2027" },
     ],
     chips: [
       "Nov to Feb",
@@ -217,7 +217,7 @@ export const wave22Pages: Page[] = [
     geo: { lat: 13.756, lon: 100.502, containedIn: "Bangkok" },
     paragraphs: [
       "Bangkok is a city first, and you can land any month. November to February is cooler and the usual first-trip window, and March can hold farm-burn haze that blows south from the north. April heat plus [Songkran](/plan/songkran-and-public-holidays) closes a calm palace morning, and May to October brings short, hard rain, not an Andaman boat cancel.",
-      "Temple dress still applies in rain, and a 2026 BTS tap stays 17 to 62 THB. Pair this page with [when to go](/plan/when-to-go) if you are also picking a coast, and do not combine Bangkok rain week with a Phi Phi boat the same calendar.",
+      "Temple dress still applies in rain, and a 2026 BTS tap stays 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. Pair this page with [when to go](/plan/when-to-go) if you are also picking a coast, and do not combine Bangkok rain week with a Phi Phi boat the same calendar.",
     ],
     sections: [
       {

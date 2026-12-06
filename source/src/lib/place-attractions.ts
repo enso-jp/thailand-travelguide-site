@@ -328,7 +328,7 @@ function a(
 
 export const ATTRACTIONS: Record<PlacePath, PlaceAttraction[]> = {
   '/bangkok': [
-    a('grand-palace', 'Grand Palace and Wat Phra Kaew', 'พระบรมมหาราชวัง', 'The royal compound and Wat Phra Kaew open at Mani Noppharat Gate from 08:30 to 15:30. Foreign tickets are 500 THB. Pair Wat Pho after this visit, not Chatuchak.', '/attractions/grand-palace-and-wat-phra-kaew', '/photos/grand-palace.jpg', '2 to 3 hours', '500 THB', 5),
+    a('grand-palace', 'Grand Palace and Wat Phra Kaew', 'พระบรมมหาราชวัง', 'The royal compound and Wat Phra Kaew open at Mani Noppharat Gate from 08:30 to 16:30, last tickets 15:30. Foreign tickets are 500 THB. In December 2026, check the palace calendar before you go. Pair Wat Pho after this visit, not Chatuchak.', '/attractions/grand-palace-and-wat-phra-kaew', '/photos/grand-palace.jpg', '2 to 3 hours', '500 THB', 5),
     a('wat-pho', 'Wat Pho', 'วัดโพธิ์', 'Wat Pho is known for the Reclining Buddha and the massage school next to the Grand Palace. The temple ticket is 300 THB, and a 30-minute table at the school desk is 340 THB.', '/attractions/wat-pho', '/photos/wat-pho.jpg', '90 minutes', '300 THB', 5),
     a('wat-arun', 'Wat Arun', 'วัดอรุณ', 'Wat Arun is the riverside prang you reach from Tha Tien on the 5 THB orange ferry. Climbing the prang costs 200 THB. Go before 09:00 or at dusk.', '/attractions/wat-arun', '/photos/wat-arun-night.jpg', '1 hour', '200 THB', 5),
     a('chatuchak', 'Chatuchak Weekend Market', 'ตลาดนัดจตุจักร', 'Chatuchak is the Saturday and Sunday market at BTS Mo Chit or MRT Chatuchak Park. Arrive between 09:00 and 12:00 if you want to walk before the heat.', '/attractions/chatuchak-weekend-market', '/photos/chatuchak.jpg', '3 to 4 hours', 'Free entry', 4),

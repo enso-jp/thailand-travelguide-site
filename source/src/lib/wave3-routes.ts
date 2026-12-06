@@ -1625,40 +1625,48 @@ export const wave3Pages: Page[] = [
     path: '/plan/songkran-and-public-holidays',
     title: 'Songkran and public holidays',
     description:
-      'Songkran is Thailand\'s New Year water festival, 13 to 15 April. Trains and hotels sell out. Banks close. Buddhist holy days ban alcohol sales.',
-    lede: 'Songkran is the Thai New Year water festival, 13 to 15 April. Book it on purpose, or leave the Old City that week. Thai holidays close banks and Immigration, not noodle shops. Buddhist holy days ban alcohol sales.',
+      'Songkran 2027 is Tuesday 13 to Thursday 15 April on the Bank of Thailand list. Trains and hotels sell out. Banks close. Buddhist holy days ban alcohol sales.',
+    lede: 'Songkran is the Thai New Year water festival, Tuesday 13 to Thursday 15 April 2027. Book it on purpose, or leave the Old City that week. Thai holidays close banks and Immigration, not noodle shops.',
     schema: 'Article',
     crumbs: [
       { name: 'Plan', href: '/plan' },
       { name: 'Songkran and public holidays', href: '/plan/songkran-and-public-holidays' },
     ],
     facts: [
-      { label: 'Songkran 2026', value: 'Monday 13 to Wednesday 15 April' },
+      { label: 'Songkran 2027', value: 'Tuesday 13 to Thursday 15 April' },
       { label: 'What closes', value: 'Banks, government, many Immigration counters' },
       { label: 'What stays open', value: 'Malls, 7-Eleven, restaurants, most boats' },
-      { label: 'Alcohol bans', value: 'Makha, Visakha, Asahna, Khao Phansa, Wan Ok Phansa' },
+      { label: '16 Dec 2026', value: 'Extra holiday for banks and specialized institutions' },
     ],
-    chips: ['13-15 April', 'Book trains early', 'Dry holy days'],
+    chips: ['13 to 15 April 2027', 'Book trains early', 'Dry holy days'],
     photo: '/photos/bangkok.jpg',
     paragraphs: [
-      'Songkran is known as the mid-April water festival that sells out trains and hotels. The Bank of Thailand 2026 holiday list runs to 19 dates plus substitution Mondays when a holiday hits a weekend. Songkran 2026 is 13 to 15 April. New Year stacked into a long break at the start of January. Father\'s Day on Saturday 5 December picked up a Monday 7 December substitution. Check the BOT PDF the month you fly. Cabinets add bridge days.',
+      'Songkran is known as the mid-April water festival that sells out trains and hotels. On the Bank of Thailand list for 2027, Songkran is Tuesday 13 to Thursday 15 April. That notification has 18 dates, including Monday substitutions when a holiday falls on a weekend. Wednesday 16 December 2026 is an extra special holiday for financial institutions and specialized financial institutions. It sits on the Bank of Thailand holiday page, not inside the 2027 list. Check that page the month you fly. Cabinets can still add bridge days.',
       'Songkran is a water festival, not a temple circuit in the Old City. Chiang Mai moat, Bangkok Khao San, and Pai turn into hose fights. If that is why you came, book the stay and the train 90 days out (SRT advance window). If it is not, leave the Old City or leave the north that week.',
     ],
     sections: [
       {
         id: 'calendar',
-        title: '2026 dates that change a trip',
+        title: '2027 bank holidays',
         table: {
           headers: ['Date', 'Holiday', 'Planner note'],
           rows: [
-            ['1 to 2 Jan 2026', 'New Year plus a bridge day', 'Five-day New Year stack with 31 Dec 2025. Domestic flights fat.'],
-            ['3 Mar 2026', 'Makha Bucha', 'Nationwide alcohol sales ban for the holy day'],
-            ['13 to 15 Apr 2026', 'Songkran', 'Water. Sold-out sleepers. Wet phones. Book or avoid.'],
-            ['1 May 2026', 'Labour Day', 'Banks and private sector close. Many government offices open'],
-            ['31 May and 1 Jun 2026', 'Visakha Bucha plus Monday substitution', 'Sunday holy day, Monday off. Alcohol ban on the holy day'],
-            ['29 to 30 Jul 2026', 'Asahna Bucha and Khao Phansa', 'Two dry days. Khao Phansa is government-heavy'],
-            ['26 Oct 2026', 'Wan Ok Phansa', 'Alcohol ban. Not always an office holiday'],
-            ['5 and 7 Dec 2026', 'Father\'s Day / National Day plus Monday', 'Bangkok weekend crowds move'],
+            ['Fri 1 Jan', 'New Year\'s Day', 'New Year travel. Domestic flights fill.'],
+            ['Mon 22 Feb', 'Substitution for Makha Bucha (Sun 21 Feb)', 'Alcohol ban on the Sunday holy day'],
+            ['Tue 6 Apr', 'Chakri Memorial Day', 'Banks close. Temples still take a morning'],
+            ['Tue 13 to Thu 15 Apr', 'Songkran Festival', 'Water. Sold-out sleepers. Book or avoid the Old City.'],
+            ['Mon 3 May', 'Substitution for National Labor Day (Sat 1 May)', 'Banks close on the Monday'],
+            ['Tue 4 May', 'Coronation Day', 'Back to back with the Monday off'],
+            ['Thu 20 May', 'Visakha Bucha Day', 'Alcohol ban on the holy day'],
+            ['Thu 3 Jun', 'Queen Suthida\'s birthday', 'Banks close'],
+            ['Mon 19 Jul', 'Substitution for Asarnha Bucha (Sun 18 Jul)', 'Alcohol ban on the Sunday holy day'],
+            ['Wed 28 Jul', 'King\'s birthday', 'Banks close'],
+            ['Thu 12 Aug', 'Queen Sirikit\'s birthday and Mother\'s Day', 'Banks close'],
+            ['Wed 13 Oct', 'King Bhumibol Memorial Day', 'Banks close'],
+            ['Mon 25 Oct', 'Substitution for Chulalongkorn Day (Sat 23 Oct)', 'Banks close on the Monday'],
+            ['Mon 6 Dec', 'Substitution for Father\'s Day and National Day (Sun 5 Dec)', 'Bangkok weekend crowds move'],
+            ['Fri 10 Dec', 'Constitution Day', 'Banks close'],
+            ['Fri 31 Dec', 'New Year\'s Eve', 'The next New Year stack starts here'],
           ],
         },
       },
@@ -1667,7 +1675,8 @@ export const wave3Pages: Page[] = [
         title: 'What actually breaks',
         paragraphs: [
           'Immigration extensions that land on a holiday move to the next working day. Do not assume a specific office is open. TDAC is digital and does not care about Songkran. Park booths and Fine Arts sites usually sell tickets. Erawan and Cheow Lan still want cash when the ATMs have queues.',
-          'Alcohol bans on the five Buddhist holy days are 24 hours and nationwide. Fines hit the vendor. Your beach club will sell food and shrug. Election windows in 2026 add extra dry hours. Confirm dry hours that week.',
+          'Alcohol bans on Makha Bucha, Visakha Bucha, Asarnha Bucha, Khao Phansa, and Wan Ok Phansa are 24 hours and nationwide. The bank holiday can fall on the next Monday when the holy day is a Sunday. Fines hit the vendor. Your beach club will sell food and shrug. Confirm dry hours that week.',
+          'The Islamic Bank of Thailand also closes for Eid al-Fitr and Eid al-Adha when the Sheikhul Islam Office announces them and the day is not already a listed holiday or a weekend. Branches in Narathiwat, Pattani, Yala, Satun, and Songkhla add those days plus Chinese New Year on the same rule.',
           'Chinese New Year is not a Thai public holiday and still fills Phuket and Samui with regional visitors. Thai long weekends fill Hua Hin and Kanchanaburi. Island boats keep a board.',
         ],
       },
@@ -2028,7 +2037,7 @@ export const wave3Pages: Page[] = [
           '**Floods:** November and December are when Hat Yai streets flood. A red-alert week is a reason to move the flight, not to wade to the station.',
           '**Coast choice:** this is not the Andaman calendar. Month notes for the wider trip are on [monsoon and burn season](/plan/monsoon-and-burn-season).',
           '**Safety:** the UK FCDO page, still current on 2 December 2026, advises against all but essential travel to Pattani, Yala, Narathiwat, and the Songkhla districts of Chana, Thepha, Na Thawi, and Saba Yoi. It also advises against the Hat Yai to Padang Besar train. Hat Yai city and Songkhla town are not those four districts. Read your own government\'s current advice before you go.',
-          '**Border rules:** a land crossing is still an entry. Read [visas and TDAC](/plan/visas-and-tdac) before you use Sadao as a border run.',
+          '**Border rules:** a land crossing is still an entry. Hours, the twice-a-year limit, and the Padang Besar train warning are on [land borders](/plan/land-borders). Read [visas and TDAC](/plan/visas-and-tdac) before you use Sadao as a border run.',
           '**Money:** the airport city van is 100 THB. Cards work in malls. Keep cash for stalls. ATM fees are on [money, ATMs, and PromptPay](/plan/money-atms-and-promptpay).',
           '**SIM:** buy at the airport or a mall counter before you need a map. Packs are on [eSIM and SIM cards](/plan/esim-and-sim-cards).',
           '**Bags on the hop:** cabin limits are on [domestic flights](/plan/domestic-flights-and-baggage).',
@@ -2150,7 +2159,7 @@ export const wave3Pages: Page[] = [
         bullets: [
           '**Grand Palace list:** no sleeveless shirts, vests, short tops, see-through tops, shorts, torn pants, tight pants, bike pants, mini skirts, pants-skirts, or sleepwear. That list is on the palace site.',
           '**Shoes:** slip-ons. They come off at the chapel door. Sandals are not on the banned list.',
-          '**Ticket:** 500 THB for foreign adults, including Wat Phra Kaew and the textile museum. Open 08:30 to 15:30. The gate notes are on the [Grand Palace page](/attractions/grand-palace-and-wat-phra-kaew).',
+          '**Ticket:** 500 THB for foreign adults, including Wat Phra Kaew and the textile museum. Open 08:30 to 16:30, last tickets 15:30. The gate notes are on the [Grand Palace page](/attractions/grand-palace-and-wat-phra-kaew).',
         ],
       },
       {
@@ -2239,7 +2248,7 @@ export const wave3Pages: Page[] = [
       },
       {
         q: 'What is the dress code at Thai temples and the Grand Palace?',
-        a: 'Cover shoulders and knees, and remove shoes at the hall. The Grand Palace also refuses sleeveless tops, shorts, torn or tight pants, bike pants, mini skirts, pants-skirts, and sleepwear. The foreign ticket is 500 THB, and the gate is open 08:30 to 15:30.',
+        a: 'Cover shoulders and knees, and remove shoes at the hall. The Grand Palace also refuses sleeveless tops, shorts, torn or tight pants, bike pants, mini skirts, pants-skirts, and sleepwear. The foreign ticket is 500 THB. The gate is open 08:30 to 16:30, and the last tickets are at 15:30.',
       },
       {
         q: 'Do I need mosquito repellent for dengue?',
@@ -2419,6 +2428,176 @@ export const wave3Pages: Page[] = [
       {
         q: 'Is Chatuchak open on weekdays?',
         a: 'The full market is Saturday and Sunday, 09:00 to 18:00. Weekdays open only parts of the grid. Use MRT Kamphaeng Phet Exit 1 or Exit 2. Exit 3 is Or Tor Kor.',
+      },
+    ],
+  },
+  {
+    path: '/plan/land-borders',
+    title: "Crossing Thailand's land borders",
+    description:
+      'Plan a land crossing into Thailand: Sadao and Padang Besar hours, the Nong Khai bridge, the Cambodia closure, TDAC, and the twice-a-year limit.',
+    lede: "Thailand's land borders are known for the Sadao road gate into Malaysia and the Nong Khai bridge into Laos. They fit a crossing you planned, after you file TDAC and check which gates are open.",
+    schema: 'Article',
+    crumbs: [
+      { name: 'Plan', href: '/plan' },
+      { name: 'Land borders', href: '/plan/land-borders' },
+    ],
+    facts: [
+      { label: 'Sadao', value: 'Daily 05:00 to 23:00. New post from 11 July 2026' },
+      { label: 'Padang Besar', value: 'Daily 05:00 to 21:00 on the Immigration list' },
+      { label: 'Nong Khai', value: 'Friendship Bridge, daily 06:00 to 22:00' },
+      { label: 'Cambodia', value: 'Land crossings suspended. FCDO current 5 Dec 2026' },
+    ],
+    chips: ['Sadao', 'Nong Khai', 'Cambodia closed'],
+    photo: '/photos/lb-sadao.jpg',
+    paragraphs: [
+      'File TDAC before the gate, then use a crossing that is actually open. Malaysia is the working road border. Laos is the Nong Khai bridge. Cambodia is not a land plan while the crossings are suspended.',
+      'The south base is [Hat Yai and Songkhla](/plan/hat-yai-and-songkhla). Stamps, funds, and the form sit on [visas and TDAC](/plan/visas-and-tdac).',
+    ],
+    sections: [
+      {
+        id: 'malaysia',
+        title: 'Malaysia: Sadao and Padang Besar',
+        paragraphs: [
+          'Hat Yai is the town for this border. TAT puts Hat Yai about 60 km from the Sadao immigration checkpoint. Sleep there, then ride to the gate. Do not treat the Hat Yai to Padang Besar train as the ordinary way across.',
+        ],
+        table: {
+          headers: ['Crossing', 'Hours', 'What to know'],
+          rows: [
+            [
+              'Sadao road, opposite Bukit Kayu Hitam',
+              'Daily 05:00 to 23:00 Thai time',
+              'The Interior announcement of 8 July 2026 opened a new permanent crossing between boundary markers 23/9 and 23/10 from 11 July 2026, and closed the old crossing between markers 22 and 23. A Thairath report of that announcement also prints 06:00 to 24:00 Malaysian time. Malaysia is one hour ahead.',
+            ],
+            [
+              'Padang Besar road and rail',
+              'Daily 05:00 to 21:00',
+              'The Immigration Bureau checkpoint list gives one Padang Besar post, not a separate rail window. That list on immigration.go.th is dated 24 February 2020, so recheck it. The FCDO names the Hat Yai to Padang Besar train on this border.',
+            ],
+          ],
+        },
+        bullets: [
+          '**UK advice, still current at 5 December 2026:** the FCDO advises against all but essential travel to Pattani Province, Yala Province, Narathiwat Province, and the districts of Chana, Thepa, Na Thawi and Saba Yoi in southern Songkhla Province.',
+          '**The train line:** the same page advises against all but essential travel on the Hat Yai to Padang Besar train line that runs through these provinces, because of regular attacks in the provinces by the border with Malaysia. The page was updated 12 October 2026.',
+          '**Hat Yai city:** those lines do not name Hat Yai city. They do name the train south of it. Read your own government\'s current advice. The town page is [Hat Yai and Songkhla](/plan/hat-yai-and-songkhla).',
+        ],
+      },
+      {
+        id: 'cambodia',
+        title: 'Cambodia: the land gates are suspended',
+        paragraphs: [
+          'Do not book a land ticket into Cambodia. On the FCDO Thailand page, still current at 5 December 2026, land borders and crossings between Thailand and Cambodia remain suspended.',
+        ],
+        bullets: [
+          '**Where:** the FCDO advises against all but essential travel to areas within 20km of the land border with Cambodia.',
+          '**What the page says happened:** fighting occurred along parts of the border in July 2025, and further clashes took place in early December, involving rocket and artillery fire. Tourist sites close to the border, including the Khao Phra Wihan Preah Vihear temple, the Ta Kwai Ta Krabey temple and the Ta Muen Thom Tamone Thom temple, are closed. There are unexploded landmines in the area. The page says travel to affected border regions should be avoided.',
+          '**No reopening date:** on 31 October 2026 Prime Minister Anutin Charnvirakul said he could not state when the border can reopen. Thai PBS World reported that it had been completely closed since June of the previous year, and that all seven checkpoints were shut to people and to goods.',
+          '**Printed hours are not an open gate:** the Immigration list still shows Ban Khlong Luek at Aranyaprathet, opposite Poipet, daily 06:00 to 22:00, and Hat Lek in Trat daily 06:00 to 22:00. Ordinary trains 275 and 279 still leave Hua Lamphong for the Thai town of Aranyaprathet, at 05:55 and 13:05, about 4 to 5 hours on a timetable sample updated 6 January 2026. Confirm them on SRT. That ride does not continue into Cambodia.',
+        ],
+      },
+      {
+        id: 'laos',
+        title: 'Laos: Nong Khai and the other bridges',
+        paragraphs: [
+          'The main crossing from Bangkok is the First Thai-Lao Friendship Bridge at Nong Khai, toward Vientiane. The Immigration list prints that checkpoint daily from 06:00 to 22:00. The list is the 24 February 2020 page, so recheck it before you ride.',
+        ],
+        table: {
+          headers: ['Train', '2026 timetable sample', 'Border note'],
+          rows: [
+            [
+              'Special Express 25',
+              '20:25 from Krung Thep Aphiwat, scheduled 06:25 at Nong Khai, 10 hours',
+              'The scheduled arrival sits inside the 06:00 to 22:00 window. A late train can still miss a same-morning plan. Confirm the set on SRT.',
+            ],
+            [
+              'Express 75',
+              '08:45 from Krung Thep Aphiwat, scheduled 17:30 at Nong Khai, 8 hours 45 minutes',
+              'Daylight. The bridge checkpoint is a separate stop from Nong Khai station.',
+            ],
+          ],
+        },
+        bullets: [
+          '**Laos rules:** the FCDO says not all land border crossings into Laos are open to foreign nationals. Even if the crossing is open, you may need a visa for Laos in advance. Check Laos entry rules before you leave the Thai side.',
+          '**Other bridges on the same list:** the Second Friendship Bridge at Mukdahan, daily 06:00 to 22:00. The Third Friendship Bridge at Nakhon Phanom, daily 06:00 to 22:00. Chong Mek in Ubon Ratchathani, daily 06:00 to 20:00. Confirm the bus on the day.',
+          '**After the stamp:** if you sleep on the Thai side, the dish map is [Nong Khai food](/thai-food/nong-khai). Train types for the rest of the country are on [trains and ferries](/plan/trains-and-ferries).',
+        ],
+      },
+      {
+        id: 'tdac',
+        title: 'TDAC and the land-border limit',
+        paragraphs: [
+          'A land arrival is still an entry. The TDAC manual says every foreigner entering by land, air, or sea must submit a card, within 3 days of arrival including the arrival date, at tdac.immigration.go.th. One card covers one entry. It is not a visa.',
+        ],
+        bullets: [
+          '**Who files:** all non-Thai nationals, including children. File a new card every time you enter. Never pay a third-party site.',
+          '**30-day exemption:** from 15 September 2026, TAT says passport holders from 60 countries and territories, including the UK and the US, can be visa-exempt for tourism for up to 30 days. At land checkpoints, that exemption may generally be used no more than twice per calendar year. The limit does not apply to nationals of Malaysia, Brunei Darussalam, Indonesia and Singapore, or to other nationalities the Minister designates.',
+          '**Air:** the UK FCDO entry page says this two-entry restriction does not generally apply to arrivals by air. The officer can still refuse a traveller who does not look like a genuine visitor.',
+          '**15 days:** TAT says Seychelles and Mauritius get 15 days, also generally twice per calendar year at a land checkpoint, unless the Minister designates otherwise.',
+          '**Funds, British passports:** the FCDO says you may be asked for at least 10,000 THB per person or 20,000 THB per family, plus onward or return travel. The wider check, including figures other embassies print, is [visas and TDAC](/plan/visas-and-tdac).',
+          '**Passport:** for a British citizen passport, the FCDO says the expiry date must be at least 6 months after you arrive, with at least 1 blank page.',
+        ],
+      },
+      {
+        id: 'cautions',
+        title: 'Visa runs and scams',
+        bullets: [
+          '**The twice-a-year cap:** a same-day exit and return is still an entry. A desk that promises unlimited visa-exempt land stamps is selling a rule TAT does not print, except for Malaysia, Brunei, Indonesia and Singapore passports.',
+          '**Poipet:** there is no Cambodia visa run while the crossings remain suspended. Do not pay for a van that claims the gate is open.',
+          '**The form:** use tdac.immigration.go.th only. A site that charges a fee to file the card is not the Immigration form.',
+          '**Overstay:** the FCDO says an overstay is fined 500 THB a day, up to 20,000 THB. It can also mean detention, deportation at your own expense, or a ban on re-entry for up to 10 years.',
+          '**Your advice:** the FCDO lines above are the UK page. Read the advice for the passport you carry. The officer at the counter still decides.',
+        ],
+      },
+    ],
+    portraits: [
+      { title: 'Visas and TDAC', href: '/plan/visas-and-tdac', photo: '/photos/lb-stamp.jpg' },
+      { title: 'Hat Yai and Songkhla', href: '/plan/hat-yai-and-songkhla', photo: '/photos/lb-hatyai-b.jpg' },
+      { title: 'Trains and ferries', href: '/plan/trains-and-ferries', photo: '/photos/lb-padang.jpg' },
+      { title: 'Nong Khai food', href: '/thai-food/nong-khai', photo: '/photos/lb-bridge.jpg' },
+    ],
+    affiliates: [
+      stay(
+        'Hat Yai before Sadao',
+        'Trip.com',
+        'Sleep in town, then ride to the checkpoint. TAT puts Hat Yai about 60 km from that gate.',
+        stayLink('hat-yai'),
+        '/photos/lb-hatyai.jpg',
+      ),
+      trains(
+        'Bangkok to Hat Yai',
+        'Trip.com',
+        'Overnight from Krung Thep Aphiwat. This ticket ends at Hat Yai. It is not the Padang Besar line the FCDO names.',
+        trainLink('Bangkok', 'Hat Yai'),
+        '/photos/lb-ktw.jpg',
+      ),
+      klook(
+        'Nong Khai tours',
+        'Klook',
+        'A booked outing if you sleep on the Thai side of the bridge. This is not a border stamp and not a Laos visa.',
+        klookTours('Nong Khai tours'),
+        '/photos/lb-nongkhai.jpg',
+      ),
+    ],
+    faqs: [
+      {
+        q: 'Do you need TDAC at a Thai land border?',
+        a: 'Yes. The Immigration manual says all foreigners entering by land, air, or sea must submit TDAC within 3 days of arrival, including the arrival date, at tdac.immigration.go.th. One card is one entry. It is not a visa.',
+      },
+      {
+        q: 'How many times can you enter Thailand by land without a visa?',
+        a: 'For the 30-day tourism exemption, TAT says generally no more than twice per calendar year at a land checkpoint. That limit does not apply to Malaysia, Brunei, Indonesia and Singapore, or to other nationalities the Minister designates. The UK FCDO says the limit does not generally apply to arrivals by air.',
+      },
+      {
+        q: 'Is the Thailand-Cambodia land border open?',
+        a: 'No. The FCDO page, still current at 5 December 2026, says land borders and crossings remain suspended, and advises against all but essential travel to areas within 20km of that border. On 31 October 2026 the Thai prime minister said he could not state a reopening date.',
+      },
+      {
+        q: 'Can you take the train from Hat Yai to Padang Besar?',
+        a: 'The FCDO advises against all but essential travel on the Hat Yai to Padang Besar train line that runs through Pattani, Yala, Narathiwat, and the districts of Chana, Thepa, Na Thawi and Saba Yoi. The road gates are Sadao, daily 05:00 to 23:00, and Padang Besar, daily 05:00 to 21:00 on the Immigration list.',
+      },
+      {
+        q: 'How do you get from Bangkok to the Laos border?',
+        a: 'Special Express 25 is scheduled from Krung Thep Aphiwat at 20:25, into Nong Khai at 06:25, 10 hours, in a January 2026 timetable sample. Express 75 leaves at 08:45 and is scheduled at 17:30. The Friendship Bridge checkpoint is listed daily 06:00 to 22:00. Confirm the train on SRT.',
       },
     ],
   },

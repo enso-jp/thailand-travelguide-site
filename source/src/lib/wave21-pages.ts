@@ -24,7 +24,7 @@ export const wave21Pages: Page[] = [
       { label: 'Tip', value: 'Type at least two letters in the header search' },
     ],
     paragraphs: [
-      'Use the header search field. Results rank title matches first. A 2026 BTS tap is still 17 to 62 THB if the result sends you to Bangkok rail notes.',
+      'Use the header search field. Results rank title matches first. If a result is a Bangkok rail page, a BTS single journey is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals.',
     ],
     portraits: [
       { title: 'Destinations', href: '/destinations', photo: '/photos/destinations.jpg' },

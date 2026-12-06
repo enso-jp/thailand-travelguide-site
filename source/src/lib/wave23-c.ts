@@ -260,7 +260,7 @@ export const WAVE23_C: Page[] = [
     chips: ['Three islands', '30-min hop', 'No Andaman'],
     photo: '/photos/white-sand-chang.jpg',
     paragraphs: [
-      'A Lower Gulf fortnight starts with two Bangkok nights, then Samui, Phangan, and Tao. Palace 500 THB is optional if you would rather save the morning for a bus. A 2026 BTS tap is 17 to 62 THB. Fly [Bangkok to Koh Samui](/get-there/bangkok-to-koh-samui) or use URT plus a boat.',
+      'A Lower Gulf fortnight starts with two Bangkok nights, then Samui, Phangan, and Tao. Palace 500 THB is optional if you would rather save the morning for a bus. A 2026 BTS tap is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. Fly [Bangkok to Koh Samui](/get-there/bangkok-to-koh-samui) or use URT plus a boat.',
       'Sleep four nights on [Samui](/koh-samui), four on [Phangan](/koh-phangan), three on [Tao](/koh-tao). Lomprayah from Bangrak or Maenam to Thong Sala is about 30 minutes. Haad Rin is where the Full Moon Party is held. [Ang Thong](/koh-samui/ang-thong-marine-park) is 300 THB. For a tighter hop use [Gulf islands 10 days](/itineraries/10-days-gulf-islands-samui-phangan-tao).',
     ],
     days: [
@@ -284,7 +284,7 @@ export const WAVE23_C: Page[] = [
     sp: 'Keep Phuket off this fortnight. May to September is when the Andaman carries monsoon swell.',
     headers: ['Block', 'Sleep', 'Move'],
     rows: [
-      ['Nights 1 to 2', 'Bangkok', 'BTS 17 to 62 THB'],
+      ['Nights 1 to 2', 'Bangkok', 'BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals'],
       ['Nights 3 to 6', 'Samui', 'USM or URT boat; Ang Thong 300 THB'],
       ['Nights 7 to 10', 'Phangan', 'Lomprayah about 30 minutes'],
       ['Nights 11 to 13', 'Tao', 'Pier fee often 20 THB'],

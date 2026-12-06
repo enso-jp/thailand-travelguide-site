@@ -582,14 +582,14 @@ export const WAVE11_INTEREST_PAGES: Page[] = [
     ],
     facts: [
       { label: 'Rides', value: 'Grab and Bolt in the main cities; skip unmarked tuk-tuks' },
-      { label: 'Rail tap', value: 'BTS/MRT contactless Visa or Mastercard; 17 to 62 THB typical' },
+      { label: 'Rail tap', value: '17 to 62 THB; Thai cap 17 to 45 from 1 Jan 2027' },
       { label: 'SIM', value: 'eSIM before landing, or airport AIS / True / DTAC desk' },
       { label: 'Trains', value: '12GO or SRT D-Ticket for overnight sleepers' },
     ],
     chips: ['Grab and Bolt', 'BTS tap', 'Private-room hostels'],
     photo: '/photos/bts.jpg',
     paragraphs: [
-      'Thailand is a straightforward solo first trip if you use the apps. Grab and Bolt cover Bangkok, Chiang Mai, Phuket, and Samui. BTS and MRT take contactless Visa or Mastercard tap-in; a 2026 ride is often 17 to 62 THB. Buy an eSIM before landing, or use the AIS, True, or DTAC desk after immigration. Full steps sit on [Grab and BTS](/plan/grab-and-bts) and [eSIM](/plan/esim-and-sim-cards).',
+      'Thailand is a straightforward solo first trip if you use the apps. Grab and Bolt cover Bangkok, Chiang Mai, Phuket, and Samui. BTS and MRT take contactless Visa or Mastercard tap-in; a 2026 ride is often 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. Buy an eSIM before landing, or use the AIS, True, or DTAC desk after immigration. Full steps sit on [Grab and BTS](/plan/grab-and-bts) and [eSIM](/plan/esim-and-sim-cards).',
       'Overnight trains: book 12GO or the official SRT D-Ticket app. See [trains and ferries](/plan/trains-and-ferries). Social hubs with private-room hostels and cafes: Old City and Nimman in Chiang Mai; Ari and Talat Noi in Bangkok; Long Beach on Koh Lanta; Lonely Beach and the south-west of Koh Phangan. Scams to skip: the Grand Palace "closed today" tuk-tuk pitch, and jet-ski scratch deposits on island beaches. Walk to the palace gate. Photograph the jet-ski before you start.',
     ],
     sections: [
@@ -603,7 +603,7 @@ export const WAVE11_INTEREST_PAGES: Page[] = [
           headers: ['Tool or pocket', 'Known for', '2026 note'],
           rows: [
             ['Grab / Bolt', 'Meter-beating city rides', 'Main cities; pin the hotel, not a soi nickname'],
-            ['BTS / MRT tap', 'Contactless Visa or Mastercard', '17 to 62 THB typical Bangkok rides'],
+            ['BTS / MRT tap', 'Rabbit or token on BTS; contactless on many MRT gates', '17 to 62 THB. From 1 Jan 2027, 17 to 45 THB for registered Thais'],
             ['eSIM or airport SIM', 'Data on landing', 'AIS, True, DTAC desks after immigration'],
             ['12GO / SRT D-Ticket', 'Overnight sleepers', 'Book the berth; see the trains page'],
             ['Chiang Mai / Bangkok hubs', 'Old City, Nimman; Ari, Talat Noi', 'Private rooms, not only dorms'],
@@ -650,16 +650,17 @@ export const WAVE11_INTEREST_PAGES: Page[] = [
       { name: 'Songkran, Loy Krathong, and Yi Peng', href: '/interests/festivals-songkran-and-loy-krathong' },
     ],
     facts: [
-      { label: 'Songkran', value: '13 to 15 April; Silom Grab 80 to 200 THB when streets close' },
-      { label: 'Loy Krathong', value: 'Full moon of the 12th lunar month, usually November' },
+      { label: 'Songkran', value: 'Tue 13 to Thu 15 Apr 2027' },
+      { label: 'Loy Krathong', value: 'Expected Sat 13 Nov 2027 until TAT confirms' },
       { label: 'Yi Peng', value: 'Chiang Mai lanterns; free Ping floats vs ticketed CAD releases' },
       { label: 'Vegetarian Festival', value: 'Phuket; Nine Emperor Gods; ninth lunar month, Sep or Oct' },
     ],
     chips: ['Songkran mid-April', 'November full moon', 'Phuket veg fest'],
     photo: '/photos/chiang-mai.jpg',
     paragraphs: [
-      'Songkran is Thai New Year, 13 to 15 April nationwide. The water fights concentrate on Silom and Khao San in Bangkok, the Chiang Mai moat, Patong, and Chaweng. A waterproof phone pouch and a dry bag are the logistics, not optional kit. Hotels book out. Public-holiday notes sit on [Songkran and holidays](/plan/songkran-and-public-holidays).',
-      'Loy Krathong falls on the full moon of the 12th lunar month, usually November. In Chiang Mai it overlaps Yi Peng. Free krathong floats go on the Ping at Nawarat Bridge. Ticketed CAD mass sky-lantern releases sit outside the airport flight path; 2026 field tickets often run 1,500 to 3,500 THB. Buy a named field, not a soi tout. Phuket Vegetarian Festival (Nine Emperor Gods) runs in the ninth lunar month, September or October, around Jui Tui Shrine and the Old Town processions.',
+      'Songkran in 2027 is Tuesday 13 to Thursday 15 April nationwide. The water fights concentrate on Silom and Khao San in Bangkok, the Chiang Mai moat, Patong, and Chaweng. A waterproof phone pouch and a dry bag are the logistics, not optional kit. Hotels book out. Public-holiday notes sit on [Songkran and holidays](/plan/songkran-and-public-holidays).',
+      'Loy Krathong is expected on Saturday 13 November 2027, the full moon of the 12th lunar month, until TAT confirms the programme. In Chiang Mai it overlaps Yi Peng. Free krathong floats go on the Ping at Nawarat Bridge. Ticketed CAD mass sky-lantern releases sit outside the airport flight path; field tickets often run 1,500 to 3,500 THB. Buy a named field, not a soi tout.',
+      'Late November through December is a wet window on Koh Samui and Koh Phangan, and the southern east coast can flood. A lantern night in the north is a different calendar from a Gulf boat week. Phuket Vegetarian Festival (Nine Emperor Gods) runs in the ninth lunar month, September or October, around Jui Tui Shrine and the Old Town processions.',
     ],
     sections: [
       {
@@ -671,8 +672,8 @@ export const WAVE11_INTEREST_PAGES: Page[] = [
         table: {
           headers: ['Festival', 'When', 'Where and kit'],
           rows: [
-            ['Songkran', '13 to 15 April', 'Silom, Khao San, Chiang Mai moat, Patong, Chaweng; dry bag'],
-            ['Loy Krathong', '12th lunar full moon (usually Nov)', 'Free Ping floats at Nawarat Bridge'],
+            ['Songkran', 'Tue 13 to Thu 15 Apr 2027', 'Silom, Khao San, Chiang Mai moat, Patong, Chaweng; dry bag'],
+            ['Loy Krathong', 'Expected Sat 13 Nov 2027', 'Free Ping floats at Nawarat Bridge, until TAT confirms'],
             ['Yi Peng', 'Same November window in Chiang Mai', 'CAD fields 1,500 to 3,500 THB, off the flight path'],
             ['Vegetarian Festival', 'Ninth lunar month, Sep or Oct', 'Jui Tui Shrine and Phuket Old Town'],
           ],
@@ -693,7 +694,7 @@ export const WAVE11_INTEREST_PAGES: Page[] = [
     faqs: [
       {
         q: 'Which days is Songkran?',
-        a: '13 to 15 April nationwide. Silom and Khao San in Bangkok, the Chiang Mai moat, Patong, and Chaweng are the dense water streets. Carry a dry bag.',
+        a: 'Tuesday 13 to Thursday 15 April 2027 nationwide. Silom and Khao San in Bangkok, the Chiang Mai moat, Patong, and Chaweng are the dense water streets. Carry a dry bag.',
       },
       {
         q: 'Are Yi Peng lanterns free?',

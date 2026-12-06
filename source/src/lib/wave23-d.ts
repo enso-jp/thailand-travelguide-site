@@ -91,7 +91,7 @@ export const WAVE23_D: Page[] = [
     chips: ['21 days', 'One sea', 'Bus north'],
     photo: '/photos/wat-pho.jpg',
     paragraphs: [
-      'Three weeks of vans and one monsoon coast fit backpackers who want the north before sand. Sleep three nights in [Bangkok](/bangkok/where-to-stay) so the [old-city river temples](/bangkok/old-city-rattanakosin) sit on a full morning (BTS 17 to 62 THB) before the 70 to 75 minute [Bangkok to Chiang Mai](/get-there/bangkok-to-chiang-mai) hop.',
+      'Three weeks of vans and one monsoon coast fit backpackers who want the north before sand. Sleep three nights in [Bangkok](/bangkok/where-to-stay) so the [old-city river temples](/bangkok/old-city-rattanakosin) sit on a full morning (BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals) before the 70 to 75 minute [Bangkok to Chiang Mai](/get-there/bangkok-to-chiang-mai) hop.',
       'Run Pai on [Route 1095](/get-there/chiang-mai-to-pai) (3 to 4.5 hours) and Chiang Rai on [Green Bus](/get-there/chiang-mai-to-chiang-rai) (about 3.5 hours). [White Temple](/chiang-rai/white-temple-day) is 200 THB since 1 January 2026. Then pick one coast with [when to go](/plan/when-to-go). Keep Phuket and Samui off the same first week. Read [visas and TDAC](/plan/visas-and-tdac) and file the Thailand Digital Arrival Card (TDAC) before you fly.',
     ],
     days: [
@@ -122,7 +122,7 @@ export const WAVE23_D: Page[] = [
     sp: 'If you want a planned villa version, use [3 weeks grand Thailand](/itineraries/3-weeks-grand-thailand). This page is buses and boats, not resorts.',
     headers: ['Block', 'Days', 'Rule'],
     rows: [
-      ['Bangkok', '1 to 3', 'Tickets; BTS 17 to 62 THB'],
+      ['Bangkok', '1 to 3', 'Tickets; BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals'],
       ['North', '4 to 11', 'Route 1095 and Green Bus; White Temple 200 THB'],
       ['One coast', '12 to 21', 'Andaman or Gulf, never both'],
     ],

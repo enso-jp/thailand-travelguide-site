@@ -164,7 +164,7 @@ const rawPages: Page[] = [
     photo: "/photos/bangkok.jpg",
     paragraphs: [
       "Bangkok is the usual first city for Western planners who still want hyper-local utility: which BTS gate, which pier, which soi after dark. Fork north or south with the monsoon.",
-      "The 7-day and 14-day itineraries are the usual spine. Swap the south coast when the monsoon says so. A 2026 BTS tap is 17 to 62 THB. The Airport Rail Link is about 30 minutes to Phaya Thai. Ticketed sights live on the Attractions hub: Grand Palace 500 THB, Wat Pho 300 THB, Maya Bay park fee 400 THB. Book stays and airport cars on Trip.com. Book island boats and attraction tickets on Klook."
+      "The 7-day and 14-day itineraries are the usual spine. Swap the south coast when the monsoon says so. A 2026 BTS tap is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. The Airport Rail Link is about 30 minutes to Phaya Thai. Ticketed sights live on the Attractions hub: Grand Palace 500 THB, Wat Pho 300 THB, Maya Bay park fee 400 THB. Book stays and airport cars on Trip.com. Book island boats and attraction tickets on Klook."
     ],
     portraits: [
       {
@@ -601,7 +601,7 @@ const rawPages: Page[] = [
       }
     ],
     paragraphs: [
-      "Season decides the south coast. Visa and TDAC decide the flight. Money, a SIM, and the monsoon decide the pack list. A 2026 BTS tap is 17 to 62 THB; keep that as the city baseline."
+      "Season decides the south coast. Visa and TDAC decide the flight. Money, a SIM, and the monsoon decide the pack list. A BTS single journey is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. Keep the single journey as the city baseline."
     ],
     portraits: [
       {
@@ -2413,9 +2413,10 @@ const rawPages: Page[] = [
     ],
     photo: "/photos/phuket.jpg",
     paragraphs: [
-      "Thailand has two beach calendars, not one winter. Bangkok is hot most of the year and wettest in September and October. You still go. Walk in the morning and sit in air-con at 14:00. A 2026 BTS tap is 17 to 62 THB either month. The Krabi and Koh Phi Phi month table is [weather by month](/plan/krabi-and-koh-phi-phi-weather).",
+      "Thailand has two beach calendars, not one winter. Bangkok is hot most of the year and wettest in September and October. You still go. Walk in the morning and sit in air-con at 14:00. A BTS single journey is 17 to 62 THB in either month. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals on eight rail lines, with EMV readers on the BTS and Gold Line. The Krabi and Koh Phi Phi month table is [weather by month](/plan/krabi-and-koh-phi-phi-weather).",
+      "Late November through December is still a wet window on the Gulf coast. Koh Samui and Koh Phangan sit in the northeast monsoon, and the southern east coast can flood when the rain is heavy. Boat days cancel. Read the Thai Meteorological Department forecast for the southern east coast before you lock a pier.",
       "Chiang Mai has a cool season (November to February), a hot season (March to May, smoke risk), and a rainy season that is still usable.",
-      "Songkran in mid-April is a water festival, not a sightseeing week in the Old City. Book it on purpose or avoid the Old City lanes that week."
+      "Songkran in 2027 is Tuesday 13 to Thursday 15 April, a water festival, not a sightseeing week in the Old City. Book it on purpose or avoid the Old City lanes that week. Loy Krathong is expected on Saturday 13 November 2027, the full moon of the 12th lunar month, until TAT confirms the programme."
     ],
     sections: [
       {
@@ -2501,13 +2502,22 @@ const rawPages: Page[] = [
         "value": "Free form at tdac.immigration.go.th, within 3 days before arrival"
       },
       {
+        "label": "Land border",
+        "value": "Generally twice a year; not Malaysia, Brunei, Indonesia, Singapore"
+      },
+      {
+        "label": "Neighbours",
+        "value": "Vietnam and Laos 30 days; Cambodia 14; Myanmar 14 by air"
+      },
+      {
         "label": "Longer stay",
         "value": "Tourist e-visa: up to 60 days, apply before you fly"
       }
     ],
     photo: "/photos/bangkok.jpg",
     paragraphs: [
-      "The 60-day visa-exemption scheme ended on 15 September 2026 (Government PRD, 4 September 2026, citing MFA Consular Affairs). Since 15 September 2026, most Western passport holders can enter Thailand visa-free for up to 30 days, for tourism only. Citizens of South Korea, Brazil, Argentina, Chile and Peru get 90 days under country-to-country agreements. For a longer trip, apply for a tourist visa at thaievisa.go.th before you fly.",
+      "The 60-day visa-exemption scheme ended on 15 September 2026 (Government PRD, 4 September 2026, citing MFA Consular Affairs). Since 15 September 2026, holders of passports from 60 listed countries can enter Thailand visa-free for up to 30 days, for tourism only. That list includes the United States, the United Kingdom, most EU passports, and the Philippines, Malaysia, Indonesia, Singapore, and Brunei. For a longer trip, apply for a tourist visa at thaievisa.go.th before you fly.",
+      "At a land border, the 30-day exemption is generally limited to two entries in a calendar year. That limit does not apply to Malaysia, Brunei, Indonesia, or Singapore, or to other nationalities the Minister designates. Separate bilateral stays still apply. Vietnam and Laos are 30 days. Cambodia is 14 days. Myanmar is 14 days and only at international airports. The bilateral 30-day list also includes China, Hong Kong, Kazakhstan, Macao, Mongolia, Russia, and Timor-Leste. Argentina, Brazil, Chile, Peru, and South Korea are 90 days.",
       "TDAC replaced the paper TM6. Complete the free TDAC at tdac.immigration.go.th within 3 days before arrival. Never pay a third-party site. Keep the emailed QR offline.",
     ],
     sections: [
@@ -2523,13 +2533,16 @@ const rawPages: Page[] = [
           '**When:** within 3 days before the arrival date. You can update the card before you travel.',
           '**What you need:** passport, flight number, and the first hotel name. That is why the stay search sits here, not on a generic homepage.',
           '**Stamp check:** the officer still decides entry. Immigration may ask you to show proof of funds: at least 20,000 THB per person or 40,000 THB per family (cash or the equivalent). Carry enough to be safe, along with an onward ticket. The Tourism Authority of Thailand quotes 10,000 THB per person, but embassies advise 20,000, so carry the higher amount.',
+          '**Land borders:** a land arrival still needs TDAC, and visa-exempt entries at a land checkpoint are generally limited to twice per calendar year. Gate hours, the Malaysia and Laos crossings, and the Cambodia closure are on [land borders](/plan/land-borders).',
         ],
         table: {
           headers: ['Document', 'What it is', 'Where'],
           rows: [
             ['TDAC', 'Arrival card, not a visa', 'tdac.immigration.go.th'],
             ['Visa exemption', '30-day tourist stamp for listed passports', 'Immigration counter'],
-            ['Bilateral exemption', '90 days for South Korea, Brazil, Argentina, Chile, Peru', 'Immigration counter'],
+            ['Bilateral 90 days', 'South Korea, Brazil, Argentina, Chile, Peru', 'Immigration counter'],
+            ['Bilateral 30 days', 'Vietnam, Laos, China, Hong Kong, and five more', 'Immigration counter'],
+            ['Bilateral 14 days', 'Cambodia; Myanmar at international airports only', 'Immigration counter'],
             ['Tourist e-visa', 'Stay up to 60 days, issued before you fly (not the 30-day exemption)', 'thaievisa.go.th'],
           ],
         },
@@ -2552,7 +2565,7 @@ const rawPages: Page[] = [
       },
       {
         "q": "How long is visa-free now?",
-        "a": "Since 15 September 2026, most Western passport holders can enter Thailand visa-free for up to 30 days, for tourism only. Citizens of South Korea, Brazil, Argentina, Chile and Peru get 90 days under country-to-country agreements. Need longer? A tourist e-visa from thaievisa.go.th allows up to 60 days, and it is a separate visa you get before you fly."
+        "a": "Since 15 September 2026, 60 listed passports, including the US, UK, most EU states, the Philippines, Malaysia, Indonesia, Singapore, and Brunei, get up to 30 days for tourism. A land border is generally limited to two of those entries a calendar year, except Malaysia, Brunei, Indonesia, and Singapore. Vietnam and Laos are a separate 30 days. Cambodia is 14 days. Myanmar is 14 days at international airports only. South Korea, Brazil, Argentina, Chile, and Peru are 90 days. A tourist e-visa from thaievisa.go.th allows up to 60 days, and you get it before you fly."
       },
       {
         "q": "Can you extend the 30-day stamp?",
@@ -2664,8 +2677,8 @@ const rawPages: Page[] = [
   {
     path: "/plan/grab-and-bts",
     title: "Grab vs Bolt Thailand, plus Bangkok BTS and MRT",
-    description: "Grab vs Bolt in Thailand, plus a Bangkok BTS MRT guide: contactless taps 17-62 THB, Airport Rail Link about 30 minutes, and when a car beats the skytrain.",
-    lede: "Contactless tap-in is the practical move on the BTS Skytrain and MRT Blue Line. The Airport Rail Link from Suvarnabhumi beats a lobby taxi, and Grab and Bolt show a price before you sit down. Do not cash-negotiate at the airport.",
+    description: "Grab and Bolt in Thailand, plus Bangkok rail. A BTS single journey is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals on eight lines.",
+    lede: "Use Grab or Bolt, which show a price before you sit down. The Airport Rail Link from Suvarnabhumi beats a lobby taxi. A BTS single journey is 17 to 62 THB on a Rabbit card or a token.",
     schema: "Article",
     crumbs: [
       {
@@ -2683,17 +2696,18 @@ const rawPages: Page[] = [
         "value": "Suvarnabhumi to Phaya Thai"
       },
       {
-        "label": "Tap",
-        "value": "BTS and MRT now take contactless cards on most gates"
+        "label": "BTS fare",
+        "value": "17 to 62 THB on a Rabbit card or a token"
       },
       {
-        "label": "Apps",
-        "value": "Grab and Bolt; both work"
+        "label": "From 1 Jan 2027",
+        "value": "17 to 45 THB cap for registered Thai nationals"
       }
     ],
     photo: "/photos/bts.jpg",
     paragraphs: [
-      "Use a tap-in Skytrain, not a cash taxi from the airport. Buy a Rabbit card only if you will ride BTS for many days. A 2026 contactless tap is 17 to 62 THB. A Visa or Mastercard tap is enough for a first week on most gates. Keep a coin stash for the odd older gate.",
+      "Use the Skytrain, not a cash taxi from the airport. A BTS single journey is 17 to 62 THB. Pay it with a Rabbit card or a token. BTS and Gold Line gates do not take an EMV bank-card tap yet. Those stations are adding readers for 1 January 2027.",
+      "From 1 January 2027 through 31 December 2027, a common-ticket scheme caps a qualifying journey at 17 to 45 THB on eight lines: BTS Green, MRT Blue, Purple, SRT Red, Yellow, Pink, Gold, and the Airport Rail Link. It is for Thai nationals who register one EMV contactless card in the Paotang app. Registration opens on 15 December 2026. The card is charged the full fare first, and the difference comes back in the app within three days. A transfer has to finish within 30 minutes, and the whole journey within 3 hours. Rabbit cards are not in the subsidy. A visitor who is not registered still pays the gate fare.",
       "MRT Blue intersects BTS at Si Lom/Sala Daeng, Sukhumvit/Asok, and Chatuchak. That is the useful map. You do not need the whole system.",
       "Don Mueang has no ARL, but the SRT Red Line runs from the terminal skywalk to Krung Thep Aphiwat in about 17 minutes for 33 THB. Late at night, use the A1 bus, a booked car, or Grab. Suvarnabhumi has ARL and taxis. Book a Trip.com transfer if you land after 22:00 with three bags."
     ],
@@ -2716,6 +2730,10 @@ const rawPages: Page[] = [
       {
         "q": "Grab vs Bolt in Thailand?",
         "a": "Both work in Bangkok, Chiang Mai, Phuket, and most tourist towns. Open both apps and take the lower quote. Bolt is often a little cheaper. Grab has more airport pins and motorcycle options. Neither replaces the BTS at 8:30."
+      },
+      {
+        "q": "Does the 17 to 45 THB cap apply to visitors?",
+        "a": "No. From 1 January 2027 through 31 December 2027 it is for Thai nationals who register one EMV card in Paotang. The card is charged the full fare, and the difference is refunded in the app. A visitor pays the BTS single journey, 17 to 62 THB."
       }
     ],
   },

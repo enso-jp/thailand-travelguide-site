@@ -21,7 +21,7 @@ export const WAVE23_A: Page[] = [
       'Suvarnabhumi to Phaya Thai on the Airport Rail Link is 45 THB and about 30 minutes, then a separate BTS ticket. The Grand Palace morning is 08:30 at Mani Noppharat Gate, and a tuk-tuk that says the palace is closed is the scam.',
     facts: [
       ['Rail in', 'ARL 45 THB to Phaya Thai, about 30 minutes'],
-      ['Palace', '500 THB, 08:30 to 15:30, Mani Noppharat Gate'],
+      ['Palace', '500 THB; 08:30 to 16:30; last tickets 15:30'],
       ['Next wats', 'Wat Pho 300 THB; Wat Arun 200 THB'],
       ['Taxis', 'Meter from 35 THB, or the next cab'],
     ],
@@ -34,12 +34,12 @@ export const WAVE23_A: Page[] = [
     days: [
       [
         'Rail in from Suvarnabhumi',
-        'The Airport Rail Link station is on level B and runs about 05:30 to midnight. Phaya Thai is 45 THB and about 30 minutes. A contactless card or a token works. Then the BTS, 17 to 62 THB, to the hotel. Use a booked car for heavy bags. Leave any driver who will not start the meter.',
+        'The Airport Rail Link station is on level B and runs about 05:30 to midnight. Phaya Thai is 45 THB and about 30 minutes. A contactless card or a token works. Then the BTS to the hotel: a single journey is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. Use a booked car for heavy bags. Leave any driver who will not start the meter.',
         '/photos/bkk34-arl.jpg',
       ],
       [
         'Grand Palace, Wat Pho, Wat Arun',
-        'Cover shoulders and legs. No shorts, sleeveless tops, torn pants, or tight pants. Enter at Mani Noppharat Gate on Na Phra Lan Road. The foreign ticket is 500 THB and includes Wat Phra Kaew plus the Queen Sirikit Museum of Textiles. Open 08:30 to 15:30. The Dusit Maha Prasat throne hall is not on the ordinary visitor route. Walk south to Wat Pho, 300 THB, open 08:00 to 19:30. The Tha Tien crossing is a separate cash ferry. Wat Arun is 200 THB, with grounds open 08:00 to 18:00.',
+        'Cover shoulders and legs. No shorts, sleeveless tops, torn pants, or tight pants. Enter at Mani Noppharat Gate on Na Phra Lan Road. The foreign ticket is 500 THB and includes Wat Phra Kaew plus the Queen Sirikit Museum of Textiles. Ordinary hours are 08:30 to 16:30, and the last tickets are at 15:30. In December 2026 the calendar lists extra closures for the royal cremation of Queen Sirikit, including a full close from 12 to 20 December and a reopen from 21 December. Check https://www.royalgrandpalace.th/en/schedules/ before you go. The Dusit Maha Prasat throne hall is not on the ordinary visitor route. Walk south to Wat Pho, 300 THB, open 08:00 to 19:30. The Tha Tien crossing is a separate cash ferry. Wat Arun is 200 THB, with grounds open 08:00 to 18:00.',
         '/photos/bkk34-palace-gate.jpg',
       ],
       [
@@ -58,7 +58,7 @@ export const WAVE23_A: Page[] = [
     sp: 'A tuk-tuk, a gem shop, or a taxi that names its own price will cost the morning. Walk to the gate that is actually selling tickets.',
     headers: ['Pitch', 'What is true', 'What to do'],
     rows: [
-      ['Palace is closed today', 'Open daily 08:30 to 15:30. A ceremony can close an inner court. Tickets on sale means it is open.', 'Walk to Mani Noppharat Gate. Do not board the tuk-tuk.'],
+      ['Palace is closed today', 'Ordinary hours are 08:30 to 16:30, last tickets 15:30. In December 2026 the calendar lists extra closures. Tickets on sale means it is open.', 'Walk to Mani Noppharat Gate. Do not board the tuk-tuk.'],
       ['Free ride to a gem shop', 'The shop is the point of the ride. A suit or a stone discount is the same pitch.', 'Leave. Call Tourist Police on 1155.'],
       ['Taxi will not use the meter', 'Bangkok taxis start at 35 THB for the first kilometre. A flat price is not the meter.', 'Take the next cab or Grab. Note the plate and call 1584.'],
       ['Airport hall car', 'The Airport Rail Link is 45 THB to Phaya Thai. A prebooked car is the luggage option.', 'Ignore the offer in the arrivals hall.'],
@@ -81,7 +81,7 @@ export const WAVE23_A: Page[] = [
       },
       {
         q: 'What if a tuk-tuk says the Grand Palace is closed?',
-        a: 'Walk to Mani Noppharat Gate. The palace is open daily from 08:30 to 15:30, and a ceremony can close an inner court without closing the ticket booth. If tickets are on sale, go in. Skip the ride and any gem shop.',
+        a: 'Walk to Mani Noppharat Gate. Ordinary hours are 08:30 to 16:30, and the last tickets are at 15:30. In December 2026 the calendar lists extra closures, so check https://www.royalgrandpalace.th/en/schedules/ before you go. If tickets are on sale, go in. Skip the ride and any gem shop.',
       },
       {
         q: 'Should you take a metered taxi or Grab?',
@@ -99,7 +99,7 @@ export const WAVE23_A: Page[] = [
       "Three days of Bangkok's best eating: temples and river ferries in the morning, Yaowarat street food and night markets after dark, and one rooftop bar to finish. Sleep near a BTS station on Sukhumvit or around Siam so every stop is a short ride.",
     facts: [
       ['Day 1 tickets', 'Palace 500 THB, Wat Pho 300 THB, Wat Arun 200 THB'],
-      ['BTS', '2026 tap 17 to 62 THB; sleep Sukhumvit or Siam'],
+      ['BTS', '17 to 62 THB; Thai cap 17 to 45 from 1 Jan 2027'],
       ['Markets', 'Chatuchak Sat-Sun; Or Tor Kor daily; Yaowarat after 18:00'],
       ['Roof', 'Octave at Soi 57, BTS Thong Lo. Smart casual, no flip-flops.'],
     ],
@@ -107,7 +107,7 @@ export const WAVE23_A: Page[] = [
     photo: '/photos/yaowarat.jpg',
     paragraphs: [
       'A 72-hour food stopover tickets the royal river first, then eats after dark. Sleep beside a BTS exit on [Sukhumvit](/bangkok/sukhumvit) or [Siam](/bangkok/siam-silom) so Octave at Soi 57 is a last-night walk, not a taxi hunt. Day 1 stays in [Rattanakosin](/bangkok/old-city-rattanakosin): Grand Palace 500 THB via Mani Noppharat Gate at 08:30, [Wat Pho](/attractions/wat-pho) 300 THB, then the Tha Tien ferry (5 THB) to [Wat Arun](/attractions/wat-arun) at 200 THB. Dinner is [Wang Lang](/thai-food/wang-lang-and-talat-noi) or [Yaowarat](/thai-food/yaowarat-chinatown-food-walk) via MRT Wat Mangkon Exit 1.',
-      'Day 2 is [Chatuchak](/attractions/chatuchak-weekend-market) on Saturday or Sunday, or [Or Tor Kor](/thai-food/or-tor-kor-and-bangkok-fresh-markets) any day, both at MRT Kamphaeng Phet. Night food is [Banthat Thong](/thai-food/banthat-thong-road-food-strip). Day 3 is Talat Noi lanes, then one roof: Octave at Soi 57, BTS Thong Lo Exit 3. Dress notes sit on [rooftop bars](/thai-food/bangkok-rooftop-bars-and-river-dining). Stay picks live on [where to stay](/bangkok/where-to-stay). A 2026 BTS tap is 17 to 62 THB.',
+      'Day 2 is [Chatuchak](/attractions/chatuchak-weekend-market) on Saturday or Sunday, or [Or Tor Kor](/thai-food/or-tor-kor-and-bangkok-fresh-markets) any day, both at MRT Kamphaeng Phet. Night food is [Banthat Thong](/thai-food/banthat-thong-road-food-strip). Day 3 is Talat Noi lanes, then one roof: Octave at Soi 57, BTS Thong Lo Exit 3. Dress notes sit on [rooftop bars](/thai-food/bangkok-rooftop-bars-and-river-dining). Stay picks live on [where to stay](/bangkok/where-to-stay). A 2026 BTS tap is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals.',
     ],
     days: [
       ['Royal river, then Yaowarat', 'Palace 500 THB at 08:30, Wat Pho 300 THB, Wat Arun 200 THB plus 5 THB ferry. Dinner on Yaowarat after 18:00.', '/photos/old-city.jpg'],
@@ -153,12 +153,12 @@ export const WAVE23_A: Page[] = [
       ['Palace block', 'Palace 500 THB, Wat Pho 300 THB, Wat Arun 200 THB'],
       ['Ayutthaya tickets', '80 THB per park site or 300 THB combo'],
       ['Train', 'Hua Lamphong or Bang Sue; about one hour'],
-      ['BTS', '17 to 62 THB; sleep Sukhumvit for the return'],
+      ['BTS', '17 to 62 THB; Thai cap 17 to 45 from 1 Jan 2027'],
     ],
     chips: ['Train ruin day', 'Two city nights', 'Skip Kwai'],
     photo: '/photos/ayutthaya.jpg',
     paragraphs: [
-      'The northbound train is why this four-day plan exists: two city nights, then one Ayutthaya ruin day, with the River Kwai left off. Sleep on [Sukhumvit](/bangkok/where-to-stay) so a 2026 BTS tap (17 to 62 THB) covers the return. Give [Rattanakosin](/bangkok/old-city-rattanakosin) its own morning: Palace 500 THB, [Wat Pho](/attractions/wat-pho) 300 THB, Tha Tien ferry 5 THB, [Wat Arun](/attractions/wat-arun) 200 THB.',
+      'The northbound train is why this four-day plan exists: two city nights, then one Ayutthaya ruin day, with the River Kwai left off. Sleep on [Sukhumvit](/bangkok/where-to-stay) so a 2026 BTS tap (17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals) covers the return. Give [Rattanakosin](/bangkok/old-city-rattanakosin) its own morning: Palace 500 THB, [Wat Pho](/attractions/wat-pho) 300 THB, Tha Tien ferry 5 THB, [Wat Arun](/attractions/wat-arun) 200 THB.',
       'Day 2 is a market or street-food hour, then Yaowarat. Day 3 is the [Ayutthaya train](/get-there/bangkok-to-ayutthaya) (about one hour). Park sites are 80 THB each or 300 THB for the combo. See [from Bangkok](/ayutthaya/from-bangkok). Day 4 is a buffer. For river-plus-falls, use [5 days Bangkok, Ayutthaya, Kanchanaburi](/itineraries/5-days-bangkok-ayutthaya-kanchanaburi).',
     ],
     days: [
@@ -172,7 +172,7 @@ export const WAVE23_A: Page[] = [
     sp: 'The [Ayutthaya](/ayutthaya) train is the point. Erawan is 300 THB and a full day from Kanchanaburi, not a same-day add after ruins.',
     headers: ['Block', 'Sleep', '2026 clock or fee'],
     rows: [
-      ['Nights 1 to 2', 'Sukhumvit or Siam', 'BTS 17 to 62 THB'],
+      ['Nights 1 to 2', 'Sukhumvit or Siam', 'BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals'],
       ['Day 3', 'Same hotel or Ayutthaya dawn', 'Train about one hour; 80 or 300 THB'],
       ['Day 4', 'Exit Bangkok', 'Airport car; skip a second ruin city'],
     ],
@@ -204,14 +204,14 @@ export const WAVE23_A: Page[] = [
     facts: [
       ['Tickets', 'Palace 500 THB, Wat Pho 300 THB, Wat Arun 200 THB'],
       ['Ferry', 'Tha Tien crossing 5 THB; tourist boat hops the piers'],
-      ['Sleep', 'Riverside or Charoenkrung; BTS 17 to 62 THB if you cross town'],
+      ['Sleep', 'Riverside; BTS 17 to 62 THB; Thai cap 17 to 45 from 1 Jan 2027'],
       ['Night', 'One roof or a river dinner, not a bar-street list'],
     ],
     chips: ['River hotel', '5 THB ferry', '72 hours'],
     photo: '/photos/riverside.jpg',
     paragraphs: [
       'A Chao Phraya pier hotel fits a long-haul stopover that wants boats more than the Sukhumvit grid. Book [riverside stays](/bangkok/riverside-charoenkrung), walk [Rattanakosin](/bangkok/old-city-rattanakosin) at 08:30, and use the 5 THB Tha Tien ferry for [Wat Arun](/attractions/wat-arun) at 200 THB after Grand Palace 500 THB and [Wat Pho](/attractions/wat-pho) 300 THB. Dinner at the hotel pier or [Wang Lang](/thai-food/wang-lang-and-talat-noi).',
-      'Day 2 is Talat Noi and Charoenkrung lanes, then one river dinner. Use the tourist boat between named piers. Day 3 is a short [getting around](/bangkok/getting-around) buffer or an Airport Rail Link hop. A 2026 BTS tap is 17 to 62 THB if you cross to Sukhumvit. Stay notes sit on [where to stay](/bangkok/where-to-stay). For markets and a roof instead, use the [food and rooftops](/itineraries/3-days-bangkok-food-and-rooftops) loop.',
+      'Day 2 is Talat Noi and Charoenkrung lanes, then one river dinner. Use the tourist boat between named piers. Day 3 is a short [getting around](/bangkok/getting-around) buffer or an Airport Rail Link hop. A BTS single journey is 17 to 62 THB if you cross to Sukhumvit. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. Stay notes sit on [where to stay](/bangkok/where-to-stay). For markets and a roof instead, use the [food and rooftops](/itineraries/3-days-bangkok-food-and-rooftops) loop.',
     ],
     days: [
       ['Palace from a river pier', 'Walk or boat to Mani Noppharat at 08:30. Palace 500 THB, Wat Pho 300 THB, Wat Arun 200 THB plus 5 THB ferry.', '/photos/wat-arun-night.jpg'],
@@ -239,7 +239,7 @@ export const WAVE23_A: Page[] = [
       klook('River and palace tickets', 'Tickets', 'Timed palace entry plus a tourist-boat pass if you want a named pier hop.', klookTickets('Bangkok river boat'), '/photos/grand-palace.jpg'),
     ],
     faqs: [
-      { q: 'Do you need the BTS from a river hotel?', a: 'Not on day 1. Use boats and a short walk. The BTS (17 to 62 THB) is for a Siam or Sukhumvit hour.' },
+      { q: 'Do you need the BTS from a river hotel?', a: 'Not on day 1. Use boats and a short walk. The BTS (17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals) is for a Siam or Sukhumvit hour.' },
       { q: 'Ferry or tourist boat to Wat Arun?', a: 'The Tha Tien crossing is 5 THB and the short hop. The tourist boat is for named-pier sightseeing.' },
       { q: 'Same as the food-and-rooftops page?', a: 'No. This one sleeps on the river. The food page sleeps on the BTS and closes with Octave.' },
     ],
@@ -279,7 +279,7 @@ export const WAVE23_A: Page[] = [
     sp: 'Keep one sea off this spine. For a beach fork after the north, use [12 days first-timer](/itineraries/12-days-thailand-first-timer) and pick Andaman or Gulf, not both.',
     headers: ['Block', 'Sleep', 'Move'],
     rows: [
-      ['Nights 1 to 3', 'Sukhumvit or Siam', 'BTS 17 to 62 THB; palace morning'],
+      ['Nights 1 to 3', 'Sukhumvit or Siam', 'BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals; palace morning'],
       ['Hop', 'CNX', 'About 70 to 75 minutes'],
       ['Nights 4 to 7', 'Old City or Nimman', 'Doi Suthep 07:00; sanctuary half-day'],
     ],
@@ -318,7 +318,7 @@ export const WAVE23_A: Page[] = [
     photo: '/photos/phuket.jpg',
     paragraphs: [
       'Bangkok plus a Phuket west-coast beach is the first Andaman trip from November to April. Sleep three nights on [Sukhumvit](/bangkok/where-to-stay) so the 80-minute hop to Phuket Airport is a morning flight. This suits people who want one sea after the capital and will leave Samui for another calendar.',
-      'Walk the [old-city river temples](/bangkok/old-city-rattanakosin) on day 1, then a market on day 2 and a buffer on day 3. A 2026 BTS tap is 17 to 62 THB. Fly [Bangkok to Phuket](/get-there/bangkok-to-phuket) in about 80 minutes. Sleep five nights in [Kata or Karon](/phuket/kata-and-karon) or [Kamala and Surin](/phuket/kamala-and-surin). See [Phuket where to stay](/phuket/where-to-stay). Add one [Phang Nga](/attractions/phang-nga-bay-and-james-bond-island) boat or a [Phi Phi day](/attractions/phi-phi-islands-and-maya-bay) (Maya Bay 400 THB, no swim). Season notes sit on [when to go](/plan/when-to-go). Read the Thailand Digital Arrival Card (TDAC) page at [visas and TDAC](/plan/visas-and-tdac).',
+      'Walk the [old-city river temples](/bangkok/old-city-rattanakosin) on day 1, then a market on day 2 and a buffer on day 3. A 2026 BTS tap is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. Fly [Bangkok to Phuket](/get-there/bangkok-to-phuket) in about 80 minutes. Sleep five nights in [Kata or Karon](/phuket/kata-and-karon) or [Kamala and Surin](/phuket/kamala-and-surin). See [Phuket where to stay](/phuket/where-to-stay). Add one [Phang Nga](/attractions/phang-nga-bay-and-james-bond-island) boat or a [Phi Phi day](/attractions/phi-phi-islands-and-maya-bay) (Maya Bay 400 THB, no swim). Season notes sit on [when to go](/plan/when-to-go). Read the Thailand Digital Arrival Card (TDAC) page at [visas and TDAC](/plan/visas-and-tdac).',
     ],
     days: [
       ['Bangkok tickets', 'Palace 500 THB, Wat Pho 300 THB, Wat Arun 200 THB plus 5 THB ferry.', '/photos/grand-palace.jpg'],
@@ -336,7 +336,7 @@ export const WAVE23_A: Page[] = [
     sp: 'Keep the [Gulf](/koh-samui) off this nine-day page. May to October is the wrong Andaman window; use a Gulf first-timer week instead.',
     headers: ['Block', 'Sleep', 'Move'],
     rows: [
-      ['Nights 1 to 3', 'Sukhumvit or Siam', 'BTS 17 to 62 THB'],
+      ['Nights 1 to 3', 'Sukhumvit or Siam', 'BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals'],
       ['Hop', 'HKT', 'About 80 minutes'],
       ['Nights 4 to 8', 'Kata, Kamala, or Bang Tao', 'One boat day, not two'],
     ],
@@ -375,7 +375,7 @@ export const WAVE23_A: Page[] = [
     photo: '/photos/koh-samui.jpg',
     paragraphs: [
       'Bangkok and Koh Samui make the first Gulf island week. Land at Suvarnabhumi, sleep [Sukhumvit](/bangkok/where-to-stay), and fly the premium hop into Samui Airport so landing day stays boat-free. January to September is the sea that works; Phuket is the wrong add.',
-      'Give the [Grand Palace](/attractions/grand-palace-and-wat-phra-kaew) and river wats their own morning (BTS 17 to 62 THB). Fly [Bangkok to Koh Samui](/get-there/bangkok-to-koh-samui). Samui Airport is a premium ticket. Sleep six nights using [Samui where to stay](/koh-samui/where-to-stay): [Chaweng](/koh-samui/chaweng), [Lamai](/koh-samui/lamai), or Bophut. Book [Ang Thong](/koh-samui/ang-thong-marine-park) (300 THB). A Lomprayah hop to [Phangan](/koh-phangan) is about 30 minutes if you want one bay night, not a Full Moon default. Season notes sit on [when to go](/plan/when-to-go).',
+      'Give the [Grand Palace](/attractions/grand-palace-and-wat-phra-kaew) and river wats their own morning (BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals). Fly [Bangkok to Koh Samui](/get-there/bangkok-to-koh-samui). Samui Airport is a premium ticket. Sleep six nights using [Samui where to stay](/koh-samui/where-to-stay): [Chaweng](/koh-samui/chaweng), [Lamai](/koh-samui/lamai), or Bophut. Book [Ang Thong](/koh-samui/ang-thong-marine-park) (300 THB). A Lomprayah hop to [Phangan](/koh-phangan) is about 30 minutes if you want one bay night, not a Full Moon default. Season notes sit on [when to go](/plan/when-to-go).',
     ],
     days: [
       ['Bangkok tickets', 'Palace 500 THB, Wat Pho 300 THB, Wat Arun 200 THB plus 5 THB ferry.', '/photos/grand-palace.jpg'],
@@ -394,7 +394,7 @@ export const WAVE23_A: Page[] = [
     sp: 'Keep the [Andaman](/phuket) off this ten-day page. May to September swell hits Phuket first. For three islands, use [Gulf islands 10 days](/itineraries/10-days-gulf-islands-samui-phangan-tao).',
     headers: ['Block', 'Sleep', 'Move'],
     rows: [
-      ['Nights 1 to 3', 'Sukhumvit', 'BTS 17 to 62 THB'],
+      ['Nights 1 to 3', 'Sukhumvit', 'BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals'],
       ['Hop', 'USM', 'Premium ticket; no boat on landing day'],
       ['Nights 4 to 9', 'Bophut, Chaweng, or Lamai', 'Ang Thong 300 THB; optional 30-min Phangan hop'],
     ],

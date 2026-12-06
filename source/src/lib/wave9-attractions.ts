@@ -104,7 +104,7 @@ export const wave9Pages: Page[] = [
     path: '/attractions/grand-palace-and-wat-phra-kaew',
     title: 'Grand Palace and Wat Phra Kaew',
     description:
-      'The Grand Palace and Emerald Buddha in Bangkok: 500 THB foreign ticket including the textile museum, 08:30 to 15:30, strict dress code, Mani Noppharat Gate.',
+      'The Grand Palace and Emerald Buddha in Bangkok: 500 THB, open 08:30 to 16:30, last tickets 15:30, strict dress code, Mani Noppharat Gate.',
     lede:
       'The Grand Palace is known for Wat Phra Kaew and the Emerald Buddha. Best as a first-morning visit for planners who want the chapel, not a hotel stay; pair Wat Pho after.',
     schema: 'TouristDestination',
@@ -114,7 +114,7 @@ export const wave9Pages: Page[] = [
     ],
     facts: [
       { label: 'Ticket', value: '500 THB foreign adult; includes Queen Sirikit Museum of Textiles' },
-      { label: 'Hours', value: '08:30 to 15:30 daily; last tickets earlier on ceremony days' },
+      { label: 'Hours', value: '08:30 to 16:30; last tickets 15:30' },
       { label: 'Dress', value: 'Covered shoulders; ankle-length pants or skirt; no ripped jeans' },
       { label: 'Gate', value: 'Mani Noppharat Gate on Na Phra Lan Road; Tha Chang Pier N9; MRT Sanam Chai' },
     ],
@@ -122,7 +122,8 @@ export const wave9Pages: Page[] = [
     photo: '/photos/old-city.jpg',
     geo: { lat: 13.75, lon: 100.4915, containedIn: 'Bangkok' },
     paragraphs: [
-      'The Grand Palace and Wat Phra Kaew share one ticketed compound on Rattanakosin. Foreign adults pay 500 THB in 2026. The stub includes the Queen Sirikit Museum of Textiles on the west side. Hours are 08:30 to 15:30 daily. Ceremony days can close courtyards without much notice. Carry cash or a card the booth accepts that morning, and keep the stub.',
+      'The Grand Palace and Wat Phra Kaew share one ticketed compound on Rattanakosin. Foreign adults pay 500 THB. The stub includes the Queen Sirikit Museum of Textiles on the west side. Ordinary hours are 08:30 to 16:30, and the booth sells tickets from 08:30 to 15:30. Carry cash or a card the booth accepts that morning, and keep the stub.',
+      'In December 2026 the palace calendar lists extra closures around the royal cremation of Queen Sirikit. On 5 December the Grand Palace is closed all day and Wat Phra Kaew stays open, for the royal birthday commemoration of King Bhumibol. On 6 December the palace and Wat Phra Kaew are closed all day. On 7 December they close at noon, and online booking is off. They are listed open on 8 to 11 December, closed all day from 12 to 20 December, and open again from 21 December. The palace says dates can still be added. Check https://www.royalgrandpalace.th/en/schedules/ before you go.',
       'Enter at Mani Noppharat Gate on Na Phra Lan Road, opposite Sanam Luang. The Bureau of the Royal Household moved the visitor entrance here from Viset Chaisri Gate on 10 January 2024. Tha Chang Pier (N9) is the river stop. MRT Sanam Chai Exit 1 is about 15 minutes on foot through the old lanes. Ignore tuk-tuk drivers who say the palace is closed and offer a gem shop or an out-of-town wat. If the gate is open and the queue is moving, it is open.',
     ],
     sections: [
@@ -157,7 +158,7 @@ export const wave9Pages: Page[] = [
     faqs: [
       {
         q: 'Is the palace closed on weekends?',
-        a: 'No. It is a daily ticketed site, 08:30 to 15:30. Royal ceremonies can close inner courts. The tuk-tuk line that it is always closed is a scam.',
+        a: 'No. Ordinary hours are 08:30 to 16:30, and the last tickets are at 15:30. In December 2026 the calendar lists extra closures for the royal cremation of Queen Sirikit. A tuk-tuk that says it is always closed is a scam. Check https://www.royalgrandpalace.th/en/schedules/ before you go.',
       },
       {
         q: 'Does the 500 THB ticket include Wat Pho?',
@@ -327,7 +328,7 @@ export const wave9Pages: Page[] = [
     geo: { lat: 13.7999, lon: 100.5503, containedIn: 'Bangkok' },
     paragraphs: [
       'Chatuchak Weekend Market (JJ) fills the grid north of the old city. Entry is free. The public days are Saturday and Sunday, 09:00 to 18:00. Friday night is the wholesale session, roughly 18:00 to midnight, louder and more bulk. About 15,000 stalls sit in 27 numbered sections. Pick two or three sections. A full loop is a lost afternoon.',
-      'BTS Mo Chit Exit 1 drops you on the Kamphaeng Phet Road edge. MRT Kamphaeng Phet Exit 2 opens almost into Sections 1 and 2, which is the cleaner start in heat. Or Tor Kor Market sits across Kamphaeng Phet Road: air-conditioned produce, fruit, and curry shops, useful when JJ is a crush. A 2026 BTS tap is 17 to 62 THB. Bring cash. Cards appear, then fail at the stall you want.',
+      'BTS Mo Chit Exit 1 drops you on the Kamphaeng Phet Road edge. MRT Kamphaeng Phet Exit 2 opens almost into Sections 1 and 2, which is the cleaner start in heat. Or Tor Kor Market sits across Kamphaeng Phet Road: air-conditioned produce, fruit, and curry shops, useful when JJ is a crush. A 2026 BTS tap is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals. Bring cash. Cards appear, then fail at the stall you want.',
     ],
     sections: [
       {

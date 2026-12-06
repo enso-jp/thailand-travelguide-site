@@ -280,6 +280,7 @@ function planHubCards(): Portrait[] {
     card('Hat Yai and Songkhla', '/plan/hat-yai-and-songkhla', '/photos/hy-mermaid.jpg'),
     card('Packing for the heat', '/plan/packing-for-the-heat', '/photos/zz-pk-market.jpg'),
     card('Bangkok shopping', '/plan/bangkok-shopping', '/photos/bs-paragon.jpg'),
+    card('Land borders', '/plan/land-borders', '/photos/lb-sadao.jpg'),
   ];
 }
 

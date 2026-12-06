@@ -238,7 +238,7 @@ export const WAVE23_F: Page[] = [
     chips: ['BTS then Jomtien', 'Skip Walking Street', 'One ferry'],
     photo: '/photos/jomtien.jpg',
     paragraphs: [
-      'Bangkok\'s ticketed river morning and Jomtien sand sit on one Gulf week that skips a Samui airfare. Sleep three nights on [Sukhumvit](/bangkok/where-to-stay) so the [old-city river temples](/bangkok/old-city-rattanakosin) happen before the 1.5 to 2.5 hour Ekkamai hop; a 2026 BTS tap is 17 to 62 THB.',
+      'Bangkok\'s ticketed river morning and Jomtien sand sit on one Gulf week that skips a Samui airfare. Sleep three nights on [Sukhumvit](/bangkok/where-to-stay) so the [old-city river temples](/bangkok/old-city-rattanakosin) happen before the 1.5 to 2.5 hour Ekkamai hop; a 2026 BTS tap is 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals.',
       'Move to [Jomtien](/pattaya/jomtien) for two nights using [Pattaya where to stay](/pattaya/where-to-stay). [Koh Larn](/pattaya/koh-larn) is a morning from Bali Hai if you want an island swim. Leave [Hua Hin](/hua-hin) for another week; they are different gulfs.',
     ],
     days: [
@@ -254,7 +254,7 @@ export const WAVE23_F: Page[] = [
     sp: 'Walking Street is optional after dark if that is why you came. Families should stay in Jomtien. For a quieter train beach use [Bangkok and Hua Hin](/itineraries/7-days-bangkok-and-hua-hin-kids).',
     headers: ['Block', 'Sleep', '2026 clock'],
     rows: [
-      ['Nights 1 to 3', 'Sukhumvit', 'BTS 17 to 62 THB'],
+      ['Nights 1 to 3', 'Sukhumvit', 'BTS 17 to 62 THB. From 1 January 2027 a 17 to 45 THB cap is for registered Thai nationals'],
       ['Nights 4 to 5', 'Jomtien', 'Koh Larn ferry 30 to 40 THB'],
     ],
     portraits: [
