@@ -20,6 +20,7 @@ function klook(title: string, kicker: string, body: string, href: string, photo:
 
 export const WAVE22_SOUTH_TITLE_CORE: Record<string, string> = {
   "/phuket/where-to-stay": "Where to Stay in Phuket: West Coast Beaches 2026",
+  "/phuket/shopping": "Phuket Shopping: Central, Jungceylon, Markets",
   "/phuket/getting-around": "Phuket Getting Around: Smart Bus, Cars, Boats",
   "/phuket/best-time-to-visit": "Best Time to Visit Phuket: Nov-Apr Andaman Sea",
   "/phuket/day-trips": "Phuket Day Trips: Phi Phi, Phang Nga, Old Town",
@@ -132,7 +133,7 @@ export const wave22SouthPages: Page[] = [
     geo: { lat: 7.88, lon: 98.392, containedIn: "Phuket" },
     paragraphs: [
       "There is no useful rail; the Phuket Smart Bus from HKT Domestic Exit 3 is 100 THB along the west coast. A private car is faster with bags: 45 to 90 minutes depending on the beach; the airport limousine board listed about 1,000 THB to Kata in 2026. Grab and Bolt show a price before you sit.",
-      "Island boats leave Rassada in the morning, and see [Phi Phi and Phang Nga boats](/phuket/phi-phi-and-phang-nga-boats). Do not rent a scooter on the Patong hill if you do not already ride, and pair this page with [where to stay](/phuket/where-to-stay) and [Bangkok to Phuket](/get-there/bangkok-to-phuket).",
+      "Island boats leave Rassada in the morning, and see [Phi Phi and Phang Nga boats](/phuket/phi-phi-and-phang-nga-boats). Do not rent a scooter on the Patong hill if you do not already ride, and pair this page with [where to stay](/phuket/where-to-stay), [Bangkok to Phuket](/get-there/bangkok-to-phuket), and [Singapore to Phuket](/get-there/singapore-to-phuket).",
     ],
     sections: [
       {
@@ -365,7 +366,7 @@ export const wave22SouthPages: Page[] = [
     geo: { lat: 7.896, lon: 98.296, containedIn: "Phuket" },
     paragraphs: [
       "Patong is the dense west-coast town: a usable beach by day and Bangla after dark, and rooms that face the strip get bass until late. A block off the road is quieter and still a walk, and beach clubs and the louder night sit on [Phuket nightlife](/interests/nightlife/phuket-beach-clubs) and [nightlife districts](/phuket/nightlife-districts).",
-      "A car from HKT is often 30 to 50 minutes, and the Smart Bus is 100 THB. First-timers who want a swim should open [where to stay](/phuket/where-to-stay) and book [Kata](/phuket/kata-and-karon) or [Kamala](/phuket/kamala-and-surin), and come to Patong for one night if someone insists.",
+      "A car from HKT is often 30 to 50 minutes, and the Smart Bus is 100 THB. Jungceylon, the Patong mall, is on [Phuket shopping](/phuket/shopping). First-timers who want a swim should open [where to stay](/phuket/where-to-stay) and book [Kata](/phuket/kata-and-karon) or [Kamala](/phuket/kamala-and-surin), and come to Patong for one night if someone insists.",
     ],
     sections: [
       {
@@ -429,6 +430,7 @@ export const wave22SouthPages: Page[] = [
           "**Go:** 10:00 to 14:00. Shops open late. Lunch is the point.",
           "**Eat:** Hokkien mee, moo hong, local coffee. Not a beach grill.",
           "**Leave:** Back to the west coast before the evening taxi surge.",
+          "**Sunday:** Lard Yai shuts Thalang Road from 16:00 to 22:00. Malls and that street are on [Phuket shopping](/phuket/shopping).",
         ],
       },
     ],
@@ -1452,6 +1454,93 @@ export const wave22SouthPages: Page[] = [
     faqs: [
       { q: "Are there cars on Phi Phi?", a: "No. Walk or take a longtail. Do not plan a Grab." },
       { q: "How do you reach Long Beach?", a: "A shared longtail from Tonsai is about 100 THB. Some people walk the rocks at low tide. Bags go by boat." },
+    ],
+  },
+  {
+    path: "/phuket/shopping",
+    title: "Phuket shopping",
+    description: "Phuket shopping covers Central Phuket in Wichit, daily 10:00 to 22:00, Jungceylon in Patong from 11:00, and Sunday Lard Yai on Thalang Road from 16:00.",
+    lede: "Phuket shopping is known for two malls and one Sunday street, and it fits a hot afternoon or an Old Town evening. Central Phuket opens daily 10:00 to 22:00. Jungceylon in Patong opens 11:00 to 22:00.",
+    schema: "TouristDestination",
+    crumbs: [
+      { name: "Destinations", href: "/destinations" },
+      { name: "Phuket", href: "/phuket" },
+      { name: "Shopping", href: "/phuket/shopping" },
+    ],
+    facts: [
+      { label: "Central Phuket", value: "Festival and Floresta, daily 10:00 to 22:00" },
+      { label: "Jungceylon", value: "Patong, daily 11:00 to 22:00" },
+      { label: "Lard Yai", value: "Sunday 16:00 to 22:00 on Thalang Road" },
+      { label: "Naka", value: "Saturday and Sunday evenings from 16:00" },
+    ],
+    chips: ["Central Phuket", "Jungceylon", "Sunday Lard Yai"],
+    photo: "/photos/central-phuket.jpg",
+    geo: { lat: 7.8904, lon: 98.3689, containedIn: "Phuket" },
+    paragraphs: [
+      "Central Phuket is the large mall in Wichit, at 74-75 Moo 5, with Festival and Floresta joined by travellators and more than 800 shops. Both wings are open daily 10:00 to 22:00. The Top Food Hall opens at 09:00. Festival parking is free for the first 3 hours. Floresta parking is listed as free. This is an air-conditioned afternoon, not a beach walk.",
+      "Jungceylon is the Patong mall, open 11:00 to 22:00, with Robinson on the same hours. Big C inside opens 09:00 to 23:00, and the bank zone is 11:00 to 18:00. If you sleep on [Patong](/phuket/patong) you can walk there. From Kata or Karon, it is a car. The Sunday street and the weekday shophouses are a different map on [Old Town](/phuket/old-town).",
+    ],
+    sections: [
+      {
+        id: "where",
+        title: "Which stop for which hour",
+        table: {
+          headers: ["Place", "When", "Use it for"],
+          rows: [
+            ["Central Festival and Floresta", "Daily 10:00 to 22:00", "Brands, a food hall from 09:00, a hot afternoon"],
+            ["Jungceylon, Patong", "Daily 11:00 to 22:00", "Beach kit and a supermarket if you sleep in Patong"],
+            ["Lard Yai, Thalang Road", "Sunday 16:00 to 22:00", "A free walk, snacks, clothes, small goods"],
+            ["Naka Weekend Market", "Sat and Sun from 16:00", "A large stall grid near Central, on Wirat Hong Yok Road"],
+          ],
+        },
+      },
+      {
+        id: "buy",
+        title: "What to buy, and what to skip",
+        bullets: [
+          "**Malls:** sunscreen, beachwear, and a tagged souvenir. The price on the shelf is the price. Central is the wider range. Jungceylon is the Patong errand.",
+          "**Sunday street:** food and small goods on Thalang Road. Stall prices move if you ask once. Walk on if they do not. The street has closed for a day when a local procession uses it, including the vegetarian festival, so check that Sunday.",
+          "**Weekday Old Town:** shophouses and a Hokkien lunch, not the walking street. The food map is [Old Town Hokkien](/thai-food/phuket-old-town-hokkien-and-peranakan-food).",
+          "**Naka:** Saturday and Sunday from 16:00, a short ride from Central. The operator pages do not agree on the closing hour, so leave when the stalls pack up.",
+          "**Jewellery:** buy it only in a shop you chose. Do not follow a stranger off the street.",
+          "**VAT:** a shop with the tourist refund sign can issue the form when one store, one day, reaches 2,000 THB. The claim steps sit on [Bangkok shopping](/plan/bangkok-shopping).",
+        ],
+      },
+      {
+        id: "tips",
+        title: "How to spend the afternoon",
+        bullets: [
+          "**One mall:** Central if you want the range. Jungceylon if you are already in Patong. Do not cross the island twice for both.",
+          "**One evening:** Lard Yai or Naka. They run at the same hour. Pick the Old Town street or the stall grid.",
+          "**Getting there:** there is no rail. Use the notes on [getting around](/phuket/getting-around). A Singapore arrival still ends in a car or the 100 THB bus, on [Singapore to Phuket](/get-there/singapore-to-phuket).",
+          "**Wider map:** Chatuchak and the Chiang Mai streets are on [markets and shopping](/interests/markets-and-shopping). Sleep on a beach, using [where to stay](/phuket/where-to-stay).",
+        ],
+      },
+    ],
+    portraits: [
+      { title: "Old Town", href: "/phuket/old-town", photo: "/photos/phuket-thalang.jpg" },
+      { title: "Patong", href: "/phuket/patong", photo: "/photos/jungceylon.jpg" },
+      { title: "Markets", href: "/interests/markets-and-shopping", photo: "/photos/chatuchak.jpg" },
+      { title: "Getting around", href: "/phuket/getting-around", photo: "/photos/kata-and-karon.jpg" },
+    ],
+    affiliates: [
+      stay("Patong hotels", "Jungceylon walk", "Sleep in Patong only if the mall and Bangla are the same evening.", stayAreaLink("patong"), "/photos/patong-night.jpg"),
+      stay("Phuket stays", "Name the beach", "Central is a car from Kata, Karon, or Kamala. Book the beach, then the mall.", stayLink("phuket"), "/photos/phuket.jpg"),
+      klook("Old Town food", "Tours", "Use a food walk if you want a meeting point. The Sunday street does not need a guide.", klookTours("Phuket Old Town food"), "/photos/big-buddha-phuket.jpg"),
+    ],
+    faqs: [
+      {
+        q: "What time does Central Phuket open?",
+        a: "Festival and Floresta are open daily 10:00 to 22:00 at 74-75 Moo 5, Vichit. The Top Food Hall opens at 09:00. The two buildings are linked by travellators.",
+      },
+      {
+        q: "When is the Phuket Town walking street?",
+        a: "Lard Yai runs on Sunday, 16:00 to 22:00, along Thalang Road in Old Town. It is not a daily market. It can close for a local procession, so check that week.",
+      },
+      {
+        q: "Jungceylon or Central Phuket?",
+        a: "Jungceylon if you sleep in Patong and want a mall from 11:00 to 22:00. Central if you want the larger two-wing mall in Wichit and can take a car.",
+      },
     ],
   },
 ];

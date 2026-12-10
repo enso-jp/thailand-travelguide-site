@@ -382,7 +382,7 @@ export const WAVE11_INTEREST_PAGES: Page[] = [
     photo: '/photos/bangkok.jpg',
     paragraphs: [
       'Chatuchak Weekend Market is known for the Saturday and Sunday grid, 09:00 to 18:00, at MRT Kamphaeng Phet Exit 2. Go early. Sections sprawl. Full stall maps live on [Chatuchak](/attractions/chatuchak-weekend-market). Weekdays, use the air-conditioned malls: Siam Paragon, CentralWorld, and ICONSIAM (SookSiam is the indoor market wing).',
-      'Chiang Mai Saturday Walking Street runs Wua Lai. Sunday Walking Street runs Ratchadamnoen from Tha Phae Gate toward Wat Phra Singh, 17:00 to 22:30. Phuket Sunday Lard Yai shuts Thalang Road in Old Town. VAT refund for tourists: ask for the P.P.10 form in stores with the "VAT Refund for Tourists" sign on purchases of 2,000 THB or more per store per day. You claim 7% VAT minus a fee at the international airport desk.',
+      'Chiang Mai Saturday Walking Street runs Wua Lai. Sunday Walking Street runs Ratchadamnoen from Tha Phae Gate toward Wat Phra Singh, 17:00 to 22:30. Phuket Sunday Lard Yai shuts Thalang Road in Old Town. The island malls and that Sunday street are on [Phuket shopping](/phuket/shopping). VAT refund for tourists: ask for the P.P.10 form in stores with the "VAT Refund for Tourists" sign on purchases of 2,000 THB or more per store per day. You claim 7% VAT minus a fee at the international airport desk.',
     ],
     sections: [
       {

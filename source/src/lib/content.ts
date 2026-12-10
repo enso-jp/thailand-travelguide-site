@@ -467,7 +467,7 @@ const rawPages: Page[] = [
       }
     ],
     paragraphs: [
-      "Routes are grouped by region, then by length: Bangkok and central, the north, the Andaman, the Gulf, the east, and trips that cross more than one region. Each plan gives day-by-day stops, travel times between them, and where to sleep. A first city stay with the scam notes is the [Bangkok 3 to 4 day plan](/itineraries/bangkok-3-4-day-plan).",
+      "Routes are grouped by region, then by length: Bangkok and central, the north, the Andaman, the Gulf, the east, and trips that cross more than one region. Each plan gives day-by-day stops, travel times between them, and where to sleep. A first city stay with the scam notes is the Bangkok 3 to 4 day plan.",
       "Fly the long legs: Bangkok to Chiang Mai is about 70 minutes."
     ],
     sections: [
@@ -1663,7 +1663,7 @@ const rawPages: Page[] = [
     geo: { lat: 7.88, lon: 98.392, containedIn: "Andaman Coast" },
     paragraphs: [
       "Phuket is known for west-coast beaches and a huge airport, not for one pretty town. Kamala, Surin, and Bang Tao are calmer than Patong. Kata and Karon sit in the middle. Old Phuket Town is a morning of sino-portuguese streets if you need a non-beach day.",
-      "Fly [Bangkok to Phuket](/get-there/bangkok-to-phuket) in about 80 minutes, then a 45 to 90 minute beach transfer. Morning boats to [Krabi and Koh Phi Phi](/get-there/phuket-to-krabi-phi-phi) are the Andaman hop. Beach clubs live on the [Phuket nightlife page](/interests/nightlife/phuket-beach-clubs). Amanpuri and Trisara sit under [resort living](/interests/resort-living)."
+      "Fly [Bangkok to Phuket](/get-there/bangkok-to-phuket) in about 80 minutes, or use [Singapore to Phuket](/get-there/singapore-to-phuket) if you start at Changi, then a 45 to 90 minute beach transfer. Morning boats to [Krabi and Koh Phi Phi](/get-there/phuket-to-krabi-phi-phi) are the Andaman hop. Malls and the Sunday street are on [Phuket shopping](/phuket/shopping). Beach clubs live on the [Phuket nightlife page](/interests/nightlife/phuket-beach-clubs). Amanpuri and Trisara sit under [resort living](/interests/resort-living)."
     ],
     portraits: [
       {
@@ -1690,6 +1690,11 @@ const rawPages: Page[] = [
         "title": "Phuket nightlife",
         "href": "/interests/nightlife/phuket-beach-clubs",
         "photo": "/photos/nightlife.jpg"
+      },
+      {
+        "title": "Phuket shopping",
+        "href": "/phuket/shopping",
+        "photo": "/photos/central-phuket.jpg"
       }
     ],
     affiliates: [

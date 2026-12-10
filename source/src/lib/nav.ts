@@ -237,6 +237,7 @@ export const NAV_SLOTS: NavSlot[] = [
         links: [
           { href: '/get-there/bangkok-to-chiang-mai', name: 'Bangkok to Chiang Mai' },
           { href: '/get-there/bangkok-to-phuket', name: 'Bangkok to Phuket' },
+          { href: '/get-there/singapore-to-phuket', name: 'Singapore to Phuket' },
           { href: '/get-there/bangkok-to-koh-samui', name: 'Bangkok to Samui' },
         ],
       },

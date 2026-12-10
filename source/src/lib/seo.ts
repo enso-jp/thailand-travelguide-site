@@ -66,6 +66,7 @@ const TITLE_CORE: Record<string, string> = {
   '/get-there/krabi-to-koh-lanta': 'Krabi to Koh Lanta: Saladan Boat or Car Ferry',
   '/get-there/phuket-to-khao-sok': 'Phuket to Khao Sok: Three-Hour Van to the Lake',
   '/get-there/phuket-to-koh-samui': 'Phuket to Koh Samui: 55-Min Flight or Van and Ferry',
+  '/get-there/singapore-to-phuket': 'Singapore to Phuket: Nonstop Flights and Cars',
   '/get-there/phuket-to-krabi-phi-phi': 'Phuket to Koh Phi Phi and Krabi: Morning Boats',
   '/get-there/surat-thani-to-khao-sok': 'Surat Thani to Khao Sok: Village Van or Lake Pier',
   '/hua-hin': 'Hua Hin Travel Guide: Royal Gulf Train Beach Town',

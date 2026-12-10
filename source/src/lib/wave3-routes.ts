@@ -2601,4 +2601,109 @@ export const wave3Pages: Page[] = [
       },
     ],
   },
+  {
+    path: '/get-there/singapore-to-phuket',
+    title: 'Singapore to Phuket',
+    description:
+      'Fly Singapore to Phuket nonstop in about 1 hour 45 minutes to 2 hours 5 minutes on Singapore Airlines, or about 2 hours on Scoot, then a priced HKT car.',
+    lede: 'Singapore to Phuket is known for a short nonstop from Changi, and it fits a weekend if you already live in Singapore. Singapore Airlines puts the flight at about 1 hour 45 minutes to 2 hours 5 minutes. Phuket is one hour behind Singapore.',
+    schema: 'Article',
+    crumbs: [
+      { name: 'Get there', href: '/get-there' },
+      { name: 'Singapore to Phuket', href: '/get-there/singapore-to-phuket' },
+    ],
+    facts: [
+      { label: 'Singapore Airlines', value: 'Nonstop, about 1h 45m to 2h 5m' },
+      { label: 'Scoot', value: 'Nonstop, about 2 hours, Changi Terminal 1' },
+      { label: 'Clock', value: 'Phuket is 1 hour behind Singapore' },
+      { label: 'Sedan board', value: 'Patong 800, Kata and Karon 1,000, town 650 THB' },
+    ],
+    chips: ['Changi to HKT', 'Smart Bus 100 THB', 'Priced car'],
+    photo: '/photos/phuket-airport.jpg',
+    paragraphs: [
+      'Singapore Airlines flies this nonstop from Changi several times a day on the Boeing 737-8 MAX, in Business or Economy, and publishes about 1 hour 45 minutes to 2 hours 5 minutes. Scoot also sells the nonstop from Changi Terminal 1 and says the hop usually takes about 2 hours. Scoot check-in opens 3 hours before departure and closes 60 minutes before. File the [Thailand Digital Arrival Card](/plan/visas-and-tdac) before you fly, and read that page for the visa rule on your passport.',
+      'You land at Phuket International Airport in the north. Immigration is in the terminal. The beach is a separate ride. The [Smart Bus](/phuket/getting-around) is 100 THB and calls at Patong, Karon, and Kata. It does not serve Phuket Town. The airport limousine listing prints 800 THB to Patong, 1,000 THB to Kata, and 650 THB to enter the city. The concession board groups Kata and Karon at 1,000 THB for a sedan of up to 3 people, and Phuket Town at 650 THB.',
+    ],
+    sections: [
+      {
+        id: 'ways',
+        title: 'Flight, bus, and the car board',
+        table: {
+          headers: ['Mode', 'Time', 'Fare'],
+          rows: [
+            ['Singapore Airlines nonstop', 'About 1h 45m to 2h 5m', 'On the ticket. Allowance is on the e-ticket'],
+            ['Scoot nonstop', 'About 2 hours from Terminal 1', 'On the ticket. Counters close 60 minutes before'],
+            ['Smart Bus', 'Desk listed until 23:30', '100 THB to Patong, Karon, and Kata'],
+            ['Sedan to Patong', 'Car, up to 3 people', '800 THB'],
+            ['Sedan to Kata or Karon', 'Same zone on the concession board', '1,000 THB'],
+            ['Sedan to Phuket Town', 'Listed as enter the city', '650 THB'],
+          ],
+        },
+      },
+      {
+        id: 'after',
+        title: 'Where the car should stop',
+        bullets: [
+          '**Patong:** 800 THB sedan. A Fortuner on the same board is 1,200 THB and only 07:00 to 18:00. Sleep here only if [Bangla](/phuket/patong) is the night.',
+          '**Kata and Karon:** 1,000 THB sedan, 1,400 THB Fortuner in that daytime window. The swim bases are on [Kata and Karon](/phuket/kata-and-karon).',
+          '**Phuket Town:** 650 THB sedan, 900 THB Fortuner. Use it for [Old Town](/phuket/old-town) or a mall afternoon, not as the default beach hotel.',
+          '**Nai Yang:** the same board lists 400 THB if you sleep beside the airport. See [Nai Yang and Mai Khao](/phuket/nai-yang-and-mai-khao).',
+          '**Desks:** domestic Exit 1 and international Exit 2. The airport listing shows that limousine desk closing at midnight. Ride-hailing apps quote before you sit if the desk is shut.',
+        ],
+      },
+      {
+        id: 'other',
+        title: 'When the nonstop is the wrong plan',
+        bullets: [
+          '**A Bangkok connection:** use it when the Changi nonstop does not fit the day, then follow [Bangkok to Phuket](/get-there/bangkok-to-phuket). It is a longer day.',
+          '**No direct train or ferry:** Singapore to Phuket has neither. A road through Malaysia is a different trip.',
+          '**No same-day boat:** do not ride to [Phi Phi](/get-there/phuket-to-krabi-phi-phi) the afternoon you land. Sleep on Phuket first.',
+          '**First nights:** name the beach on [where to stay](/phuket/where-to-stay). Malls and the Sunday street are on [Phuket shopping](/phuket/shopping).',
+        ],
+      },
+    ],
+    portraits: [
+      { title: 'Phuket', href: '/phuket', photo: '/photos/phuket.jpg' },
+      { title: 'Getting around', href: '/phuket/getting-around', photo: '/photos/kata-and-karon.jpg' },
+      { title: 'Patong', href: '/phuket/patong', photo: '/photos/patong-night.jpg' },
+      { title: 'Phuket shopping', href: '/phuket/shopping', photo: '/photos/central-phuket.jpg' },
+    ],
+    affiliates: [
+      transfer(
+        'HKT airport cars',
+        'Trip.com',
+        'Book the beach by name if you land after the bus desk shuts.',
+        transferLink('HKT'),
+        '/photos/ferry-gulf.jpg',
+      ),
+      stay(
+        'Patong first night',
+        'Bangla only',
+        'Use this search if the strip is the stay, not the default swim week.',
+        stayAreaLink('patong'),
+        '/photos/rawai-and-nai-harn.jpg',
+      ),
+      stay(
+        'Kata first night',
+        'West-coast swim',
+        'Kata is the usual first pin when the flight lands and you still want a beach walk.',
+        stayAreaLink('kata'),
+        '/photos/kamala-and-surin.jpg',
+      ),
+    ],
+    faqs: [
+      {
+        q: 'How long is the flight from Singapore to Phuket?',
+        a: 'Singapore Airlines publishes about 1 hour 45 minutes to 2 hours 5 minutes, with several nonstops a day. Scoot says the nonstop usually takes about 2 hours and leaves Changi Terminal 1. Phuket is one hour behind Singapore all year.',
+      },
+      {
+        q: 'How do you get from Phuket airport to Kata, Karon, Patong, or Phuket Town?',
+        a: 'The Smart Bus is 100 THB and stops at Patong, Karon, and Kata. It does not go to Phuket Town. A sedan on the airport board is 800 THB to Patong, 1,000 THB to Kata and Karon, and 650 THB into town. Those car fares are per vehicle, not per person.',
+      },
+      {
+        q: 'Is there a train or ferry from Singapore to Phuket?',
+        a: 'No. The practical path is the nonstop, or a longer air connection such as Bangkok then the domestic hop. Do not plan a same-day boat to Phi Phi after you land.',
+      },
+    ],
+  },
 ];

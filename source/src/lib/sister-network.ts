@@ -679,6 +679,7 @@ function domesticKeysForPath(clean: string): string[] {
   if (has(/^\/get-there\/chiang-mai-to-pai/)) return ['BKK-CNX'];
   if (has(/^\/get-there\/bangkok-to-chiang-rai/)) return ['BKK-CEI', 'BKK-CNX'];
   if (has(/^\/get-there\/bangkok-to-phuket/)) return ['BKK-HKT', 'HKT-USM'];
+  if (has(/^\/get-there\/singapore-to-phuket/)) return ['BKK-HKT', 'HKT-USM'];
   if (has(/^\/get-there\/bangkok-to-krabi/)) return ['BKK-KBV', 'BKK-HKT'];
   if (has(/^\/get-there\/bangkok-to-(koh-samui|samui|koh-phangan|koh-tao|surat-thani)/)) return ['BKK-USM', 'BKK-URT'];
   if (has(/^\/(chiang-mai|pai)(\/|$)|^\/destinations\/northern-thailand/)) return ['BKK-CNX', 'CNX-HKT'];

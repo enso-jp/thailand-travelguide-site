@@ -99,6 +99,8 @@ export const PLACE_META: Record<
     nightlifeHref: '/interests/nightlife/phuket-beach-clubs',
     explore: [
       { href: '/get-there/bangkok-to-phuket', label: 'Bangkok to Phuket: 80-minute flight' },
+      { href: '/get-there/singapore-to-phuket', label: 'Singapore to Phuket: nonstop and the car' },
+      { href: '/phuket/shopping', label: 'Phuket shopping: malls and Sunday street' },
       { href: '/get-there/phuket-to-krabi-phi-phi', label: 'Phuket to Krabi and Koh Phi Phi' },
       { href: '/itineraries/7-days-phuket-krabi-phi-phi', label: '7 days Phuket, Krabi, Phi Phi' },
       { href: '/thai-food/phuket', label: 'Phuket Old Town food guide' },
