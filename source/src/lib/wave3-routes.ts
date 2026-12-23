@@ -994,7 +994,7 @@ export const wave3Pages: Page[] = [
       { label: 'Train station', value: 'Thonburi (Bangkok Noi), MRT Bang Khun Non' },
       { label: 'Trains', value: 'Ordinary 257 at 07:45, 259 at 13:55' },
       { label: 'Class', value: 'Third class only on the daily ordinary trains' },
-      { label: 'Hellfire Pass', value: 'Official site lists 09:00 to 16:00, no closure notice (checked 30 Oct)' },
+      { label: 'Hellfire Pass', value: 'Official site lists 09:00 to 16:00, no closure notice' },
       { label: 'Faster path', value: 'Van or bus from Sai Tai Mai, about 2 to 2.5 hours' },
     ],
     chips: ['Thonburi', 'Third class', 'Two nights'],

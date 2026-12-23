@@ -133,13 +133,13 @@ export const WAVE12_ITINERARY_PAGES: Page[] = [
       { label: 'Sleep', value: '3 nights Chiang Mai Old City or Nimman; 2 nights Chiang Rai or a day van' },
       { label: 'Doi Suthep', value: 'Leave 07:00; 30 THB plus songthaew 60 to 100 THB each way' },
       { label: 'Khao soi', value: 'Mae Sai 55 to 90 THB; Ratchaphuek Rd; Mon to Sat 08:00 to 16:00' },
-      { label: 'Chiang Rai loop', value: 'White Temple 100 THB; Blue Temple free; Baan Dam 80 THB' },
+      { label: 'Chiang Rai loop', value: 'White Temple 200 THB; Blue Temple free; Baan Dam 80 THB' },
     ],
     chips: ['3 plus 2 nights', 'Doi Suthep 07:00', 'GreenBus VIP'],
     photo: '/photos/chiang-mai.jpg',
     paragraphs: [
       'Five north days are known for a Chiang Mai base and one Chiang Rai temple circuit. Sleep three nights in the [Old City](/chiang-mai/old-city) or Nimman. Walk Wat Chedi Luang and Wat Phra Singh. Leave at 07:00 for [Doi Suthep](/attractions/wat-phra-that-doi-suthep) (30 THB, songthaew 60 to 100 THB each way). Lunch at Khao Soi Mae Sai on Ratchaphuek Road: 55 to 90 THB, Monday to Saturday 08:00 to 16:00, closed Sunday. Book an [ethical elephant half-day](/attractions/chiang-mai-ethical-elephant-sanctuaries). Saturday is Wua Lai Walking Street. Sunday is Ratchadamnoen Walking Street.',
-      'Use two nights in [Chiang Rai](/chiang-rai), or one full-day GreenBus VIP or private van if you refuse a second hotel. The [White Temple](/attractions/white-temple-wat-rong-khun-and-blue-temple) (Wat Rong Khun) is 100 THB, the Blue Temple (Wat Rong Suea Ten) is free, and Baan Dam (Black House) is 80 THB. Add Mae Salong or Doi Chang if tea and coffee ridges are the point. GreenBus VIP from Arcade Terminal 3 takes about 3 to 3.5 hours. The BKK-CNX flight is about 70 minutes. For the Pai road instead, use the [7-day northern loop](/itineraries/7-days-northern-thailand-loop).',
+      'Use two nights in [Chiang Rai](/chiang-rai), or one full-day GreenBus VIP or private van if you refuse a second hotel. The [White Temple](/attractions/white-temple-wat-rong-khun-and-blue-temple) (Wat Rong Khun) is 200 THB, the Blue Temple (Wat Rong Suea Ten) is free, and Baan Dam (Black House) is 80 THB. Add Mae Salong or Doi Chang if tea and coffee ridges are the point. GreenBus VIP from Arcade Terminal 3 takes about 3 to 3.5 hours. The BKK-CNX flight is about 70 minutes. For the Pai road instead, use the [7-day northern loop](/itineraries/7-days-northern-thailand-loop).',
     ],
     days: [
       {
@@ -163,7 +163,7 @@ export const WAVE12_ITINERARY_PAGES: Page[] = [
       {
         n: 4,
         title: 'GreenBus or van to Chiang Rai',
-        body: 'GreenBus VIP from Arcade Terminal 3, about 3 to 3.5 hours. White Temple 100 THB, Blue Temple free. Sleep in town or turn it as a long day.',
+        body: 'GreenBus VIP from Arcade Terminal 3, about 3 to 3.5 hours. White Temple 200 THB, Blue Temple free. Sleep in town or turn it as a long day.',
         photo: '/photos/chiang-rai.jpg',
       },
       {
@@ -186,7 +186,7 @@ export const WAVE12_ITINERARY_PAGES: Page[] = [
             ['Old City wats', 'Chedi Luang, Phra Singh', 'Booths 20 to 50 THB'],
             ['Doi Suthep', '07:00 hill wat', '30 THB; songthaew 60 to 100 THB'],
             ['Khao Soi Mae Sai', 'Lunch curry noodle', '55 to 90 THB; closed Sunday'],
-            ['White / Blue / Baan Dam', 'Chiang Rai art wats and Black House', '100 THB / free / 80 THB'],
+            ['White / Blue / Baan Dam', 'Chiang Rai art wats and Black House', '200 THB / free / 80 THB'],
             ['Mae Salong or Doi Chang', 'Tea and coffee ridges', 'Add only if you have a fifth daylight block'],
           ],
         },
@@ -828,7 +828,7 @@ export const WAVE12_ITINERARY_PAGES: Page[] = [
       {
         n: 6,
         title: 'Valley or Chiang Rai temples',
-        body: 'Mae Rim rice fields, or a White Temple morning if you chose Chiang Rai (100 THB).',
+        body: 'Mae Rim rice fields, or a White Temple morning if you chose Chiang Rai (200 THB).',
         photo: '/photos/northern.jpg',
       },
       {
@@ -1011,7 +1011,7 @@ export const WAVE12_ITINERARY_PAGES: Page[] = [
       {
         n: 9,
         title: 'Temple loop or ridge morning',
-        body: 'White Temple 100 THB, Blue Temple, Baan Dam 80 THB. Or a Pai canyon morning.',
+        body: 'White Temple 200 THB, Blue Temple, Baan Dam 80 THB. Or a Pai canyon morning.',
         photo: '/photos/chiang-rai.jpg',
       },
       {

@@ -749,7 +749,7 @@ export const wave2Pages: Page[] = [
       { label: 'Erawan fee', value: '300 THB foreign adult, cash at the gate' },
       { label: 'Erawan', value: 'Seven tiers, about 65 to 70 km from town' },
       { label: 'Nights', value: 'Two if you want falls plus the line' },
-      { label: 'Hellfire Pass', value: 'Official site lists 09:00 to 16:00, no closure notice (checked 30 Oct)' },
+      { label: 'Hellfire Pass', value: 'Official site lists 09:00 to 16:00, no closure notice' },
       { label: 'Sai Yok Noi', value: 'Open, reopened 10 Oct. Lawa Cave closed' },
     ],
     chips: ['River Kwai', 'Erawan', 'Thonburi trains'],

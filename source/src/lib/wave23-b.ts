@@ -220,7 +220,7 @@ export const WAVE23_B: Page[] = [
       ['Market hour', 'Night market if bedtime can move. Otherwise hotel dinner.', '/photos/night-market-cm.jpg'],
       ['Spa or kids club', 'Quiet day. Confirm the exit car.', '/photos/resort.jpg'],
       ['Pack and swim', 'Last shallow hour. Laundry if you fly long-haul tomorrow.', '/photos/hua-hin.jpg'],
-      ['Exit USM', 'Airport car. Same-day long-haul is tight.', '/photos/get-there.jpg'],
+      ['Exit USM', 'Airport car. Same-day long-haul is tight.', '/photos/samui-airport.jpg'],
     ],
     sid: 'one-island',
     stitle: 'Two weeks, one island, one optional boat',

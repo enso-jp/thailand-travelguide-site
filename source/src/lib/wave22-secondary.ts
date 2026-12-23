@@ -1107,7 +1107,7 @@ export const wave22SecondaryPages: Page[] = [
     facts: [
       { label: "Erawan", value: "300 THB foreign adult, seven tiers, 65 to 70 km" },
       { label: "Bus", value: "8170 about 1.5 hours from the bus station" },
-      { label: "Hellfire Pass", value: "Official site lists 09:00 to 16:00, no closure notice (checked 30 Oct)" },
+      { label: "Hellfire Pass", value: "Official site lists 09:00 to 16:00, no closure notice" },
       { label: "Sai Yok Noi", value: "Open, reopened 10 Oct. Lawa Cave closed" },
       { label: "Nights", value: "Two if falls plus the line" },
     ],
@@ -1169,7 +1169,7 @@ export const wave22SecondaryPages: Page[] = [
       { label: "Bridge", value: "Tha Makham; Khwae Yai Bridge station" },
       { label: "Train in", value: "Thonburi station, not Krung Thep Aphiwat" },
       { label: "Erawan add", value: "300 THB, seven tiers, 65 to 70 km, next day" },
-      { label: "Hellfire Pass", value: "Official site lists 09:00 to 16:00, no closure notice (checked 30 Oct)" },
+      { label: "Hellfire Pass", value: "Official site lists 09:00 to 16:00, no closure notice" },
       { label: "Nights", value: "Two if falls plus the line" },
     ],
     chips: [

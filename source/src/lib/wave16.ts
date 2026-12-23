@@ -99,7 +99,7 @@ const DAY_PHOTO_FIX: Record<string, Record<number, string>> = {
     11: '/photos/resort-rayavadee.jpg',
     12: '/photos/koh-lipe.jpg',
     13: '/photos/ferry-gulf.jpg',
-    14: '/photos/get-there.jpg',
+    14: '/photos/hy-station.jpg',
   },
   '/itineraries/2-weeks-thailand-honeymoon': {
     7: '/photos/doi-suthep.jpg',

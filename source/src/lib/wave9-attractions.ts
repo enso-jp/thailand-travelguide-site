@@ -29,7 +29,7 @@ export const wave9Pages: Page[] = [
     facts: [
       { label: 'Bangkok wats', value: 'Palace 500 THB, Wat Pho 300 THB, Wat Arun 200 THB' },
       { label: 'Andaman parks', value: 'Phi Phi 400 THB; Phang Nga 300 THB; Similan 500 THB' },
-      { label: 'North days', value: 'Doi Suthep 30 THB; White Temple 100 THB; Inthanon 300 THB' },
+      { label: 'North days', value: 'Doi Suthep 30 THB; White Temple 200 THB; Inthanon 300 THB' },
       { label: 'Boats', value: 'Railay longtail 100 THB; Cheow Lan longtail 1,800 to 2,500 THB' },
     ],
     chips: ['Temples', 'Marine parks', 'Markets', 'Day boats'],
@@ -579,7 +579,7 @@ export const wave9Pages: Page[] = [
     path: '/attractions/white-temple-wat-rong-khun-and-blue-temple',
     title: 'White Temple, Blue Temple, and Baan Dam',
     description:
-      "Chalermchai Kositpipat's White Temple in Chiang Rai is 100 THB, 08:00 to 17:00. The Blue Temple is free. Baan Dam Museum is 80 THB. Greenbus VIP or a Klook van from Chiang Mai.",
+      "Chalermchai Kositpipat's White Temple in Chiang Rai is 200 THB, 08:00 to 17:00. The Blue Temple is free. Baan Dam Museum is 80 THB. Greenbus VIP or a Klook van from Chiang Mai.",
     lede:
       'The White Temple is known for Chalermchai Kositpipat\'s unfinished white ubosot, paired on the same day with the Blue Temple and Baan Dam. Best as a long day from Chiang Mai or one night in Chiang Rai, not a first-week add-on to Pai.',
     schema: 'TouristDestination',
@@ -588,16 +588,16 @@ export const wave9Pages: Page[] = [
       { name: 'White Temple and Blue Temple', href: '/attractions/white-temple-wat-rong-khun-and-blue-temple' },
     ],
     facts: [
-      { label: 'White Temple', value: 'Wat Rong Khun, 100 THB foreign entry, 08:00 to 17:00' },
+      { label: 'White Temple', value: 'Wat Rong Khun, 200 THB foreign entry, 08:00 to 17:00' },
       { label: 'Blue Temple', value: 'Wat Rong Suea Ten, free entry; donate if you want' },
       { label: 'Baan Dam', value: 'Black House museum, 80 THB; north of town' },
       { label: 'From Chiang Mai', value: 'Greenbus VIP from Arcade Terminal, or a Klook day-trip van' },
     ],
-    chips: ['100 THB', 'Blue Temple free', 'Greenbus'],
+    chips: ['200 THB', 'Blue Temple free', 'Greenbus'],
     photo: '/photos/chiang-rai.jpg',
     geo: { lat: 19.8242, lon: 99.7633, containedIn: 'Chiang Rai' },
     paragraphs: [
-      'Wat Rong Khun, the White Temple, is Chalermchai Kositpipat\'s unfinished art wat south of Chiang Rai city. Foreign adults pay 100 THB in 2026. Hours are 08:00 to 17:00. The bridge, the white ubosot, and the mural room are the visit. Dress like a temple: covered shoulders and knees. Drones and loud fashion shoots get stopped.',
+      'Wat Rong Khun, the White Temple, is Chalermchai Kositpipat\'s unfinished art wat south of Chiang Rai city. Foreign adults pay 200 THB in 2026. Hours are 08:00 to 17:00. The bridge, the white ubosot, and the mural room are the visit. Dress like a temple: covered shoulders and knees. Drones and loud fashion shoots get stopped.',
       'Wat Rong Suea Ten, the Blue Temple, sits closer to the river in town and does not charge a foreign ticket. Baan Dam Museum, the Black House of Thawan Duchanee, is 80 THB north of the city and is a dark-wood compound, not a wat. From Chiang Mai, Greenbus VIP leaves Arcade Bus Terminal and takes about 3 to 3.5 hours. A Klook day-trip van hits the White Temple, Blue Temple, and often Baan Dam or the Golden Triangle. Sleep in Chiang Rai if you want dawn at the White Temple without a 05:00 lobby call.',
     ],
     sections: [
@@ -610,7 +610,7 @@ export const wave9Pages: Page[] = [
         table: {
           headers: ['Site', 'Fee', 'Notes'],
           rows: [
-            ['Wat Rong Khun (White Temple)', '100 THB foreign', '08:00 to 17:00, south of the city'],
+            ['Wat Rong Khun (White Temple)', '200 THB foreign', '08:00 to 17:00, south of the city'],
             ['Wat Rong Suea Ten (Blue Temple)', 'Free', 'In town; still a working wat'],
             ['Baan Dam Museum', '80 THB', 'Black House; allow 45 to 75 minutes'],
             ['Greenbus VIP', 'About 3 to 3.5 hours from Arcade', 'Buy at the terminal or a day-trip van'],

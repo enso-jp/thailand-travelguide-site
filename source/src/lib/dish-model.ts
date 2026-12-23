@@ -363,7 +363,7 @@ export const DISH_CITY_META: Record<
     stayPhoto: '/photos/erawan.jpg',
     klookTitle: 'Kanchanaburi day trips',
     klookBody: 'Erawan and the railway are the tickets. Dinner stays in town.',
-    klookPhoto: '/photos/erawan-tiers.jpg',
+    klookPhoto: '/photos/thonburi-station.jpg',
     portraits: [
       { title: 'Kanchanaburi food', href: '/thai-food/kanchanaburi', photo: '/photos/death-railway.jpg' },
       { title: 'Kanchanaburi', href: '/kanchanaburi', photo: '/photos/kanchanaburi.jpg' },

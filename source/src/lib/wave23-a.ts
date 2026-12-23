@@ -387,7 +387,7 @@ export const WAVE23_A: Page[] = [
       ['Second Samui coast', 'Swap to Lamai or a north bay if the first beach is wrong.', '/photos/ferry-gulf.jpg'],
       ['Optional Phangan day', 'Lomprayah about 30 minutes Bangrak or Maenam to Thong Sala. Back the same day unless you booked a bay night.', '/photos/koh-phangan.jpg'],
       ['Buffer swim', 'Hotel day. Confirm the USM exit car.', '/photos/resort-six-senses-samui.jpg'],
-      ['Exit USM', 'Airport car. Same-day long-haul from Samui is tight.', '/photos/get-there.jpg'],
+      ['Exit USM', 'Airport car. Same-day long-haul from Samui is tight.', '/photos/samui-airport.jpg'],
     ],
     sid: 'city-gulf',
     stitle: 'Bangkok, then one Gulf island',

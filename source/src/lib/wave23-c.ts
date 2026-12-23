@@ -97,7 +97,7 @@ export const WAVE23_C: Page[] = [
       ['Kood beach day', 'Shallow sand. Resort meals if town is far.', '/photos/klong-chao-fall.jpg'],
       ['Waterfall or snorkel', 'Klong Chao if it is running. Otherwise a second bay.', '/photos/erawan.jpg'],
       ['Slow Kood day', 'Hammock clock. Confirm the outbound boat.', '/photos/resort-soneva-kiri.jpg'],
-      ['Boat to Trat and out', 'Do not book a same-hour Bangkok flight after a delayed boat.', '/photos/get-there.jpg'],
+      ['Boat to Trat and out', 'Do not book a same-hour Bangkok flight after a delayed boat.', '/photos/suvarnabhumi-arrivals.jpg'],
     ],
     sid: 'trat-pair',
     stitle: 'Chang first, then the quieter Kood week',

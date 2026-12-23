@@ -756,7 +756,7 @@ export const wave7Pages: Page[] = [
       { label: 'First bus', value: '8170 at 08:00 from Kanchanaburi Bus Terminal, about 60 THB' },
       { label: 'Upper tiers', value: 'Start down by 15:30; last bus back about 16:30' },
       { label: 'Sai Yok Noi', value: 'Open, reopened 10 Oct. Lawa Cave closed' },
-      { label: 'Hellfire Pass', value: 'Official site lists 09:00 to 16:00, no closure notice (checked 30 Oct)' },
+      { label: 'Hellfire Pass', value: 'Official site lists 09:00 to 16:00, no closure notice' },
     ],
     chips: ['Seven tiers', 'Bus 8170', 'One hinterland'],
     photo: '/photos/kanchanaburi.jpg',

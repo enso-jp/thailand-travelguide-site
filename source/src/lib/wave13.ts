@@ -295,7 +295,7 @@ function getThereHubCards(): Portrait[] {
     card('Bangkok to Koh Tao', '/get-there/bangkok-to-koh-tao', '/photos/koh-tao.jpg'),
     card('Bangkok to Krabi', '/get-there/bangkok-to-krabi', '/photos/krabi.jpg'),
     card('Krabi to Koh Lanta', '/get-there/krabi-to-koh-lanta', '/photos/koh-lanta.jpg'),
-    card('Phuket to Koh Samui', '/get-there/phuket-to-koh-samui', '/photos/ferry-gulf.jpg'),
+    card('Phuket to Koh Samui', '/get-there/phuket-to-koh-samui', '/photos/samui-airport.jpg'),
     card('Surat Thani to Khao Sok', '/get-there/surat-thani-to-khao-sok', '/photos/khao-sok.jpg'),
     card('Phuket to Khao Sok', '/get-there/phuket-to-khao-sok', '/photos/cheow-lan.jpg'),
     card('Chiang Mai to Pai', '/get-there/chiang-mai-to-pai', '/photos/pai.jpg'),

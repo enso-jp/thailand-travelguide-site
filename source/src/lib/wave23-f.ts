@@ -213,7 +213,7 @@ export const WAVE23_F: Page[] = [
     ],
     affiliates: [
       stay('Kanchanaburi town', 'Three nights', 'Bridge plus Erawan without a same-day rush.', stayLink('kanchanaburi'), '/photos/death-railway.jpg'),
-      klook('Erawan vans', 'Tours', 'Check whether the 300 THB park ticket is included in the tour price.', klookTours('Erawan Falls'), '/photos/erawan-tiers.jpg'),
+      klook('Erawan vans', 'Tours', 'Check whether the 300 THB park ticket is included in the tour price.', klookTours('Erawan Falls'), '/photos/thonburi-station.jpg'),
     ],
     faqs: [
       { q: 'Bang Sue or Thonburi?', a: 'Thonburi (Bangkok Noi). Bang Sue is the first-timer mistake.' },
