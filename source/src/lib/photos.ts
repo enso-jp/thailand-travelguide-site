@@ -20,6 +20,48 @@ export const SCENIC_POOL = [
 
 const CONTEXT_POOLS: Array<{ test: RegExp; photos: string[] }> = [
   {
+    test: /\/kanchanaburi/i,
+    photos: [
+      '/photos/kanchanaburi.jpg',
+      '/photos/erawan.jpg',
+      '/photos/death-railway.jpg',
+      '/photos/kwai-bridge-view.jpg',
+      '/photos/kwai-bridge-angle.jpg',
+      '/photos/hellfire-pass.jpg',
+      '/photos/hellfire-pass-centre.jpg',
+      '/photos/sai-yok-falls.jpg',
+      '/photos/sai-yok-noi.jpg',
+      '/photos/river-kwai-rafts.jpg',
+      '/photos/river-kwai-hotel-water.jpg',
+      '/photos/river-kwai-hammock.jpg',
+      '/photos/kanchanaburi-station.jpg',
+      '/photos/erawan-tier-two.jpg',
+      '/photos/erawan-tier-three.jpg',
+    ],
+  },
+  {
+    test: /\/hua-hin/i,
+    photos: [
+      '/photos/hua-hin.jpg',
+      '/photos/hua-hin-beach-view.jpg',
+      '/photos/hua-hin-beach-hotel.jpg',
+      '/photos/hua-hin-sunset.jpg',
+      '/photos/cicada-market.jpg',
+      '/photos/klai-kangwon.jpg',
+      '/photos/sam-roi-yot.jpg',
+      '/photos/phraya-nakhon-cave.jpg',
+      '/photos/phraya-nakhon-2026.jpg',
+      '/photos/dish-b5-hua-hin-soi-72-after-train.jpg',
+      '/photos/dish-b5-hua-hin-khao-takiab-day.jpg',
+      '/photos/hua-hin-night-seafood.jpg',
+      '/photos/hua-hin-station.jpg',
+      '/photos/hua-hin-station-new.jpg',
+      '/photos/hua-hin-centara.jpg',
+      '/photos/hua-hin-bus.jpg',
+      '/photos/khao-takiab-temple.jpg',
+    ],
+  },
+  {
     test: /hua-hin|hua hin|takiab|cicada|sam-roi-yot|sam roi yot|phraya nakhon|klai kangwon/i,
     photos: [
       '/photos/hua-hin.jpg',

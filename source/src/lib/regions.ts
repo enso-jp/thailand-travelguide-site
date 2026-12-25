@@ -80,7 +80,7 @@ export const REGIONS: Region[] = [
       { name: 'Krabi', href: '/krabi', photo: '/photos/krabi.jpg' },
       { name: 'Koh Phi Phi', href: '/koh-phi-phi', photo: '/photos/phi-phi.jpg' },
       { name: 'Koh Lanta', href: '/koh-lanta', photo: '/photos/koh-lanta.jpg' },
-      { name: 'Khao Sok', href: '/khao-sok', photo: '/photos/khao-sok.jpg' },
+      { name: 'Khao Sok', href: '/khao-sok', photo: '/photos/food-b5-khao-sok.jpg' },
     ],
   },
   {

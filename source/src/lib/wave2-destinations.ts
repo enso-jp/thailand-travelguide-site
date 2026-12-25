@@ -797,14 +797,14 @@ export const wave2Pages: Page[] = [
       },
     ],
     portraits: [
-      { title: 'Erawan and Sai Yok', href: '/kanchanaburi/erawan-and-sai-yok', photo: '/photos/kanchanaburi.jpg' },
+      { title: 'Erawan and Sai Yok', href: '/kanchanaburi/erawan-and-sai-yok', photo: '/photos/erawan-tier-two.jpg' },
       { title: 'Ayutthaya', href: '/ayutthaya', photo: '/photos/ayutthaya.jpg' },
       { title: 'Bangkok', href: '/bangkok', photo: '/photos/bangkok.jpg' },
       { title: 'Hua Hin', href: '/hua-hin', photo: '/photos/hua-hin.jpg' },
     ],
     affiliates: [
-      stay('Kanchanaburi stays', 'Town or river', 'Two nights if Erawan is on the list. One night if you only want the bridge.', stayLink('kanchanaburi'), '/photos/kanchanaburi.jpg'),
-      klook('Erawan and Hellfire Pass', 'Tours', 'A car for both hinterland sites beats a missed 8170.', klookTours('Erawan National Park'), '/photos/khao-sok.jpg'),
+      stay('Kanchanaburi stays', 'Town or river', 'Two nights if Erawan is on the list. One night if you only want the bridge.', stayLink('kanchanaburi'), '/photos/river-kwai-hammock.jpg'),
+      klook('Erawan and Hellfire Pass', 'Tours', 'A car for both hinterland sites beats a missed 8170.', klookTours('Erawan National Park'), '/photos/hellfire-pass-centre.jpg'),
     ],
     faqs: [
       {
@@ -878,20 +878,20 @@ export const wave2Pages: Page[] = [
       { title: 'Bangkok', href: '/bangkok', photo: '/photos/bangkok.jpg' },
       { title: 'Ayutthaya', href: '/ayutthaya', photo: '/photos/ayutthaya.jpg' },
       { title: 'Kanchanaburi', href: '/kanchanaburi', photo: '/photos/kanchanaburi.jpg' },
-      { title: 'Hua Hin food', href: '/thai-food/hua-hin', photo: '/photos/sam-roi-yot.jpg' },
+      { title: 'Hua Hin food', href: '/thai-food/hua-hin', photo: '/photos/hua-hin-night-seafood.jpg' },
     ],
     affiliates: [
-      stay('Hua Hin stays', 'Town or Khao Takiab', 'Town if the train is late. Khao Takiab if Cicada is the evening.', stayLink('hua-hin'), '/photos/hua-hin.jpg'),
+      stay('Hua Hin stays', 'Town or Khao Takiab', 'Town if the train is late. Khao Takiab if Cicada is the evening.', stayLink('hua-hin'), '/photos/dish-b5-hua-hin-khao-takiab-day.jpg'),
       {
         title: 'Bangkok to Hua Hin trains',
         kicker: 'Trip.com',
         body: 'Morning express if you can. Long weekends sell out.',
         href: trainLink('Bangkok', 'Hua Hin'),
         cta: 'Search trains',
-        photo: '/photos/bts.jpg',
+        photo: '/photos/hua-hin-station-new.jpg',
         partner: 'trains',
       },
-      klook('Khao Sam Roi Yot and Phraya Nakhon', 'Tours', 'The useful day trip is inland, not another beach club.', klookTours('Hua Hin Phraya Nakhon'), '/photos/hua-hin.jpg'),
+      klook('Khao Sam Roi Yot and Phraya Nakhon', 'Tours', 'The useful day trip is inland, not another beach club.', klookTours('Hua Hin Phraya Nakhon'), '/photos/phraya-nakhon-2026.jpg'),
     ],
     faqs: [
       {

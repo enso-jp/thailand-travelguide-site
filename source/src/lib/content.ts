@@ -1150,12 +1150,12 @@ const rawPages: Page[] = [
       {
         "title": "Sukhumvit and Thonglor",
         "href": "/bangkok/sukhumvit-thonglor",
-        "photo": "/photos/sukhumvit.jpg"
+        "photo": "/photos/sukhumvit-asok.jpg"
       },
       {
         "title": "Riverside and Charoenkrung",
         "href": "/bangkok/riverside-charoenkrung",
-        "photo": "/photos/riverside.jpg"
+        "photo": "/photos/resort-capella-bangkok.jpg"
       },
       {
         "title": "Old City",
@@ -1180,7 +1180,7 @@ const rawPages: Page[] = [
       {
         "title": "Ari",
         "href": "/bangkok/ari",
-        "photo": "/photos/ari.jpg"
+        "photo": "/photos/ari-2.jpg"
       },
       {
         "title": "Nightlife",
@@ -1189,10 +1189,10 @@ const rawPages: Page[] = [
       }
     ],
     affiliates: [
-      stay("Sukhumvit stays", "BTS Nana to Thong Lo", "First-timer default. Walk to food and the skytrain.", stayAreaLink('sukhumvit'), "/photos/sukhumvit.jpg"),
-      stay("Riverside stays", "River boats and Charoenkrung", "Quieter evenings, longer BTS walks.", stayAreaLink('riverside'), "/photos/riverside.jpg"),
-      stay("Siam stays", "Interchange malls", "Central for day trips and the ARL connection at Phaya Thai.", stayAreaLink('siam'), "/photos/siam.jpg"),
-      klook("Grand Palace and temples", "Attraction tickets", "Skip the guesswork on combo tickets and licensed guides.", klookTickets('Bangkok Grand Palace tickets'), "/photos/old-city.jpg"),
+      stay("Sukhumvit stays", "BTS Nana to Thong Lo", "First-timer default. Walk to food and the skytrain.", stayAreaLink('sukhumvit'), "/photos/sukhumvit-night.jpg"),
+      stay("Riverside stays", "River boats and Charoenkrung", "Quieter evenings, longer BTS walks.", stayAreaLink('riverside'), "/photos/resort-mandarin-oriental-bangkok.jpg"),
+      stay("Siam stays", "Interchange malls", "Central for day trips and the ARL connection at Phaya Thai.", stayAreaLink('siam'), "/photos/bkk34-siam.jpg"),
+      klook("Grand Palace and temples", "Attraction tickets", "Skip the guesswork on combo tickets and licensed guides.", klookTickets('Bangkok Grand Palace tickets'), "/photos/bkk34-wat-phra-kaew.jpg"),
     ],
     faqs: [
       {
@@ -1481,17 +1481,17 @@ const rawPages: Page[] = [
       {
         "title": "Old City",
         "href": "/chiang-mai/old-city",
-        "photo": "/photos/chiang-mai-old-city.jpg"
+        "photo": "/photos/chiang-mai-old-city-2.jpg"
       },
       {
         "title": "Nimmanhaemin",
         "href": "/chiang-mai/nimmanhaemin",
-        "photo": "/photos/nimman.jpg"
+        "photo": "/photos/food-b5-cm-nimman.jpg"
       },
       {
         "title": "Doi Inthanon",
         "href": "/chiang-mai/doi-inthanon",
-        "photo": "/photos/northern.jpg"
+        "photo": "/photos/doi-inthanon-wachirathan.jpg"
       },
       {
         "title": "Northern corridor",
@@ -1500,9 +1500,9 @@ const rawPages: Page[] = [
       }
     ],
     affiliates: [
-      stay("Chiang Mai stays", "Citywide", "Choose the Old City if you want to walk to morning temples, or Nimman for specialty coffee and evening dining.", stayLink('chiang-mai'), "/photos/chiang-mai.jpg"),
-      stay("Old City hotels", "Inside the moat", "Temple mornings, tuk-tuk nights.", stayAreaLink('chiang-mai-old-city'), "/photos/chiang-mai-old-city.jpg"),
-      klook("Cooking and day trips", "Tours", "Doi Inthanon, elephant ethics vary; read the operator page.", klookTours('Chiang Mai tours'), "/photos/northern.jpg"),
+      stay("Chiang Mai stays", "Citywide", "Choose the Old City if you want to walk to morning temples, or Nimman for specialty coffee and evening dining.", stayLink('chiang-mai'), "/photos/resort-anantara-chiang-mai.jpg"),
+      stay("Old City hotels", "Inside the moat", "Temple mornings, tuk-tuk nights.", stayAreaLink('chiang-mai-old-city'), "/photos/wat-chiang-man.jpg"),
+      klook("Cooking and day trips", "Tours", "Doi Inthanon, elephant ethics vary; read the operator page.", klookTours('Chiang Mai tours'), "/photos/chiang-mai-cooking.jpg"),
     ],
     faqs: [
       {
