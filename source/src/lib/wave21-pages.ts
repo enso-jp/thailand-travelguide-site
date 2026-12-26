@@ -90,14 +90,14 @@ export const wave21Pages: Page[] = [
       },
     ],
     portraits: [
-      { title: 'Sanctuary of Truth', href: '/attractions/sanctuary-of-truth-pattaya', photo: '/photos/pattaya.jpg' },
+      { title: 'Sanctuary of Truth', href: '/attractions/sanctuary-of-truth-pattaya', photo: '/photos/sanctuary-truth.jpg' },
       { title: 'Hua Hin', href: '/hua-hin', photo: '/photos/hua-hin.jpg' },
       { title: 'Bangkok', href: '/bangkok', photo: '/photos/bangkok.jpg' },
-      { title: 'Pattaya food', href: '/thai-food/pattaya', photo: '/photos/jomtien.jpg' },
+      { title: 'Pattaya food', href: '/thai-food/pattaya', photo: '/photos/dish-b8-pattaya-mum-pla-nueng.jpg' },
     ],
     affiliates: [
-      stay('Pattaya stays', 'Jomtien or Wongamat', 'Sleep on the sand you will actually use. Walking Street is a taxi, not a hotel filter.', stayLink('pattaya'), '/photos/pattaya.jpg'),
-      klook('Koh Larn and tickets', 'Tours', 'Ferry or a Sanctuary timed entry. Read whether transfer is included.', klookTours('Pattaya Koh Larn'), '/photos/koh-larn.jpg'),
+      stay('Pattaya stays', 'Jomtien or Wongamat', 'Sleep on the sand you will actually use. Walking Street is a taxi, not a hotel filter.', stayLink('pattaya'), '/photos/jomtien.jpg'),
+      klook('Koh Larn and tickets', 'Tours', 'Ferry or a Sanctuary timed entry. Read whether transfer is included.', klookTours('Pattaya Koh Larn'), '/photos/dish-b5-pattaya-koh-larn-day-food.jpg'),
     ],
     faqs: [
       {

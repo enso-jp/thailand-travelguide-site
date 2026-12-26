@@ -1823,17 +1823,17 @@ const rawPages: Page[] = [
       {
         "title": "Chaweng",
         "href": "/koh-samui/chaweng",
-        "photo": "/photos/chaweng.jpg"
+        "photo": "/photos/chaweng-night.jpg"
       },
       {
         "title": "Lamai",
         "href": "/koh-samui/lamai",
-        "photo": "/photos/lamai.jpg"
+        "photo": "/photos/dish-b5-koh-samui-lamai-or-chaweng.jpg"
       },
       {
         "title": "Ang Thong",
         "href": "/koh-samui/ang-thong-marine-park",
-        "photo": "/photos/koh-samui.jpg"
+        "photo": "/photos/dish-b5-koh-samui-ang-thong-lunch.jpg"
       },
       {
         "title": "Koh Phangan",
@@ -1843,8 +1843,8 @@ const rawPages: Page[] = [
     ],
     affiliates: [
       stay("Samui stays", "Pick a coast", "Chaweng for action, Maenam and Bophut for quieter nights.", stayLink('koh-samui'), "/photos/koh-samui.jpg"),
-      stay("Chaweng hotels", "East coast", "Walk to dinner, hear the road.", stayAreaLink('chaweng'), "/photos/koh-samui.jpg"),
-      klook("Phangan and Tao boats", "Rail and ferry", "Book Lomprayah the afternoon before, not at the pier in a swell.", klookRailFerry('Lomprayah Koh Samui'), "/photos/koh-phangan.jpg"),
+      stay("Chaweng hotels", "East coast", "Walk to dinner, hear the road.", stayAreaLink('chaweng'), "/photos/chaweng.jpg"),
+      klook("Phangan and Tao boats", "Rail and ferry", "Book Lomprayah the afternoon before, not at the pier in a swell.", klookRailFerry('Lomprayah Koh Samui'), "/photos/koh-tao.jpg"),
     ],
     faqs: [
       {

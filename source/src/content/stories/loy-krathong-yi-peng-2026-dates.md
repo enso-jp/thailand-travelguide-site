@@ -1,11 +1,12 @@
 ---
-title: "Loy Krathong 2026 is 24 November, and Chiang Mai runs Yi Peng 23 to 25"
+title: "Loy Krathong 2026 was 24 November, and Chiang Mai Yi Peng has ended"
 seoTitle: "Loy Krathong 2026 dates and Chiang Mai Yi Peng rules"
-description: "Loy Krathong 2026 falls on Tuesday 24 November. Chiang Mai's Yi Peng runs 23 to 25 November, with sky lanterns only on two permitted nights."
+description: "Loy Krathong 2026 fell on Tuesday 24 November. Chiang Mai's Yi Peng ran 23 to 25 November, with sky lanterns only on two permitted nights."
 date: 2026-10-29
+updated: 2026-12-26
 category: Festival
-lede: "Thailand floats its krathongs on the full moon of the 12th lunar month, which in 2026 is Tuesday 24 November. Chiang Mai has set its Yi Peng lantern festival for 23 to 25 November."
-note: "Checked 29 October 2026 against Chiang Mai provincial notices. Bangkok venues not yet published."
+lede: "The 2026 Loy Krathong night was Tuesday 24 November, and Chiang Mai's Yi Peng ran 23 to 25 November. Both festivals have ended."
+note: "Updated 26 December 2026. The 2026 festival has ended. Dates checked 29 October 2026."
 photo: /photos/story-yi-peng.jpg
 photoAlt: "Crowds releasing paper sky lanterns at night during Yi Peng in Chiang Mai"
 photoCredit: "Photo: Nik Cyclist · CC BY 2.0"
@@ -17,21 +18,22 @@ stayCity: chiang-mai
 tourQuery: "Chiang Mai tours"
 ---
 
-## The dates
+## The 2026 festival has ended
 
-- **Nationwide:** Loy Krathong is the evening of **Tuesday 24 November 2026**, the full moon of the 12th Thai lunar month.
-- **Chiang Mai (Yi Peng):** **23 to 25 November**. Small krathong day is 24 November, large krathong day is 25 November.
-- **Sukhothai:** the festival in the historical park runs **15 to 24 November**.
-- **Bangkok, Phuket, Pattaya:** expect events on the night of 24 November. Official 2026 venue lists were not out by 29 October.
+- **Status:** Loy Krathong 2026 and Chiang Mai Yi Peng 2026 have ended. This page keeps the checked 2026 dates as a record. It does not list 2027 dates.
+- **Nationwide:** Loy Krathong was the evening of **Tuesday 24 November 2026**, the full moon of the 12th Thai lunar month.
+- **Chiang Mai (Yi Peng):** **23 to 25 November**. Small krathong day was 24 November, large krathong day was 25 November.
+- **Sukhothai:** the festival in the historical park ran **15 to 24 November**.
+- **Bangkok, Phuket, Pattaya:** events were expected on the night of 24 November. Official 2026 venue lists were not out by 29 October.
 
-## Lantern rules in Chiang Mai
+## Lantern rules that applied in Chiang Mai
 
 - **Sky lanterns and fireworks:** only on **24 and 25 November, 19:00 to 01:00**, and only at approved sites with a district permit.
-- **Near the airport:** no-release zones apply both nights, and releases elsewhere still need permission.
-- **Ticketed mass releases:** these are private events. Check who the organiser is and the refund terms before you pay.
+- **Near the airport:** no-release zones applied both nights, and releases elsewhere still needed permission.
+- **Ticketed mass releases:** these were private events. The organiser and refund terms mattered before anyone paid.
 
-## What to do
+## What visitors did
 
-- **Book Chiang Mai rooms early:** the Old City and riverside fill first for the three festival nights.
-- **Float a krathong, not a lantern:** any river, canal or park pond works, and banana-trunk krathongs are easy to buy on the day.
-- **Pick Sukhothai for a calmer night:** the historical park festival ends with the main floating on 24 November.
+- **Chiang Mai rooms:** the Old City and riverside filled first for the three festival nights.
+- **Krathongs:** people floated krathongs on rivers, canals and park ponds. Banana-trunk krathongs were easy to buy on the day.
+- **Sukhothai:** the historical park festival ended with the main floating on 24 November.

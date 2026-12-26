@@ -30,11 +30,11 @@ const HUB_CHILDREN: Record<string, HubLink[]> = {
     { title: 'Koh Phi Phi', href: '/koh-phi-phi', line: 'Maya Bay park and Tonsai village.', photo: '/photos/phi-phi.jpg' },
   ],
   '/koh-samui': [
-    { title: 'Where to stay', href: '/koh-samui/where-to-stay', line: 'Chaweng, Lamai, or Bophut.', photo: '/photos/chaweng.jpg' },
-    { title: 'Getting around', href: '/koh-samui/getting-around', line: 'USM cars and one island taxi.', photo: '/photos/koh-samui.jpg' },
+    { title: 'Where to stay', href: '/koh-samui/where-to-stay', line: 'Chaweng, Lamai, or Bophut.', photo: '/photos/chaweng-night.jpg' },
+    { title: 'Getting around', href: '/koh-samui/getting-around', line: 'USM cars and one island taxi.', photo: '/photos/samui-airport.jpg' },
     { title: 'Best time to visit', href: '/koh-samui/best-time-to-visit', line: 'January to September.', photo: '/photos/lamai.jpg' },
     { title: 'Bophut', href: '/koh-samui/bophut', line: "Fisherman's Village nights.", photo: '/photos/lamai.jpg' },
-    { title: 'Ang Thong', href: '/koh-samui/ang-thong-marine-park', line: '300 THB, no public ferry.', photo: '/photos/ang-thong.jpg' },
+    { title: 'Ang Thong', href: '/koh-samui/ang-thong-marine-park', line: '300 THB, no public ferry.', photo: '/photos/dish-b5-koh-samui-ang-thong-lunch.jpg' },
     { title: 'Koh Phangan', href: '/koh-phangan', line: 'Lomprayah about 30 minutes.', photo: '/photos/koh-phangan.jpg' },
   ],
   '/chiang-mai': [
@@ -74,10 +74,10 @@ const HUB_CHILDREN: Record<string, HubLink[]> = {
   ],
   '/pattaya': [
     { title: 'Where to stay', href: '/pattaya/where-to-stay', line: 'Jomtien or Wongamat, not Walking Street by default.', photo: '/photos/jomtien.jpg' },
-    { title: 'Jomtien', href: '/pattaya/jomtien', line: 'The swim sand.', photo: '/photos/jomtien.jpg' },
+    { title: 'Jomtien', href: '/pattaya/jomtien', line: 'The swim sand.', photo: '/photos/dish-b5-pattaya-jomtien-nang-nual.jpg' },
     { title: 'Koh Larn', href: '/pattaya/koh-larn', line: 'Ferry 30 to 40 THB, about 45 minutes.', photo: '/photos/koh-larn.jpg' },
     { title: 'Best time to visit', href: '/pattaya/best-time-to-visit', line: 'East gulf, not an Andaman substitute.', photo: '/photos/pattaya.jpg' },
-    { title: 'Getting around', href: '/pattaya/getting-around', line: 'Ekkamai bus or a booked car.', photo: '/photos/wongamat.jpg' },
+    { title: 'Getting around', href: '/pattaya/getting-around', line: 'Ekkamai bus or a booked car.', photo: '/photos/walking-street-pattaya.jpg' },
   ],
   '/hua-hin': [
     { title: 'Where to stay', href: '/hua-hin/where-to-stay', line: 'Town beach or Khao Takiab.', photo: '/photos/hua-hin-centara.jpg' },
